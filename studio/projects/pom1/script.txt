@@ -5,7 +5,7 @@ a02 | .3 || He'd pumped gas for twenty-five years, | then swept floors at JCPenn
 a03 | .5 || Then... they opened his will.
 a04 | .45 | ex=.7 || Ronald Read had eight million dollars.
 a05 | .55 || He gave most of it to the town library and the local hospital. | People who knew him were baffled. No lottery win. No rich uncle. No secret.
-a06 | .25 || Now, meet Richard. Harvard. An M.B.A. A star executive at Merrill Lynch, | so successful that he retired in his forties.
+a06 | .25 || Now, meet Richard. He had a Harvard M.B.A., and he was a star executive at Merrill Lynch, | so successful that he retired in his forties.
 a07 | .35 || He borrowed heavily to expand a house with eleven bathrooms, two elevators, and two swimming pools. | It cost over ninety thousand dollars a month to run.
 a08 | .6 | ex=.65 || Then came 2008. | And Richard went bankrupt.
 a09 | .35 || So a janitor, with no training and no connections, beat a Wall Street executive... at money.
@@ -62,7 +62,7 @@ f05 | .35 || Now imagine he'd been normal. He spends his twenties finding himsel
 f06 | .5 | ex=.65 || He'd have ended up with about twelve million. Not eighty-four billion. Ninety-nine point nine percent less.
 f07 | .6 | ex=.45 || His skill was investing. But his secret... was time.
 f08 | .45 | ex=.6 || Our brains can't feel this. Eight plus eight, nine times over? Easy. Seventy-two. | Eight times eight, nine times over? A hundred and thirty-four million.
-f09 | .35 || And in 2027, everything is built to make you interrupt it. The buy button. The breaking news. The market that never sleeps.
+f09 | .35 || And in 2027, everything is built to interrupt you. The buy button. The breaking news. The market that never sleeps.
 f10 | .9 | ex=.4 || When the most powerful force in money asks only one thing of you. Leave it alone.
 # ---- CLOSE
 g01 | .4 | ex=.45 || And that is exactly what a janitor in Vermont did. A little money, in boring, solid companies, for decades. | One log at a time.

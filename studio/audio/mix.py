@@ -78,7 +78,7 @@ def main():
         for c in story.get("sfx", []) or []: cues.append({**c, "t": float(c["t"])})
         for c in cues:
             nm = c["name"]
-            if re.search(r"\.(wav|mp3|ogg|flac|m4a)$", nm, re.I): snd = load_any(os.path.join(P, nm))
+            if re.search(r"\.(wav|mp3|ogg|flac|m4a)$", nm, re.I): snd = load_any(os.path.join(P, nm) if os.path.exists(os.path.join(P, nm)) else os.path.join(P, "sfx", nm))
             else: snd = SFX.make(nm, dur=c.get("dur"), seed=c.get("seed"), pitch=c.get("pitch"))
             place(hits, snd, secs(c["t"]), db(c.get("gain", -8)))
         bed *= db(-5 * env)[:, None]; hits *= db(scfg.get("duckDb", 0) * env)[:, None]   # optional: keep hits under the narrator

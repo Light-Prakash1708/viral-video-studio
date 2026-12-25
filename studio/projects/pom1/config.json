@@ -10,8 +10,8 @@
  "fadeOut": 1.2,
  "music": {
   "enabled": true,
-  "gainDb": -14,
-  "duckDb": -9,
+  "gainDb": -12,
+  "duckDb": -8,
   "file": "input/music.wav"
  },
  "sfx": {
@@ -21,5 +21,5 @@
  },
  "loudness": -14,
  "voiceover": "input/voiceover.wav",
- "duration": 492.483
+ "duration": 478.094
 }

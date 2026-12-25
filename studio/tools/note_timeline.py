@@ -60,7 +60,7 @@ for l in L:
     if l['opt'].get('fx')=='hall': # let the tail ring into the gap
         g=int(l['gap']*SR); x=x[:int(n*SR)+g]
     buf.append(x[:]); T+=n+l['gap']
-end=T+.4; v=np.concatenate(buf)[:int(end*SR)]; v=np.concatenate([v,np.zeros(max(0,int(end*SR)-len(v)),np.float32)])
+end=T+4.5; v=np.concatenate(buf)[:int(end*SR)]; v=np.concatenate([v,np.zeros(max(0,int(end*SR)-len(v)),np.float32)])
 shots[0]['start']=0
 for i,s in enumerate(shots): s['end']=shots[i+1]['start'] if i+1<len(shots) else round(end,3)
 # cues
@@ -87,6 +87,6 @@ for s in shots:
                 t=wtime(s,m[2][2:-1]) if m[2][0]=='w' else float(m[2]); s['sfx'].append(dict(name=m[1],at=round(t+float(m[3] or 0),3),gain=float(m[4] or -8)))
 os.makedirs(P+'/timeline',exist_ok=True); json.dump(dict(words=words),open(P+'/timeline/words.json','w')); json.dump(dict(duration=round(end,3),shots=shots),open(P+'/story/shots.json','w'),indent=0)
 wr(P+'/input/vo_raw.wav',v); subprocess.run(['ffmpeg','-y','-v','error','-i',P+'/input/vo_raw.wav','-af','highpass=f=70,equalizer=f=180:t=q:w=1:g=1.6,equalizer=f=3200:t=q:w=1.2:g=1.8,equalizer=f=7500:t=q:w=1.5:g=-1.2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,alimiter=limit=0.9','-ar','48000',P+'/input/voiceover.wav'],check=True)
-cf=P+'/config.json'; c=json.load(open(cf)) if os.path.exists(cf) else dict(title=os.path.basename(P),aspect='16:9',resolution='1080p',fps=24,style='note',captions=False,bars='none',fadeIn=.35,fadeOut=1.2,music=dict(enabled=True,gainDb=-14,duckDb=-9,file='input/music.wav'),sfx=dict(enabled=True,gainDb=-7,duckDb=-3),loudness=-14)
+cf=P+'/config.json'; c=json.load(open(cf)) if os.path.exists(cf) else dict(title=os.path.basename(P),aspect='16:9',resolution='1080p',fps=24,style='note',captions=False,bars='none',fadeIn=.35,fadeOut=1.2,music=dict(enabled=True,gainDb=-12,duckDb=-8,file='input/music.wav'),sfx=dict(enabled=True,gainDb=-7,duckDb=-3),loudness=-14)
 c['voiceover']='input/voiceover.wav'; c['duration']=round(end,3); json.dump(c,open(cf,'w'),indent=1)
 print(f"{P}: {end/60:.2f} min, {len(shots)} shots, {miss} lines estimated, unknown cues {bad}")
