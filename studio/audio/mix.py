@@ -76,13 +76,21 @@ def main():
                 f = min(secs(0.4), len(loop) // 2); loop[:f] *= np.linspace(0, 1, f)[:, None]; loop[-f:] *= np.linspace(1, 0, f)[:, None]
                 place(bed, loop, secs(s["start"]), db(am.get("gain", -20)))
         for c in story.get("sfx", []) or []: cues.append({**c, "t": float(c["t"])})
+        g = db(scfg.get("gainDb", -6) + (v_rms + 18))   # SFX levels are relative to the voice level
+        fit = scfg.get("fitVoice", False); under, free = scfg.get("underDb", -11), scfg.get("freeDb", -5); tamed = 0
         for c in cues:
             nm = c["name"]
             if re.search(r"\.(wav|mp3|ogg|flac|m4a)$", nm, re.I): snd = load_any(os.path.join(P, nm) if os.path.exists(os.path.join(P, nm)) else os.path.join(P, "sfx", nm))
             else: snd = SFX.make(nm, dur=c.get("dur"), seed=c.get("seed"), pitch=c.get("pitch"))
-            place(hits, snd, secs(c["t"]), db(c.get("gain", -8)))
+            k = db(c.get("gain", -8))
+            if fit:   # every effect gets a ceiling: well under the narrator while they speak, a little fuller in the gaps
+                w = secs(.08); m = np.abs(snd).mean(1); q = len(m) // w; lv = rms_db(snd) if q < 1 else 20 * np.log10(np.sqrt((m[: q * w].reshape(q, w) ** 2).mean(1)).max() + 1e-9)
+                t0 = secs(c["t"]); talk = float(env[max(0, t0): t0 + secs(.35)].mean()) if t0 < n else 0; lim = v_rms + free + (under - free) * min(1, talk * 1.4); over = lv + 20 * np.log10(k * g + 1e-9) - lim
+                if over > 0: k *= db(-over); tamed += 1
+            place(hits, snd, secs(c["t"]), k)
+        if fit:   # leave the speech band (0.9-4.5 kHz) to the voice: static softening + a dip that follows the narration
+            hits = lp(hits, 9500); band = lp(hits - lp(hits, 900), 4500); hits = hits - band * (1 - db(-2.5 - 5 * env))[:, None]; print(f"sfx fitted under the voice: {tamed} softened")
         bed *= db(-5 * env)[:, None]; hits *= db(scfg.get("duckDb", 0) * env)[:, None]   # optional: keep hits under the narrator
-        g = db(scfg.get("gainDb", -6) + (v_rms + 18))   # SFX levels are relative to the voice level
         mix += (hits + bed) * g
         print(f"sfx: {len(cues)} cue(s), ambience on {sum(1 for s in story['shots'] if s.get('amb'))} shot(s)")
     # ---- master: gentle high-pass, soft clip, loudness normalise with ffmpeg

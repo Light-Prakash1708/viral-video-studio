@@ -12,6 +12,12 @@ whose value is the lesson number; red/teal label strips; small source line botto
 - `grid/axes/area/chart` graph paper with a drawn line, `write()` handwriting notes, `arrow()`; chalkboard maths.
 - `pic/portrait/full/oldfilm` for archive media, `cite()` for the credit.
 
+- Text energy: `strip()` slams in with impact lines, `slam()` is the giant extruded word for the loudest beats, `quake()` shakes the frame on its cue.
+- `pop()` returns exactly 0 before its cue; test `k > 0` before drawing anything that is not scaled by it.
+
+**Sound rules (user feedback)** the marker is a soft felt swipe with nothing above ~2.6 kHz. Set `sfx.fitVoice: true`: every
+effect gets a ceiling under the narrator and the speech band dips while they talk. Aim for voice 15+ dB above the bed.
+
 **Files** `engine/note/{kit,toon,sets,all}.js`; stills in `engine/note/img`, 12 fps JPEG clips in `engine/note/clip/<name>/001.jpg`
 (not in git), frame counts in `clips.js`.
 

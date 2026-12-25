@@ -1,5 +1,7 @@
 # id | gap after | options || text   ("|" inside text = picture cut)
 # ---- COLD OPEN
+a000 | .55 | ex=.6 || The most powerful idea in this book... fits inside one story.
+a00 | .5 | ex=.65 || One of these men swept floors. The other was a star on Wall Street. | One died with eight million dollars. The other went bankrupt. | Guess which.
 a01 | .25 | ex=.5 || In 2014, a janitor died in a small town in Vermont. He was ninety-two.
 a02 | .3 || He'd pumped gas for twenty-five years, | then swept floors at JCPenney for seventeen more. | His favourite hobby was chopping firewood.
 a03 | .5 || Then... they opened his will.

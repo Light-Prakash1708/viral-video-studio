@@ -10,4 +10,6 @@ Book: *The Psychology of Money*, Morgan Housel (2020). Short quotes, commentary 
 
 **Pexels:** Jakub Zerdzicki, cottonbro studio, Mikhail Nilov.
 
+**Book covers:** supplied by the channel owner; shown for review and commentary. Covers belong to their publishers.
+
 **Voice:** Chatterbox (open source, runs locally). **Music:** composed for this video with sampled orchestra and beats.

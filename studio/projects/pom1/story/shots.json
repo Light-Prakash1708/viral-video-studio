@@ -1,48 +1,209 @@
 {
-"duration": 478.094,
+"duration": 492.357,
 "shots": [
 {
-"id": "a01",
+"id": "a000",
 "start": 0,
-"line": "In 2014, a janitor died in a small town in Vermont. He was ninety-two.",
-"end": 6.491,
+"line": "The most powerful idea in this book... fits inside one story.",
+"end": 5.98,
 "in": {
 "type": "fade",
 "dir": 1,
 "dur": 0.6
 },
 "amb": {
+"name": "roomtone",
+"gain": -24.0
+},
+"sfx": [
+{
+"name": "shimmer",
+"at": 0.5,
+"gain": -12.0
+},
+{
+"name": "whoosh",
+"at": 1.0,
+"gain": -14.0
+},
+{
+"name": "riser",
+"at": 1.2,
+"gain": -15.0
+},
+{
+"name": "impact",
+"at": 3.84,
+"gain": -3.0
+},
+{
+"name": "impact",
+"at": 4.14,
+"gain": -3.0
+}
+]
+},
+{
+"id": "a00_1",
+"start": 5.98,
+"line": "One of these men swept floors. The other was a star on Wall Street.",
+"end": 10.28,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "swish",
+"at": 0.6,
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 0.82,
+"gain": -6.0
+},
+{
+"name": "whoosh",
+"at": 2.06,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 2.26,
+"gain": -7.0
+},
+{
+"name": "stamp",
+"at": 2.78,
+"gain": -6.0
+}
+]
+},
+{
+"id": "a00_2",
+"start": 10.28,
+"line": "One died with eight million dollars. The other went bankrupt.",
+"end": 13.54,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "swish",
+"at": 0.0,
+"gain": -8.0
+},
+{
+"name": "impact",
+"at": 0.78,
+"gain": -3.0
+},
+{
+"name": "coins",
+"at": 0.88,
+"gain": -6.0
+},
+{
+"name": "hit",
+"at": 2.6,
+"gain": -2.0
+},
+{
+"name": "thunder",
+"at": 2.65,
+"gain": -10.0
+}
+]
+},
+{
+"id": "a00_3",
+"start": 13.54,
+"line": "Guess which.",
+"end": 14.743,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "impact",
+"at": 0.12,
+"gain": -3.0
+},
+{
+"name": "impact",
+"at": 0.32,
+"gain": -3.0
+},
+{
+"name": "boing",
+"at": 0.7,
+"gain": -14.0
+}
+]
+},
+{
+"id": "a01",
+"start": 14.743,
+"line": "In 2014, a janitor died in a small town in Vermont. He was ninety-two.",
+"end": 20.754,
+"in": {
+"type": "flash",
+"dir": 1,
+"dur": 0.5
+},
+"amb": {
 "name": "wind",
-"gain": -20.0
+"gain": -22.0
 },
 "sfx": [
 {
 "name": "sfx/projector.wav",
 "at": 0.0,
-"gain": -16.0
-},
-{
-"name": "pop",
-"at": 2.14,
-"gain": -8.0
-},
-{
-"name": "swish",
-"at": 2.14,
-"gain": -8.0
+"gain": -18.0
 },
 {
 "name": "stamp",
-"at": 5.38,
+"at": 0.3,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 1.66,
+"gain": -7.0
+},
+{
+"name": "stamp",
+"at": 3.02,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 4.9,
 "gain": -6.0
 }
 ]
 },
 {
 "id": "a02_1",
-"start": 6.491,
+"start": 20.754,
 "line": "He'd pumped gas for twenty-five years,",
-"end": 9.431,
+"end": 23.694,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -73,9 +234,9 @@
 },
 {
 "id": "a02_2",
-"start": 9.431,
+"start": 23.694,
 "line": "then swept floors at JCPenney for seventeen more.",
-"end": 12.191,
+"end": 26.454,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -90,7 +251,7 @@
 {
 "name": "pencil.wav",
 "at": 0.3,
-"gain": -30.0
+"gain": -16.0
 },
 {
 "name": "swish",
@@ -116,9 +277,9 @@
 },
 {
 "id": "a02_3",
-"start": 12.191,
+"start": 26.454,
 "line": "His favourite hobby was chopping firewood.",
-"end": 15.437,
+"end": 29.7,
 "in": {
 "type": "slide",
 "dir": -1,
@@ -153,9 +314,9 @@
 },
 {
 "id": "a03",
-"start": 15.437,
+"start": 29.7,
 "line": "Then... they opened his will.",
-"end": 18.061,
+"end": 32.324,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -176,9 +337,9 @@
 },
 {
 "id": "a04",
-"start": 18.061,
+"start": 32.324,
 "line": "Ronald Read had eight million dollars.",
-"end": 20.93,
+"end": 35.194,
 "in": {
 "type": "flash",
 "dir": 1,
@@ -186,27 +347,37 @@
 },
 "sfx": [
 {
-"name": "impact",
+"name": "stamp",
+"at": 0.1,
+"gain": -8.0
+},
+{
+"name": "counter",
 "at": 0.96,
-"gain": -5.0
+"gain": -12.0
+},
+{
+"name": "impact",
+"at": 1.48,
+"gain": -3.0
 },
 {
 "name": "coins",
-"at": 1.06,
+"at": 1.46,
 "gain": -6.0
 },
 {
 "name": "cheer",
-"at": 1.26,
+"at": 1.66,
 "gain": -14.0
 }
 ]
 },
 {
 "id": "a05_1",
-"start": 20.93,
+"start": 35.194,
 "line": "He gave most of it to the town library and the local hospital.",
-"end": 25.05,
+"end": 39.314,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -219,9 +390,14 @@
 "gain": -10.0
 },
 {
+"name": "stamp",
+"at": 0.35,
+"gain": -9.0
+},
+{
 "name": "paper",
-"at": 1.04,
-"gain": -8.0
+"at": 0.9,
+"gain": -9.0
 },
 {
 "name": "paper",
@@ -229,22 +405,22 @@
 "gain": -8.0
 },
 {
-"name": "stamp",
+"name": "coins",
 "at": 1.64,
-"gain": -9.0
+"gain": -11.0
 },
 {
-"name": "stamp",
+"name": "coins",
 "at": 3.14,
-"gain": -9.0
+"gain": -11.0
 }
 ]
 },
 {
 "id": "a05_2",
-"start": 25.05,
+"start": 39.314,
 "line": "People who knew him were baffled. No lottery win. No rich uncle. No secret.",
-"end": 31.873,
+"end": 46.137,
 "sfx": [
 {
 "name": "gasp",
@@ -285,9 +461,9 @@
 },
 {
 "id": "a06_1",
-"start": 31.873,
+"start": 46.137,
 "line": "Now, meet Richard. He had a Harvard M.B.A., and he was a star executive at Merrill Lynch,",
-"end": 38.833,
+"end": 53.097,
 "in": {
 "type": "tear",
 "dir": -1,
@@ -327,9 +503,9 @@
 },
 {
 "id": "a06_2",
-"start": 38.833,
+"start": 53.097,
 "line": "so successful that he retired in his forties.",
-"end": 43.163,
+"end": 57.427,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -359,9 +535,9 @@
 },
 {
 "id": "a07_1",
-"start": 43.163,
+"start": 57.427,
 "line": "He borrowed heavily to expand a house with eleven bathrooms, two elevators, and two swimming pools.",
-"end": 49.223,
+"end": 63.487,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -381,21 +557,21 @@
 {
 "name": "pop",
 "at": 2.5,
-"gain": -12.0
+"gain": -13.0
 },
 {
 "name": "pop",
 "at": 2.7,
-"gain": -12.0
+"gain": -13.0
 },
 {
 "name": "pop",
 "at": 2.9,
-"gain": -12.0
+"gain": -13.0
 },
 {
 "name": "bell",
-"at": 3.84,
+"at": 3.54,
 "gain": -12.0
 },
 {
@@ -407,9 +583,9 @@
 },
 {
 "id": "a07_2",
-"start": 49.223,
+"start": 63.487,
 "line": "It cost over ninety thousand dollars a month to run.",
-"end": 52.402,
+"end": 66.665,
 "sfx": [
 {
 "name": "counter",
@@ -430,9 +606,9 @@
 },
 {
 "id": "a08_1",
-"start": 52.402,
+"start": 66.665,
 "line": "Then came 2008.",
-"end": 54.442,
+"end": 68.705,
 "in": {
 "type": "flash",
 "dir": 1,
@@ -441,21 +617,21 @@
 "sfx": [
 {
 "name": "impact",
-"at": -0.05,
-"gain": -7.0
+"at": 0.53,
+"gain": -3.0
 },
 {
 "name": "thunder",
-"at": 0.2,
-"gain": -13.0
+"at": 0.68,
+"gain": -12.0
 }
 ]
 },
 {
 "id": "a08_2",
-"start": 54.442,
+"start": 68.705,
 "line": "And Richard went bankrupt.",
-"end": 56.893,
+"end": 71.157,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -480,9 +656,9 @@
 },
 {
 "id": "a09",
-"start": 56.893,
+"start": 71.157,
 "line": "So a janitor, with no training and no connections, beat a Wall Street executive... at money.",
-"end": 62.414,
+"end": 76.678,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -513,9 +689,9 @@
 },
 {
 "id": "a10",
-"start": 62.414,
+"start": 76.678,
 "line": "Try that in any other job. You will never hear about a janitor who performed a better heart transplant than a Harvard surgeon.",
-"end": 69.741,
+"end": 84.004,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -529,46 +705,36 @@
 },
 {
 "name": "heartbeat",
-"at": 0.6,
-"gain": -10.0
-},
-{
-"name": "blip",
-"at": 1.4,
-"gain": -16.0
-},
-{
-"name": "blip",
-"at": 2.1,
-"gain": -16.0
-},
-{
-"name": "blip",
-"at": 2.8,
-"gain": -16.0
-},
-{
-"name": "blip",
-"at": 3.5,
-"gain": -16.0
-},
-{
-"name": "blip",
-"at": 4.2,
-"gain": -16.0
+"at": 0.4,
+"gain": -11.0
 },
 {
 "name": "stamp",
-"at": 6.06,
-"gain": -3.0
+"at": 0.3,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 2.46,
+"gain": -1.0
+},
+{
+"name": "stamp",
+"at": 4.6,
+"gain": -10.0
+},
+{
+"name": "buzz",
+"at": 6.24,
+"gain": -13.0
 }
 ]
 },
 {
 "id": "a11",
-"start": 69.741,
+"start": 84.004,
 "line": "But with money, it happens. And the reason why might be the most useful thing you learn this year.",
-"end": 76.415,
+"end": 90.679,
 "in": {
 "type": "slide",
 "dir": -1,
@@ -583,78 +749,93 @@
 {
 "name": "pop",
 "at": 0.1,
-"gain": -11.0
+"gain": -12.0
 },
 {
 "name": "pop",
 "at": 0.24,
-"gain": -11.0
+"gain": -12.0
 },
 {
 "name": "pop",
 "at": 0.38,
-"gain": -11.0
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 0.761,
+"gain": -8.0
 },
 {
 "name": "hit",
-"at": 0.76,
-"gain": -8.0
-},
-{
-"name": "boing",
 "at": 2.5,
-"gain": -8.0
+"gain": -5.0
 }
 ]
 },
 {
 "id": "a12",
-"start": 76.415,
+"start": 90.679,
 "line": "This is The Psychology of Money, by Morgan Housel. Part one: why smart people go broke.",
-"end": 84.915,
+"end": 99.179,
 "in": {
-"type": "tear",
+"type": "iris",
 "dir": 1,
-"dur": 0.7
+"dur": 0.6
 },
 "sfx": [
 {
-"name": "paper",
-"at": -0.1,
-"gain": -6.0
-},
-{
 "name": "whoosh",
-"at": 0.05,
+"at": 0.0,
 "gain": -7.0
 },
 {
 "name": "impact",
-"at": 0.35,
-"gain": -6.0
+"at": 0.18,
+"gain": -4.0
 },
 {
 "name": "shimmer",
-"at": 0.5,
+"at": 0.92,
 "gain": -10.0
 },
 {
 "name": "stamp",
-"at": 4.181,
-"gain": -6.0
+"at": 2.76,
+"gain": -9.0
+},
+{
+"name": "whoosh",
+"at": 3.83,
+"gain": -9.0
 },
 {
 "name": "stamp",
-"at": 4.78,
+"at": 4.18,
 "gain": -6.0
+},
+{
+"name": "hit",
+"at": 4.78,
+"gain": -5.0
+},
+{
+"name": "hit",
+"at": 5.1,
+"gain": -5.0
+},
+{
+"name": "impact",
+"at": 6.32,
+"gain": -2.0
 }
 ]
 },
 {
 "id": "b01_1",
-"start": 84.915,
+"start": 99.179,
 "line": "It's almost 2027.",
-"end": 86.735,
+"end": 100.999,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -675,9 +856,9 @@
 },
 {
 "id": "b01_2",
-"start": 86.735,
+"start": 100.999,
 "line": "Your phone can now trade stocks twenty-three hours a day.",
-"end": 89.695,
+"end": 103.959,
 "sfx": [
 {
 "name": "phonebuzz",
@@ -718,9 +899,9 @@
 },
 {
 "id": "b01_3",
-"start": 89.695,
+"start": 103.959,
 "line": "An A.I. will write you a budget in four seconds.",
-"end": 92.744,
+"end": 107.008,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -761,9 +942,9 @@
 },
 {
 "id": "b02_1",
-"start": 92.744,
+"start": 107.008,
 "line": "Nobody in history has ever had this much financial information.",
-"end": 96.624,
+"end": 110.888,
 "in": {
 "type": "slide",
 "dir": -1,
@@ -804,9 +985,9 @@
 },
 {
 "id": "b02_2",
-"start": 96.624,
+"start": 110.888,
 "line": "And Americans have never owed more on their credit cards. One point two nine trillion dollars.",
-"end": 102.887,
+"end": 117.15,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -826,7 +1007,7 @@
 {
 "name": "sfx/pencil.wav",
 "at": 0.6,
-"gain": -14.0
+"gain": -16.0
 },
 {
 "name": "impact",
@@ -836,15 +1017,15 @@
 {
 "name": "sfx/circle.wav",
 "at": 3.08,
-"gain": -6.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "b03",
-"start": 102.887,
+"start": 117.15,
 "line": "So information was never the problem. We were.",
-"end": 106.787,
+"end": 121.05,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -859,7 +1040,7 @@
 {
 "name": "sfx/marker_s.wav",
 "at": 1.32,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "hit",
@@ -870,9 +1051,9 @@
 },
 {
 "id": "b04_1",
-"start": 106.787,
+"start": 121.05,
 "line": "Housel's big idea fits in one sentence. Doing well with money has little to do with how smart you are,",
-"end": 112.887,
+"end": 127.15,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -887,33 +1068,33 @@
 {
 "name": "sfx/marker_m.wav",
 "at": 4.48,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "b04_2",
-"start": 112.887,
+"start": 127.15,
 "line": "and a lot to do with how you behave.",
-"end": 115.967,
+"end": 130.23,
 "sfx": [
 {
 "name": "sfx/marker_m.wav",
 "at": 0.12,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/circle.wav",
 "at": 2.09,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "c01",
-"start": 115.967,
+"start": 130.23,
 "line": "Lesson one. Nobody is crazy.",
-"end": 118.706,
+"end": 132.97,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -944,9 +1125,9 @@
 },
 {
 "id": "c02_1",
-"start": 118.706,
+"start": 132.97,
 "line": "Think about the person whose money habits drive you mad. The uncle who only trusts gold.",
-"end": 124.426,
+"end": 138.69,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -982,9 +1163,9 @@
 },
 {
 "id": "c02_2",
-"start": 124.426,
+"start": 138.69,
 "line": "The friend who's all in on crypto.",
-"end": 126.646,
+"end": 140.91,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -1010,9 +1191,9 @@
 },
 {
 "id": "c02_3",
-"start": 126.646,
+"start": 140.91,
 "line": "The mum who hides cash in a biscuit tin.",
-"end": 129.303,
+"end": 143.566,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1025,27 +1206,42 @@
 "gain": -10.0
 },
 {
-"name": "metal",
-"at": 0.35,
-"gain": -6.0
+"name": "paper",
+"at": 0.12,
+"gain": -9.0
+},
+{
+"name": "paper",
+"at": 0.45,
+"gain": -9.0
 },
 {
 "name": "paper",
 "at": 0.8,
-"gain": -9.0
+"gain": -10.0
+},
+{
+"name": "coins",
+"at": 0.75,
+"gain": -13.0
+},
+{
+"name": "metal",
+"at": 1.72,
+"gain": -4.0
 },
 {
 "name": "stamp",
-"at": 1.6,
-"gain": -7.0
+"at": 1.8,
+"gain": -9.0
 }
 ]
 },
 {
 "id": "c03",
-"start": 129.303,
+"start": 143.566,
 "line": "They're not stupid. They just grew up watching a different movie.",
-"end": 133.424,
+"end": 147.688,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -1076,9 +1272,9 @@
 },
 {
 "id": "c04",
-"start": 133.424,
+"start": 147.688,
 "line": "If you were born in America in 1970, the stock market went up almost ten times during your teens and twenties. Even after inflation.",
-"end": 142.023,
+"end": 156.287,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1098,7 +1294,7 @@
 {
 "name": "sfx/pencil.wav",
 "at": 1.6,
-"gain": -10.0
+"gain": -16.0
 },
 {
 "name": "riser",
@@ -1118,15 +1314,15 @@
 {
 "name": "sfx/pencil.wav",
 "at": 7.04,
-"gain": -8.0
+"gain": -16.0
 }
 ]
 },
 {
 "id": "c05",
-"start": 142.023,
+"start": 156.287,
 "line": "But if you were born in 1950, in those same years of your life... it went nowhere.",
-"end": 147.642,
+"end": 161.906,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1146,7 +1342,7 @@
 {
 "name": "sfx/pencil.wav",
 "at": 1.02,
-"gain": -10.0
+"gain": -16.0
 },
 {
 "name": "hit",
@@ -1156,15 +1352,15 @@
 {
 "name": "sfx/marker_s.wav",
 "at": 4.8,
-"gain": -6.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "c06",
-"start": 147.642,
+"start": 161.906,
 "line": "Same country. Same market. Two people who will argue at family dinners for the rest of their lives.",
-"end": 154.034,
+"end": 168.297,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1209,9 +1405,9 @@
 },
 {
 "id": "c07_1",
-"start": 154.034,
+"start": 168.297,
 "line": "What you've lived through is a tiny speck of everything that's ever happened with money.",
-"end": 158.614,
+"end": 172.877,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -1226,33 +1422,33 @@
 {
 "name": "sfx/marker_m.wav",
 "at": 1.5,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "c07_2",
-"start": 158.614,
+"start": 172.877,
 "line": "But it's maybe eighty percent of how you think the world works.",
-"end": 162.483,
+"end": 176.747,
 "sfx": [
 {
 "name": "sfx/marker_l.wav",
 "at": 0.6,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/circle.wav",
 "at": 2.3,
-"gain": -4.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "c08_1",
-"start": 162.483,
+"start": 176.747,
 "line": "So, look at yourself for a second. Maybe your first real lesson about money was a pandemic.",
-"end": 168.203,
+"end": 182.467,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1265,7 +1461,7 @@
 "sfx": [
 {
 "name": "pop",
-"at": 2.641,
+"at": 2.64,
 "gain": -9.0
 },
 {
@@ -1282,9 +1478,9 @@
 },
 {
 "id": "c08_2",
-"start": 168.203,
+"start": 182.467,
 "line": "Then prices that jumped, and rent that never came back down.",
-"end": 171.743,
+"end": 186.007,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -1299,17 +1495,17 @@
 {
 "name": "sfx/pencil_s.wav",
 "at": 0.42,
-"gain": -8.0
+"gain": -16.0
 },
 {
 "name": "pop",
-"at": 1.281,
+"at": 1.28,
 "gain": -8.0
 },
 {
 "name": "sfx/pencil_s.wav",
-"at": 1.681,
-"gain": -8.0
+"at": 1.68,
+"gain": -16.0
 },
 {
 "name": "stamp",
@@ -1320,9 +1516,9 @@
 },
 {
 "id": "c08_3",
-"start": 171.743,
+"start": 186.007,
 "line": "And now, a machine that wants your job.",
-"end": 174.468,
+"end": 188.731,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1353,9 +1549,9 @@
 },
 {
 "id": "c09",
-"start": 174.468,
+"start": 188.731,
 "line": "Of course you feel strange about money. You're not broken. You were trained.",
-"end": 179.226,
+"end": 193.49,
 "in": {
 "type": "iris",
 "dir": 1,
@@ -1370,7 +1566,7 @@
 {
 "name": "sfx/marker_s.wav",
 "at": 3.14,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "ding",
@@ -1380,15 +1576,15 @@
 {
 "name": "sfx/marker_s.wav",
 "at": 3.52,
-"gain": -5.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "c10",
-"start": 179.226,
+"start": 193.49,
 "line": "So before you judge anyone's spending, including your own, ask one question. What did the world teach them?",
-"end": 186.82,
+"end": 201.083,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1408,9 +1604,9 @@
 },
 {
 "id": "d01",
-"start": 186.82,
+"start": 201.083,
 "line": "Lesson two. Nothing is as good, or as bad, as it seems.",
-"end": 191.26,
+"end": 205.523,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -1441,9 +1637,9 @@
 },
 {
 "id": "d02_1",
-"start": 191.26,
+"start": 205.523,
 "line": "It's 1968. A school near Seattle does something almost no school on Earth has done.",
-"end": 197.98,
+"end": 212.243,
 "in": {
 "type": "iris",
 "dir": 1,
@@ -1451,44 +1647,84 @@
 },
 "amb": {
 "name": "ambience",
-"gain": -24.0
+"gain": -22.0
 },
 "sfx": [
 {
 "name": "bell",
-"at": 0.4,
-"gain": -12.0
+"at": 0.3,
+"gain": -9.0
 },
 {
 "name": "stamp",
-"at": 0.5,
+"at": 0.36,
+"gain": -6.0
+},
+{
+"name": "footstep",
+"at": 1.2,
+"gain": -14.0
+},
+{
+"name": "footstep",
+"at": 1.6,
+"gain": -14.0
+},
+{
+"name": "footstep",
+"at": 2.0,
+"gain": -14.0
+},
+{
+"name": "wood",
+"at": 2.1,
 "gain": -7.0
+},
+{
+"name": "stamp",
+"at": 4.24,
+"gain": -8.0
 }
 ]
 },
 {
 "id": "d02_2",
-"start": 197.98,
+"start": 212.243,
 "line": "It gets a computer.",
-"end": 199.324,
+"end": 213.587,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
 "sfx": [
 {
-"name": "glitch",
-"at": 0.0,
+"name": "wood",
+"at": 0.05,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 0.4,
+"gain": -2.0
+},
+{
+"name": "counter",
+"at": 0.6,
 "gain": -10.0
 },
 {
-"name": "hit",
-"at": 0.4,
-"gain": -4.0
+"name": "cheer",
+"at": 0.65,
+"gain": -14.0
 }
 ]
 },
 {
 "id": "d03_1",
-"start": 199.324,
+"start": 213.587,
 "line": "The mothers' club pays for it, with money from a rummage sale.",
-"end": 202.964,
+"end": 217.227,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1511,21 +1747,26 @@
 },
 {
 "name": "coins",
-"at": 0.6,
-"gain": -9.0
+"at": 0.8,
+"gain": -11.0
 },
 {
 "name": "coins",
 "at": 1.9,
-"gain": -11.0
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 2.62,
+"gain": -9.0
 }
 ]
 },
 {
 "id": "d03_2",
-"start": 202.964,
+"start": 217.227,
 "line": "And one of the students is thirteen years old. His name is Bill Gates.",
-"end": 207.376,
+"end": 221.64,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1551,9 +1792,9 @@
 },
 {
 "id": "d04_1",
-"start": 207.376,
+"start": 221.64,
 "line": "There were about three hundred million kids his age in the world.",
-"end": 211.376,
+"end": 225.64,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1579,9 +1820,9 @@
 },
 {
 "id": "d04_2",
-"start": 211.376,
+"start": 225.64,
 "line": "About three hundred of them went to that school. One in a million.",
-"end": 215.626,
+"end": 229.89,
 "sfx": [
 {
 "name": "whoosh",
@@ -1591,12 +1832,12 @@
 {
 "name": "sfx/circle.wav",
 "at": 1.1,
-"gain": -5.0
+"gain": -13.0
 },
 {
 "name": "sfx/pencil.wav",
 "at": 1.6,
-"gain": -9.0
+"gain": -16.0
 },
 {
 "name": "impact",
@@ -1607,9 +1848,9 @@
 },
 {
 "id": "d05",
-"start": 215.626,
+"start": 229.89,
 "line": "Gates said it himself. No Lakeside, no Microsoft.",
-"end": 220.171,
+"end": 234.434,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -1624,20 +1865,20 @@
 {
 "name": "sfx/marker_s.wav",
 "at": 1.88,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/marker_s.wav",
 "at": 3.04,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "d06",
-"start": 220.171,
+"start": 234.434,
 "line": "But Bill had a best friend there. Kent Evans. Just as good with computers. Just as ambitious.",
-"end": 226.511,
+"end": 240.774,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1673,9 +1914,9 @@
 },
 {
 "id": "d07_1",
-"start": 226.511,
+"start": 240.774,
 "line": "They spent hours on the phone, planning their future together.",
-"end": 230.271,
+"end": 244.534,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -1711,9 +1952,9 @@
 },
 {
 "id": "d07_2",
-"start": 230.271,
+"start": 244.534,
 "line": "Decades later, Bill still remembers Kent's number.",
-"end": 233.816,
+"end": 248.079,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1728,15 +1969,15 @@
 {
 "name": "sfx/pencil.wav",
 "at": 1.8,
-"gain": -9.0
+"gain": -16.0
 }
 ]
 },
 {
 "id": "d08",
-"start": 233.816,
+"start": 248.079,
 "line": "Kent never finished high school. He died in a mountain climbing accident. The odds of that were about one in a million, too.",
-"end": 241.991,
+"end": 256.254,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -1761,9 +2002,9 @@
 },
 {
 "id": "d09",
-"start": 241.991,
+"start": 256.254,
 "line": "Same school. Same talent. The same tiny odds, pulling in opposite directions.",
-"end": 247.487,
+"end": 261.75,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1789,9 +2030,9 @@
 },
 {
 "id": "d10_1",
-"start": 247.487,
+"start": 261.75,
 "line": "So when your feed shows you a twenty-three-year-old millionaire with five easy steps, remember:",
-"end": 252.647,
+"end": 266.91,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -1837,9 +2078,9 @@
 },
 {
 "id": "d10_2",
-"start": 252.647,
+"start": 266.91,
 "line": "the algorithm never shows you the thousands who followed the same five steps, and lost.",
-"end": 257.702,
+"end": 271.966,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -1869,9 +2110,9 @@
 },
 {
 "id": "d11_1",
-"start": 257.702,
+"start": 271.966,
 "line": "Be careful who you worship. Be careful who you look down on.",
-"end": 261.102,
+"end": 275.366,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -1886,20 +2127,20 @@
 {
 "name": "sfx/marker_m.wav",
 "at": 0.56,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/marker_m.wav",
 "at": 2.42,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "d11_2",
-"start": 261.102,
+"start": 275.366,
 "line": "And if you're struggling right now, go easy on the person in the mirror.",
-"end": 265.412,
+"end": 279.675,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -1914,15 +2155,15 @@
 {
 "name": "sfx/pencil.wav",
 "at": 1.84,
-"gain": -9.0
+"gain": -16.0
 }
 ]
 },
 {
 "id": "e01",
-"start": 265.412,
+"start": 279.675,
 "line": "Lesson three. And this one has ruined people far richer than you.",
-"end": 269.737,
+"end": 284.0,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -1953,9 +2194,9 @@
 },
 {
 "id": "e02_1",
-"start": 269.737,
+"start": 284.0,
 "line": "At a billionaire's party, the writer Kurt Vonnegut tells his friend, Joseph Heller, that their host made more money in one day",
-"end": 276.877,
+"end": 291.14,
 "in": {
 "type": "iris",
 "dir": 1,
@@ -2000,9 +2241,9 @@
 },
 {
 "id": "e02_2",
-"start": 276.877,
+"start": 291.14,
 "line": "than Heller's famous novel earned in its entire history.",
-"end": 280.368,
+"end": 294.631,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2033,9 +2274,9 @@
 },
 {
 "id": "e03",
-"start": 280.368,
+"start": 294.631,
 "line": "Heller says: Yes. But I have something he will never have.",
-"end": 284.508,
+"end": 298.771,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -2051,9 +2292,9 @@
 },
 {
 "id": "e04",
-"start": 284.508,
+"start": 298.771,
 "line": "Enough.",
-"end": 286.448,
+"end": 300.712,
 "in": {
 "type": "cut",
 "dir": 1,
@@ -2062,9 +2303,9 @@
 },
 {
 "id": "e05_1",
-"start": 286.448,
+"start": 300.712,
 "line": "Rajat Gupta never found that word. He was orphaned as a teenager in Kolkata,",
-"end": 291.268,
+"end": 305.532,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -2089,9 +2330,9 @@
 },
 {
 "id": "e05_2",
-"start": 291.268,
+"start": 305.532,
 "line": "and by his mid-forties, he was running McKinsey, one of the most powerful firms in the world.",
-"end": 296.206,
+"end": 310.469,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2137,9 +2378,9 @@
 },
 {
 "id": "e06_1",
-"start": 296.206,
+"start": 310.469,
 "line": "By 2008, he was reportedly worth a hundred million dollars.",
-"end": 301.046,
+"end": 315.309,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2170,9 +2411,9 @@
 },
 {
 "id": "e06_2",
-"start": 301.046,
+"start": 315.309,
 "line": "But he wanted to be a billionaire.",
-"end": 303.55,
+"end": 317.814,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -2193,9 +2434,9 @@
 },
 {
 "id": "e07",
-"start": 303.55,
+"start": 317.814,
 "line": "That year, on a private Goldman Sachs board call, he learned a secret: Warren Buffett was about to invest five billion dollars.",
-"end": 312.099,
+"end": 326.363,
 "in": {
 "type": "slide",
 "dir": -1,
@@ -2235,9 +2476,9 @@
 },
 {
 "id": "e08_1",
-"start": 312.099,
+"start": 326.363,
 "line": "Sixteen seconds after hanging up, he called a hedge fund manager.",
-"end": 316.559,
+"end": 330.823,
 "in": {
 "type": "flash",
 "dir": 1,
@@ -2268,9 +2509,9 @@
 },
 {
 "id": "e08_2",
-"start": 316.559,
+"start": 330.823,
 "line": "He was convicted of insider trading, and went to prison.",
-"end": 320.095,
+"end": 334.358,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -2301,9 +2542,9 @@
 },
 {
 "id": "e09",
-"start": 320.095,
+"start": 334.358,
 "line": "He risked everything he had and needed, for money he didn't have, and didn't need.",
-"end": 325.794,
+"end": 340.058,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -2318,20 +2559,20 @@
 {
 "name": "sfx/marker_m.wav",
 "at": 1.02,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/marker_l.wav",
 "at": 2.82,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "e10",
-"start": 325.794,
+"start": 340.058,
 "line": "Now, you're probably not about to break the law. But you carry the same trap around in your pocket.",
-"end": 332.197,
+"end": 346.461,
 "in": {
 "type": "iris",
 "dir": 1,
@@ -2344,37 +2585,37 @@
 "gain": -13.0
 },
 {
-"name": "pop",
-"at": 0.9,
-"gain": -13.0
-},
-{
-"name": "pop",
-"at": 1.5,
-"gain": -13.0
+"name": "stamp",
+"at": 2.04,
+"gain": -9.0
 },
 {
 "name": "whoosh",
 "at": 3.6,
-"gain": -8.0
-},
-{
-"name": "boing",
-"at": 4.3,
 "gain": -9.0
 },
 {
+"name": "metal",
+"at": 4.38,
+"gain": -3.0
+},
+{
 "name": "hit",
+"at": 4.4,
+"gain": -5.0
+},
+{
+"name": "phonebuzz",
 "at": 5.44,
-"gain": -6.0
+"gain": -12.0
 }
 ]
 },
 {
 "id": "e11_1",
-"start": 332.197,
+"start": 346.461,
 "line": "We used to compare ourselves to our street.",
-"end": 334.857,
+"end": 349.121,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2399,9 +2640,9 @@
 },
 {
 "id": "e11_2",
-"start": 334.857,
+"start": 349.121,
 "line": "Now we compare ourselves to eight billion people's best day... before breakfast.",
-"end": 339.69,
+"end": 353.953,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -2445,15 +2686,15 @@
 {
 "name": "sfx/pencil.wav",
 "at": 3.18,
-"gain": -7.0
+"gain": -16.0
 }
 ]
 },
 {
 "id": "e12_1",
-"start": 339.69,
+"start": 353.953,
 "line": "You get the raise. The goalpost moves. You get the apartment. The goalpost moves.",
-"end": 345.05,
+"end": 359.313,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2513,9 +2754,9 @@
 },
 {
 "id": "e12_2",
-"start": 345.05,
+"start": 359.313,
 "line": "The hardest financial skill, Housel says, is getting the goalpost to stop.",
-"end": 350.18,
+"end": 364.444,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -2530,20 +2771,20 @@
 {
 "name": "sfx/marker_l.wav",
 "at": 2.46,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/marker_s.wav",
 "at": 4.1,
-"gain": -3.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "f01",
-"start": 350.18,
+"start": 364.444,
 "line": "Which brings us to the last lesson. And to a man the world just lost.",
-"end": 355.697,
+"end": 369.961,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -2569,9 +2810,9 @@
 },
 {
 "id": "f02",
-"start": 355.697,
+"start": 369.961,
 "line": "On December first, 2026, Warren Buffett died. He was ninety-six.",
-"end": 361.701,
+"end": 375.964,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -2587,9 +2828,9 @@
 },
 {
 "id": "f03_1",
-"start": 361.701,
+"start": 375.964,
 "line": "More than two thousand books have been written about how he picked stocks.",
-"end": 366.241,
+"end": 380.504,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2635,9 +2876,9 @@
 },
 {
 "id": "f03_2",
-"start": 366.241,
+"start": 380.504,
 "line": "Most of them miss the simplest part. He started when he was ten. And he never really stopped.",
-"end": 371.816,
+"end": 386.079,
 "in": {
 "type": "iris",
 "dir": 1,
@@ -2667,9 +2908,9 @@
 },
 {
 "id": "f04_1",
-"start": 371.816,
+"start": 386.079,
 "line": "When Housel wrote his book, Buffett was worth eighty-four and a half billion dollars.",
-"end": 376.856,
+"end": 391.119,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2684,7 +2925,7 @@
 {
 "name": "sfx/pencil.wav",
 "at": 0.4,
-"gain": -10.0
+"gain": -16.0
 },
 {
 "name": "riser",
@@ -2700,19 +2941,19 @@
 },
 {
 "id": "f04_2",
-"start": 376.856,
+"start": 391.119,
 "line": "More than eighty-four billion of that came after his fiftieth birthday.",
-"end": 381.62,
+"end": 395.883,
 "sfx": [
 {
 "name": "sfx/marker_l.wav",
 "at": 0.8,
-"gain": -4.0
+"gain": -13.0
 },
 {
 "name": "sfx/pencil_s.wav",
 "at": 1.6,
-"gain": -9.0
+"gain": -16.0
 },
 {
 "name": "stamp",
@@ -2728,9 +2969,9 @@
 },
 {
 "id": "f05_1",
-"start": 381.62,
+"start": 395.883,
 "line": "Now imagine he'd been normal. He spends his twenties finding himself, starts at thirty with twenty-five thousand dollars,",
-"end": 388.86,
+"end": 403.123,
 "in": {
 "type": "iris",
 "dir": 1,
@@ -2765,9 +3006,9 @@
 },
 {
 "id": "f05_2",
-"start": 388.86,
+"start": 403.123,
 "line": "earns the same incredible returns, and retires at sixty to play golf.",
-"end": 393.473,
+"end": 407.736,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2807,9 +3048,9 @@
 },
 {
 "id": "f06",
-"start": 393.473,
+"start": 407.736,
 "line": "He'd have ended up with about twelve million. Not eighty-four billion. Ninety-nine point nine percent less.",
-"end": 400.565,
+"end": 414.828,
 "in": {
 "type": "tear",
 "dir": 1,
@@ -2829,7 +3070,7 @@
 {
 "name": "sfx/pencil_s.wav",
 "at": 1.34,
-"gain": -9.0
+"gain": -16.0
 },
 {
 "name": "riser",
@@ -2850,9 +3091,9 @@
 },
 {
 "id": "f07",
-"start": 400.565,
+"start": 414.828,
 "line": "His skill was investing. But his secret... was time.",
-"end": 405.059,
+"end": 419.323,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -2862,25 +3103,25 @@
 {
 "name": "sfx/marker_s.wav",
 "at": 0.52,
-"gain": -4.0
+"gain": -13.0
 },
 {
 "name": "sfx/marker_s.wav",
 "at": 2.7,
-"gain": -3.0
+"gain": -13.0
 },
 {
 "name": "sfx/circle.wav",
 "at": 3.55,
-"gain": -4.0
+"gain": -13.0
 }
 ]
 },
 {
 "id": "f08_1",
-"start": 405.059,
+"start": 419.323,
 "line": "Our brains can't feel this. Eight plus eight, nine times over? Easy. Seventy-two.",
-"end": 410.829,
+"end": 425.093,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2890,12 +3131,12 @@
 {
 "name": "sfx/chalk.wav",
 "at": 1.78,
-"gain": -4.0
+"gain": -12.0
 },
 {
 "name": "sfx/pencil_s.wav",
 "at": 5.08,
-"gain": -6.0
+"gain": -16.0
 },
 {
 "name": "ding",
@@ -2906,9 +3147,9 @@
 },
 {
 "id": "f08_2",
-"start": 410.829,
+"start": 425.093,
 "line": "Eight times eight, nine times over? A hundred and thirty-four million.",
-"end": 416.108,
+"end": 430.371,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -2918,7 +3159,7 @@
 {
 "name": "sfx/chalk.wav",
 "at": 0.25,
-"gain": -4.0
+"gain": -12.0
 },
 {
 "name": "riser",
@@ -2939,9 +3180,9 @@
 },
 {
 "id": "f09",
-"start": 416.108,
+"start": 430.371,
 "line": "And in 2027, everything is built to interrupt you. The buy button. The breaking news. The market that never sleeps.",
-"end": 425.296,
+"end": 439.56,
 "in": {
 "type": "slide",
 "dir": 1,
@@ -2996,9 +3237,9 @@
 },
 {
 "id": "f10",
-"start": 425.296,
+"start": 439.56,
 "line": "When the most powerful force in money asks only one thing of you. Leave it alone.",
-"end": 431.781,
+"end": 446.044,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -3023,9 +3264,9 @@
 },
 {
 "id": "g01_1",
-"start": 431.781,
+"start": 446.044,
 "line": "And that is exactly what a janitor in Vermont did. A little money, in boring, solid companies, for decades.",
-"end": 439.181,
+"end": 453.444,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -3075,9 +3316,9 @@
 },
 {
 "id": "g01_2",
-"start": 439.181,
+"start": 453.444,
 "line": "One log at a time.",
-"end": 441.071,
+"end": 455.334,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -3097,9 +3338,9 @@
 },
 {
 "id": "g02_1",
-"start": 441.071,
+"start": 455.334,
 "line": "He didn't have Richard's degree. He didn't have Bill's school. He just knew what was enough,",
-"end": 445.711,
+"end": 459.974,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -3135,9 +3376,9 @@
 },
 {
 "id": "g02_2",
-"start": 445.711,
+"start": 459.974,
 "line": "and he gave it time.",
-"end": 447.633,
+"end": 461.897,
 "in": {
 "type": "fade",
 "dir": 1,
@@ -3157,9 +3398,9 @@
 },
 {
 "id": "g03",
-"start": 447.633,
+"start": 461.897,
 "line": "So tonight, don't open a trading app. Take a piece of paper, and finish one sentence. For me, enough is...",
-"end": 455.181,
+"end": 469.444,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -3188,15 +3429,15 @@
 {
 "name": "sfx/pencil.wav",
 "at": 5.28,
-"gain": -3.0
+"gain": -16.0
 }
 ]
 },
 {
 "id": "g04_1",
-"start": 455.181,
+"start": 469.444,
 "line": "But getting money is only half the story. In 1929, one man made the equivalent of three billion dollars, in a single day.",
-"end": 464.061,
+"end": 478.324,
 "in": {
 "type": "whip",
 "dir": 1,
@@ -3237,9 +3478,9 @@
 },
 {
 "id": "g04_2",
-"start": 464.061,
+"start": 478.324,
 "line": "Four years later, he'd lost everything.",
-"end": 466.664,
+"end": 480.928,
 "in": {
 "type": "dip",
 "dir": 1,
@@ -3265,9 +3506,9 @@
 },
 {
 "id": "g05",
-"start": 466.664,
+"start": 480.928,
 "line": "Getting rich, and staying rich, are two completely different skills. That's part two.",
-"end": 478.094,
+"end": 492.357,
 "in": {
 "type": "fade",
 "dir": 1,
