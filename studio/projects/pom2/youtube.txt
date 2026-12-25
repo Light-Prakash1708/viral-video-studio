@@ -34,7 +34,7 @@ Federal Reserve, Economic Well-Being of U.S. Households (May 2026)
 LendingTree, buy now, pay later late-payment survey (March 2026)
 
 CREDITS
-Photos: crowd outside the NYSE, 1929, and Jesse Livermore (public domain); Bundesarchiv, Bild 101I-218-0525-05 / CC BY-SA 3.0 DE; Charlie Munger, Wikimedia Commons, CC BY 2.0; Warren Buffett, White House video still, 2010; Walt Disney, 1946, Wikimedia Commons
+Photos: crowd outside the NYSE, 1929, and Jesse Livermore (public domain); Bundesarchiv, Bild 101I-218-0525-05 / CC BY-SA 3.0 DE; Charlie Munger, photo by [ADD PHOTOGRAPHER NAME], Wikimedia Commons, CC BY 2.0; Warren Buffett, White House video still, 2010; Walt Disney, 1946, Wikimedia Commons
 Clips: cottonbro studio, Kampus Production, Alex Moliski / Pexels
 Stories and quotes from the book are used for commentary and review. This video is for education and is not financial advice.
 
@@ -46,3 +46,6 @@ Five lessons on one page: save, choose a plan you can sleep with, start now, spe
 UPLOAD NOTES
 - The narrator's voice is AI-generated. Answer YouTube's altered-content question honestly for your upload.
 - Link Part 1 in the end screen and in the first line of the pinned comment.
+- BEFORE PUBLISHING, two photo credits to check on Wikimedia Commons:
+  1. "File:Charlie Munger (cropped).jpg": CC BY 2.0 requires the photographer's name. Copy it from the page's Author field into the credits above.
+  2. "File:Walt Disney 1946.JPG": described as a Boy Scouts of America publicity photo. The exact licence was not confirmed.
