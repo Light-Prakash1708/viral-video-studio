@@ -1,8 +1,8 @@
-a000 | in=fade:1:.6 | amb=roomtone:-24 | sfx=shimmer@.5:-12, whoosh@1.0:-14, riser@1.2:-15, impact@w(one):-3, impact@w(story):-3
-a00_1 | in=whip | sfx=whoosh@-0.1:-8, swish@.6:-12, stamp@w(swept):-6, whoosh@w(other)-.2:-7, impact@w(other):-7, stamp@w(star):-6
-a00_2 | in=cut | sfx=swish@0:-8, impact@w(eight):-3, coins@w(eight)+.1:-6, hit@w(bankrupt):-2, thunder@w(bankrupt)+.05:-10
-a00_3 | in=whip | sfx=whoosh@-0.1:-8, impact@w(guess):-3, impact@w(guess)+.2:-3, boing@.7:-14
-a01 | in=flash | amb=wind:-22 | sfx=sfx/projector.wav@0:-18, stamp@.3:-9, pop@w(janitor):-7, stamp@w(town):-9, stamp@w(ninety):-6
+a000 | in=fade:1:.6 | amb=roomtone:-24 | sfx=shimmer@.5:-15, whoosh@w(one)-.45:-19, shimmer@w(one)-.1:-18
+a00_1 | in=fade:1:.7 | sfx=swish@.7:-17, paper@w(swept)-.2:-17, whoosh@w(other)-.35:-18, paper@w(star)-.2:-17
+a00_2 | in=fade:1:.5 | sfx=paper@w(eight)-.2:-16, coins@w(eight)+.15:-17, paper@w(bankrupt)-.2:-16
+a00_3 | in=fade:1:.45 | sfx=whoosh@-.05:-19
+a01 | in=fade:1:.7 | amb=wind:-22 | sfx=sfx/projector.wav@0:-19, paper@.1:-17, swish@w(janitor)-.1:-17, paper@w(town)-.2:-18, paper@w(ninety)-.2:-17
 a02_1 | in=tear | sfx=paper@-0.1:-8, carpass@0:-12, ding@0.75:-14, stamp@.6:-9
 a02_2 | in=slide:1 | sfx=whoosh@-0.15:-10, pencil.wav@.3:-16, swish@.5:-12, swish@1.2:-12, swish@1.9:-13, stamp@w(seventeen):-9
 a02_3 | in=slide:-1 | amb=wind:-26 | sfx=whoosh@-0.15:-10, wood@.72:-3, wood@1.82:-3, wood@2.9:-3

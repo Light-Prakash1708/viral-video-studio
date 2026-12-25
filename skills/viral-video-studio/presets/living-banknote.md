@@ -15,6 +15,10 @@ whose value is the lesson number; red/teal label strips; small source line botto
 - Text energy: `strip()` slams in with impact lines, `slam()` is the giant extruded word for the loudest beats, `quake()` shakes the frame on its cue.
 - `pop()` returns exactly 0 before its cue; test `k > 0` before drawing anything that is not scaled by it.
 
+- Hooks use calm motion (user feedback: slamming text at the start felt forced). Set `softShots` in config.json to a regex of
+  shot ids: text then fades and glides in over about a second, with no shake, overshoot or impact lines. Pair it with `in=fade`
+  transitions and quiet paper / whoosh / shimmer cues instead of impacts.
+
 **Sound rules (user feedback)** the marker is a soft felt swipe with nothing above ~2.6 kHz. Set `sfx.fitVoice: true`: every
 effect gets a ceiling under the narrator and the speech band dips while they talk. Aim for voice 15+ dB above the bed.
 

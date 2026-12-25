@@ -1,7 +1,7 @@
 // one import for shot files
 export * from './kit.js'; import './clips.js'; import * as K from './kit.js'; import * as T from './toon.js'; import * as W from './sets.js'; import { registerShot } from '../core.js';
 export { K, T, W }; export const who = T.who; export const sin = Math.sin;
-export const D = (id, fn) => registerShot(id, { draw(g, t, info) { fn(g, t, info); K.finish(g); } });
+export const D = (id, fn) => registerShot(id, { draw(g, t, info) { const S = K.E.cfg?.softShots; K.setSoft(S && new RegExp(S).test(id)); fn(g, t, info); K.finish(g); K.setSoft(false); } });
 const { C } = K;
 // chapter card: a banknote flips in, its value is the lesson number
 export function chapter(g, t, i, { n, title, sub = '', col = C.green, back = [C.teal, '#1D5A5E'], im = null }) { K.banner(g, t, back[0], back[1], C.white); K.scraps(g, t + 3, 26, ['#CFE0B4', C.mint, C.gold], { size: 20, vy: 90 }); const k = K.pop(t, .1, .7), z = 1 + t * .012; g.save(); g.translate(960, 470); g.scale(z, z); K.bill(g, 0, (1 - k) * 760, 1180, t, { r: -.035 + (1 - k) * .5, val: String(n), title: 'LESSON ' + ['ZERO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE'][n], im, col }); g.restore(); K.strip(g, title, 960, 880, t, .55, { size: 116, f: 'abril', bgc: C.red, sp: 1 }); if (sub) K.tx(g, sub, 960, 1010, { f: 'play', size: 52, col: C.white, a: K.inn(t, .9), stroke: 7, scol: back[1] }); }

@@ -19,32 +19,22 @@
 {
 "name": "shimmer",
 "at": 0.3,
-"gain": -13.0
+"gain": -15.0
 },
 {
-"name": "stamp",
-"at": 0.25,
-"gain": -9.0
-},
-{
-"name": "riser",
-"at": 1.26,
-"gain": -14.0
-},
-{
-"name": "impact",
-"at": 2.66,
-"gain": -3.0
+"name": "whoosh",
+"at": 2.26,
+"gain": -18.0
 },
 {
 "name": "coins",
-"at": 2.76,
-"gain": -8.0
+"at": 2.86,
+"gain": -16.0
 },
 {
-"name": "impact",
-"at": 4.7,
-"gain": -4.0
+"name": "whoosh",
+"at": 4.3,
+"gain": -19.0
 }
 ]
 },
@@ -54,25 +44,20 @@
 "line": "Four years later, he was broke.",
 "end": 7.74,
 "in": {
-"type": "cut",
+"type": "fade",
 "dir": 1,
-"dur": 0.5
+"dur": 0.6
 },
 "sfx": [
 {
-"name": "stamp",
-"at": 0.1,
-"gain": -8.0
+"name": "paper",
+"at": 0.05,
+"gain": -18.0
 },
 {
-"name": "hit",
-"at": 1.54,
-"gain": -2.0
-},
-{
-"name": "thunder",
-"at": 1.54,
-"gain": -10.0
+"name": "whoosh",
+"at": 1.09,
+"gain": -17.0
 }
 ]
 },
@@ -82,30 +67,20 @@
 "line": "This book explains what he got wrong.",
 "end": 10.156,
 "in": {
-"type": "whip",
+"type": "fade",
 "dir": 1,
-"dur": 0.35
+"dur": 0.7
 },
 "sfx": [
 {
-"name": "whoosh",
-"at": -0.1,
-"gain": -8.0
-},
-{
 "name": "shimmer",
 "at": 0.5,
-"gain": -13.0
+"gain": -16.0
 },
 {
-"name": "impact",
-"at": 1.19,
-"gain": -5.0
-},
-{
-"name": "impact",
-"at": 1.44,
-"gain": -4.0
+"name": "whoosh",
+"at": 0.94,
+"gain": -18.0
 }
 ]
 },
@@ -115,9 +90,9 @@
 "line": "October twenty-ninth, nineteen twenty-nine. Wall Street, in panic.",
 "end": 15.347,
 "in": {
-"type": "flash",
+"type": "fade",
 "dir": 1,
-"dur": 0.5
+"dur": 0.8
 },
 "amb": {
 "name": "murmur",
@@ -130,19 +105,19 @@
 "gain": -18.0
 },
 {
-"name": "impact",
-"at": 0.25,
-"gain": -5.0
+"name": "paper",
+"at": 0.1,
+"gain": -17.0
 },
 {
-"name": "stamp",
-"at": 3.0,
-"gain": -8.0
+"name": "paper",
+"at": 2.8,
+"gain": -18.0
 },
 {
-"name": "hit",
-"at": 4.22,
-"gain": -3.0
+"name": "whoosh",
+"at": 3.82,
+"gain": -15.0
 }
 ]
 },

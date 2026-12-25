@@ -19,27 +19,17 @@
 {
 "name": "shimmer",
 "at": 0.5,
-"gain": -12.0
-},
-{
-"name": "whoosh",
-"at": 1.0,
-"gain": -14.0
-},
-{
-"name": "riser",
-"at": 1.2,
 "gain": -15.0
 },
 {
-"name": "impact",
-"at": 3.84,
-"gain": -3.0
+"name": "whoosh",
+"at": 3.39,
+"gain": -19.0
 },
 {
-"name": "impact",
-"at": 4.14,
-"gain": -3.0
+"name": "shimmer",
+"at": 3.74,
+"gain": -18.0
 }
 ]
 },
@@ -49,40 +39,30 @@
 "line": "One of these men swept floors. The other was a star on Wall Street.",
 "end": 10.28,
 "in": {
-"type": "whip",
+"type": "fade",
 "dir": 1,
-"dur": 0.35
+"dur": 0.7
 },
 "sfx": [
 {
-"name": "whoosh",
-"at": -0.1,
-"gain": -8.0
-},
-{
 "name": "swish",
-"at": 0.6,
-"gain": -12.0
+"at": 0.7,
+"gain": -17.0
 },
 {
-"name": "stamp",
-"at": 0.82,
-"gain": -6.0
+"name": "paper",
+"at": 0.62,
+"gain": -17.0
 },
 {
 "name": "whoosh",
-"at": 2.06,
-"gain": -7.0
+"at": 1.91,
+"gain": -18.0
 },
 {
-"name": "impact",
-"at": 2.26,
-"gain": -7.0
-},
-{
-"name": "stamp",
-"at": 2.78,
-"gain": -6.0
+"name": "paper",
+"at": 2.58,
+"gain": -17.0
 }
 ]
 },
@@ -92,35 +72,25 @@
 "line": "One died with eight million dollars. The other went bankrupt.",
 "end": 13.54,
 "in": {
-"type": "cut",
+"type": "fade",
 "dir": 1,
 "dur": 0.5
 },
 "sfx": [
 {
-"name": "swish",
-"at": 0.0,
-"gain": -8.0
-},
-{
-"name": "impact",
-"at": 0.78,
-"gain": -3.0
+"name": "paper",
+"at": 0.58,
+"gain": -16.0
 },
 {
 "name": "coins",
-"at": 0.88,
-"gain": -6.0
+"at": 0.93,
+"gain": -17.0
 },
 {
-"name": "hit",
-"at": 2.6,
-"gain": -2.0
-},
-{
-"name": "thunder",
-"at": 2.65,
-"gain": -10.0
+"name": "paper",
+"at": 2.4,
+"gain": -16.0
 }
 ]
 },
@@ -130,30 +100,15 @@
 "line": "Guess which.",
 "end": 14.743,
 "in": {
-"type": "whip",
+"type": "fade",
 "dir": 1,
-"dur": 0.35
+"dur": 0.45
 },
 "sfx": [
 {
 "name": "whoosh",
-"at": -0.1,
-"gain": -8.0
-},
-{
-"name": "impact",
-"at": 0.12,
-"gain": -3.0
-},
-{
-"name": "impact",
-"at": 0.32,
-"gain": -3.0
-},
-{
-"name": "boing",
-"at": 0.7,
-"gain": -14.0
+"at": -0.05,
+"gain": -19.0
 }
 ]
 },
@@ -163,9 +118,9 @@
 "line": "In 2014, a janitor died in a small town in Vermont. He was ninety-two.",
 "end": 20.754,
 "in": {
-"type": "flash",
+"type": "fade",
 "dir": 1,
-"dur": 0.5
+"dur": 0.7
 },
 "amb": {
 "name": "wind",
@@ -175,27 +130,27 @@
 {
 "name": "sfx/projector.wav",
 "at": 0.0,
+"gain": -19.0
+},
+{
+"name": "paper",
+"at": 0.1,
+"gain": -17.0
+},
+{
+"name": "swish",
+"at": 1.56,
+"gain": -17.0
+},
+{
+"name": "paper",
+"at": 2.82,
 "gain": -18.0
 },
 {
-"name": "stamp",
-"at": 0.3,
-"gain": -9.0
-},
-{
-"name": "pop",
-"at": 1.66,
-"gain": -7.0
-},
-{
-"name": "stamp",
-"at": 3.02,
-"gain": -9.0
-},
-{
-"name": "stamp",
-"at": 4.9,
-"gain": -6.0
+"name": "paper",
+"at": 4.7,
+"gain": -17.0
 }
 ]
 },

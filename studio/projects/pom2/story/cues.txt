@@ -1,7 +1,7 @@
-a000_1 | in=fade:1:.6 | amb=roomtone:-24 | sfx=shimmer@.3:-13, stamp@.25:-9, riser@w(three)-1.4:-14, impact@w(three):-3, coins@w(three)+.1:-8, impact@w(single):-4
-a000_2 | in=cut | sfx=stamp@.1:-8, hit@w(broke):-2, thunder@w(broke):-10
-a000_3 | in=whip | sfx=whoosh@-.1:-8, shimmer@.5:-13, impact@w(wrong)-.25:-5, impact@w(wrong):-4
-a01 | in=flash | amb=murmur:-20 | sfx=sfx/projector.wav@0:-18, impact@.25:-5, stamp@w(wall):-8, hit@w(panic):-3
+a000_1 | in=fade:1:.6 | amb=roomtone:-24 | sfx=shimmer@.3:-15, whoosh@w(three)-.4:-18, coins@w(three)+.2:-16, whoosh@w(single)-.4:-19
+a000_2 | in=fade:1:.6 | sfx=paper@.05:-18, whoosh@w(broke)-.45:-17
+a000_3 | in=fade:1:.7 | sfx=shimmer@.5:-16, whoosh@w(wrong)-.5:-18
+a01 | in=fade:1:.8 | amb=murmur:-20 | sfx=sfx/projector.wav@0:-18, paper@.1:-17, paper@w(wall)-.2:-18, whoosh@w(panic)-.4:-15
 a02_1 | in=tear | amb=wind:-26 | sfx=paper@-.1:-8, footstep@.6:-12, footstep@1.1:-12, footstep@1.6:-12, footstep@2.1:-12, stamp@.4:-10, stamp@w(crying)-.3:-9
 a02_2 | in=slide:1 | sfx=whoosh@-.1:-10, stamp@.5:-10, door@w(mother):-9, stamp@w(mother):-10, gasp@w(screaming):-6, hit@w(screaming):-6
 a03 | in=cut | sfx=whoosh@.05:-8, paper@.5:-5, impact@.55:-7, impact@w(everything):-4

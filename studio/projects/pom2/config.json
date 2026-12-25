@@ -24,5 +24,6 @@
  },
  "loudness": -14,
  "voiceover": "input/voiceover.wav",
- "duration": 446.442
+ "duration": 446.442,
+ "softShots": "^a0(0|1$)"
 }
