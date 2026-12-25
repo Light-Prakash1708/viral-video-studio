@@ -1,5 +1,6 @@
 # ---- COLD OPEN
-a01 | .5 | voice=deep fx=radio ex=.6 || October twenty-ninth, nineteen twenty-nine. Wall Street, in panic.
+a000 | .6 | ex=.65 || This man made the equivalent of three billion dollars... in a single day. | Four years later, he was broke. | This book explains what he got wrong.
+a01 | .4 | ex=.6 || October twenty-ninth, nineteen twenty-nine. Wall Street, in panic.
 a02 | .3 || A man comes home to his mansion in New York. His wife is at the door, crying. | His children are crying. Her mother is hiding in another room, screaming.
 a03 | .4 || They've heard the news. They think they've lost everything.
 a04 | .6 || Jesse Livermore just stands there, confused. And then he understands.
