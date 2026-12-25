@@ -1,0 +1,72 @@
+# id | gap after | options || text   ("|" inside text = picture cut)
+# ---- COLD OPEN
+a01 | .25 | ex=.5 || In 2014, a janitor died in a small town in Vermont. He was ninety-two.
+a02 | .3 || He'd pumped gas for twenty-five years, | then swept floors at JCPenney for seventeen more. | His favourite hobby was chopping firewood.
+a03 | .5 || Then... they opened his will.
+a04 | .45 | ex=.7 || Ronald Read had eight million dollars.
+a05 | .55 || He gave most of it to the town library and the local hospital. | People who knew him were baffled. No lottery win. No rich uncle. No secret.
+a06 | .25 || Now, meet Richard. Harvard. An M.B.A. A star executive at Merrill Lynch, | so successful that he retired in his forties.
+a07 | .35 || He borrowed heavily to expand a house with eleven bathrooms, two elevators, and two swimming pools. | It cost over ninety thousand dollars a month to run.
+a08 | .6 | ex=.65 || Then came 2008. | And Richard went bankrupt.
+a09 | .35 || So a janitor, with no training and no connections, beat a Wall Street executive... at money.
+a10 | .5 | ex=.7 || Try that in any other job. You will never hear about a janitor who performed a better heart transplant than a Harvard surgeon.
+a11 | .5 || But with money, it happens. And the reason why might be the most useful thing you learn this year.
+a12 | 1.1 || This is The Psychology of Money, by Morgan Housel. Part one: why smart people go broke.
+# ---- WHY NOW
+b01 | .3 || It's almost 2027. | Your phone can now trade stocks twenty-three hours a day. | An A.I. will write you a budget in four seconds.
+b02 | .4 || Nobody in history has ever had this much financial information. | And Americans have never owed more on their credit cards. One point two nine trillion dollars.
+b03 | .7 | ex=.6 || So information was never the problem. We were.
+b04 | .9 || Housel's big idea fits in one sentence. Doing well with money has little to do with how smart you are, | and a lot to do with how you behave.
+# ---- 1 NOBODY IS CRAZY
+c01 | .4 || Lesson one. Nobody is crazy.
+c02 | .35 | ex=.65 || Think about the person whose money habits drive you mad. The uncle who only trusts gold. | The friend who's all in on crypto. | The mum who hides cash in a biscuit tin.
+c03 | .5 || They're not stupid. They just grew up watching a different movie.
+c04 | .3 || If you were born in America in 1970, the stock market went up almost ten times during your teens and twenties. Even after inflation.
+c05 | .4 || But if you were born in 1950, in those same years of your life... it went nowhere.
+c06 | .45 | ex=.65 || Same country. Same market. Two people who will argue at family dinners for the rest of their lives.
+c07 | .5 || What you've lived through is a tiny speck of everything that's ever happened with money. | But it's maybe eighty percent of how you think the world works.
+c08 | .35 || So, look at yourself for a second. Maybe your first real lesson about money was a pandemic. | Then prices that jumped, and rent that never came back down. | And now, a machine that wants your job.
+c09 | .6 | ex=.45 || Of course you feel strange about money. You're not broken. You were trained.
+c10 | .9 || So before you judge anyone's spending, including your own, ask one question. What did the world teach them?
+# ---- 2 LUCK AND RISK
+d01 | .4 || Lesson two. Nothing is as good, or as bad, as it seems.
+d02 | .35 || It's 1968. A school near Seattle does something almost no school on Earth has done. | It gets a computer.
+d03 | .3 || The mothers' club pays for it, with money from a rummage sale. | And one of the students is thirteen years old. His name is Bill Gates.
+d04 | .4 || There were about three hundred million kids his age in the world. | About three hundred of them went to that school. One in a million.
+d05 | .5 || Gates said it himself. No Lakeside, no Microsoft.
+d06 | .3 | ex=.5 || But Bill had a best friend there. Kent Evans. Just as good with computers. Just as ambitious.
+d07 | .4 | ex=.45 || They spent hours on the phone, planning their future together. | Decades later, Bill still remembers Kent's number.
+d08 | .9 | ex=.35 || Kent never finished high school. He died in a mountain climbing accident. The odds of that were about one in a million, too.
+d09 | .6 | ex=.4 || Same school. Same talent. The same tiny odds, pulling in opposite directions.
+d10 | .45 || So when your feed shows you a twenty-three-year-old millionaire with five easy steps, remember: | the algorithm never shows you the thousands who followed the same five steps, and lost.
+d11 | .9 | ex=.45 || Be careful who you worship. Be careful who you look down on. | And if you're struggling right now, go easy on the person in the mirror.
+# ---- 3 NEVER ENOUGH
+e01 | .4 || Lesson three. And this one has ruined people far richer than you.
+e02 | .3 || At a billionaire's party, the writer Kurt Vonnegut tells his friend, Joseph Heller, that their host made more money in one day | than Heller's famous novel earned in its entire history.
+e03 | .7 | ex=.45 || Heller says: Yes. But I have something he will never have.
+e04 | 1.3 | ex=.4 fx=hall || Enough.
+e05 | .3 || Rajat Gupta never found that word. He was orphaned as a teenager in Kolkata, | and by his mid-forties, he was running McKinsey, one of the most powerful firms in the world.
+e06 | .35 || By 2008, he was reportedly worth a hundred million dollars. | But he wanted to be a billionaire.
+e07 | .3 || That year, on a private Goldman Sachs board call, he learned a secret: Warren Buffett was about to invest five billion dollars.
+e08 | .5 | ex=.65 || Sixteen seconds after hanging up, he called a hedge fund manager. | He was convicted of insider trading, and went to prison.
+e09 | .6 | ex=.45 || He risked everything he had and needed, for money he didn't have, and didn't need.
+e10 | .35 || Now, you're probably not about to break the law. But you carry the same trap around in your pocket.
+e11 | .4 || We used to compare ourselves to our street. | Now we compare ourselves to eight billion people's best day... before breakfast.
+e12 | .9 | ex=.65 || You get the raise. The goalpost moves. You get the apartment. The goalpost moves. | The hardest financial skill, Housel says, is getting the goalpost to stop.
+# ---- 4 COMPOUNDING
+f01 | .6 | ex=.4 || Which brings us to the last lesson. And to a man the world just lost.
+f02 | .4 | ex=.4 || On December first, 2026, Warren Buffett died. He was ninety-six.
+f03 | .4 || More than two thousand books have been written about how he picked stocks. | Most of them miss the simplest part. He started when he was ten. And he never really stopped.
+f04 | .5 || When Housel wrote his book, Buffett was worth eighty-four and a half billion dollars. | More than eighty-four billion of that came after his fiftieth birthday.
+f05 | .35 || Now imagine he'd been normal. He spends his twenties finding himself, starts at thirty with twenty-five thousand dollars, | earns the same incredible returns, and retires at sixty to play golf.
+f06 | .5 | ex=.65 || He'd have ended up with about twelve million. Not eighty-four billion. Ninety-nine point nine percent less.
+f07 | .6 | ex=.45 || His skill was investing. But his secret... was time.
+f08 | .45 | ex=.6 || Our brains can't feel this. Eight plus eight, nine times over? Easy. Seventy-two. | Eight times eight, nine times over? A hundred and thirty-four million.
+f09 | .35 || And in 2027, everything is built to make you interrupt it. The buy button. The breaking news. The market that never sleeps.
+f10 | .9 | ex=.4 || When the most powerful force in money asks only one thing of you. Leave it alone.
+# ---- CLOSE
+g01 | .4 | ex=.45 || And that is exactly what a janitor in Vermont did. A little money, in boring, solid companies, for decades. | One log at a time.
+g02 | .6 | ex=.45 || He didn't have Richard's degree. He didn't have Bill's school. He just knew what was enough, | and he gave it time.
+g03 | .8 | ex=.45 || So tonight, don't open a trading app. Take a piece of paper, and finish one sentence. For me, enough is...
+g04 | .4 | ex=.65 || But getting money is only half the story. In 1929, one man made the equivalent of three billion dollars, in a single day. | Four years later, he'd lost everything.
+g05 | 1.6 | ex=.5 || Getting rich, and staying rich, are two completely different skills. That's part two.

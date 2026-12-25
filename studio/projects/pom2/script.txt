@@ -1,0 +1,72 @@
+# ---- COLD OPEN
+a01 | .5 | voice=deep fx=radio ex=.6 || October twenty-ninth, nineteen twenty-nine. Wall Street, in panic.
+a02 | .3 || A man comes home to his mansion in New York. His wife is at the door, crying. | His children are crying. Her mother is hiding in another room, screaming.
+a03 | .4 || They've heard the news. They think they've lost everything.
+a04 | .6 || Jesse Livermore just stands there, confused. And then he understands.
+a05 | .5 | ex=.6 || No, darling, he says. I've just had my best trading day ever. | He had bet that the market would crash.
+a06 | .5 | ex=.65 || In one day, he'd made the equivalent of more than three billion dollars.
+a07 | .4 | ex=.4 || That same week, another man was seen near the Stock Exchange, tearing ticker tape into little pieces, and scattering it on the sidewalk as he walked away.
+a08 | .6 | ex=.35 || Abraham Germansky was a multimillionaire, too. He had bet the other way. As far as we know, that's the last time anyone saw him.
+a09 | .5 || One man won everything. One man lost everything. But wait four years.
+a10 | .5 || Livermore made bigger bets, and bigger bets, on bigger debts. | By 1933, it was all gone.
+a11 | .6 | ex=.45 || Two opposite men. The same ending. Both were brilliant at getting rich. And neither of them knew how to stay rich.
+a12 | 1.1 || The Psychology of Money, part two. How to keep it. And what it's actually for.
+# ---- 5 SURVIVE
+b01 | .4 || Lesson five. Survive.
+b02 | .5 || Getting money takes optimism, and risk. Keeping money takes the opposite. Humility. | And a little fear, that it can disappear as fast as it came.
+b03 | .4 || Everyone knows Warren Buffett and Charlie Munger. Almost nobody remembers that there used to be... a third guy.
+b04 | .3 || Rick Guerin. Same deals. Same meetings. Just as smart. But Rick was in a hurry.
+b05 | .3 || He'd invested with borrowed money. | And when the market crashed in the early seventies, the lenders came calling.
+b06 | .6 | ex=.65 || He had to sell his Berkshire shares, to Buffett, for less than forty dollars each. | Today, one of those shares costs more than eight hundred thousand.
+b07 | .9 | ex=.45 || So the goal isn't the biggest win. The goal is to never get knocked out of the game.
+# ---- 6 MICE
+c01 | .6 | ex=.65 || Which brings us, obviously... to mice.
+c02 | .3 || Late 1942. The Battle of Stalingrad. A German tank unit has been parked in the grass outside the city for weeks. | Then, the order comes. Move.
+c03 | .5 | ex=.6 || A hundred and four tanks. Fewer than twenty of them can fight.
+c04 | .3 || Field mice had moved in, built nests, and eaten the insulation off the wiring.
+c05 | .7 | ex=.7 || Some of the most sophisticated machines on Earth. Defeated... by snacks.
+c06 | .5 || You can plan for every risk, except the one that's too silly to imagine.
+c07 | .4 || So, what's your mouse? In 2027, maybe it's a layoff. An algorithm. A landlord. | A phone call at three in the morning.
+c08 | .4 || More than a third of American adults say they wouldn't cover a four hundred dollar emergency with cash.
+c09 | .9 || So an emergency fund isn't lazy money. It's mouse money. You don't need to know what it's for. | That's the whole point.
+# ---- 7 TAILS
+d01 | .5 | ex=.6 || Now, the good news. You're allowed to be wrong. A lot.
+d02 | .3 || By the mid-1930s, Walt Disney's studio had made more than four hundred cartoons. | People loved them. And most of them lost a fortune.
+d03 | .5 | ex=.65 || As a cartoon channel, that one hurt.
+d04 | .3 || Then came eighty-three minutes. Snow White. It earned eight million dollars in the first six months of 1938. | It paid off every debt, and built them a new studio.
+d05 | .4 || Four hundred cartoons. One changed everything. Housel calls these tails. | A few moments end up doing almost all the work.
+d06 | .35 || Buffett owned four or five hundred stocks in his life. He said he made most of his money on ten.
+d07 | .3 || Now picture three people, each investing one dollar a month, from 1900 to 2019. | Jim gets out whenever there's a recession. Tom panics late, and comes back late.
+d08 | .3 | ex=.6 || Sue... does nothing. Wars, crashes, pandemics. She just keeps putting in her dollar.
+d09 | .5 | ex=.65 || Tom ends up with two hundred and thirty-four thousand. Jim, two hundred and fifty-seven. And Sue? | Four hundred and thirty-five thousand.
+d10 | .9 | ex=.65 || Sue wins, because Sue is boring. Be Sue.
+# ---- 8 THE MAN IN THE CAR
+e01 | .35 || Lesson eight. Before he was a writer, Housel parked cars at a fancy hotel in Los Angeles. | Ferraris. Lamborghinis. Rolls-Royces.
+e02 | .3 || And he noticed something odd. When a beautiful car pulled up, he never thought: wow, that driver is cool.
+e03 | .4 | ex=.6 || He thought: wow. If I had that car, people would think I'm cool.
+e04 | .6 | ex=.45 || Nobody was looking at the driver. Everybody was busy imagining themselves.
+e05 | .4 || In 2027, we've just upgraded the car. It's the unboxing. It's the airport lounge. It's the phone, on twenty-four easy payments.
+e06 | .45 || Last year, almost half of the people using buy now, pay later, paid late.
+e07 | .3 || One of Housel's regulars drove a Porsche. Everyone assumed he was rich. | Then one day, he pulled up in an old Honda. The Porsche had been repossessed.
+e08 | .5 | ex=.45 || Because here's the strange thing about wealth. You can't see it. | Wealth is the car you didn't buy. The watch you didn't wear. The upgrade you said no to.
+e09 | .9 | ex=.45 || So the person who looks rich might be broke. And the quiet man, chopping firewood...
+# ---- 9 FREEDOM
+f01 | .5 || But if you never spend it, what is it for?
+f02 | .35 || A psychologist named Angus Campbell spent years studying what makes people happy. It wasn't income. It wasn't where they lived. It wasn't education.
+f03 | .5 | ex=.45 || It was control. Feeling like your life... is yours.
+f04 | .7 | ex=.45 || That's the best thing money can ever buy. Not a thing. A morning. Waking up and saying: I can do whatever I want today.
+f05 | .3 || A little saved? You can be sick for a week, without being scared. | A bit more? You can wait for a good job, instead of the first job.
+f06 | .5 || More than that? You can walk away from the boss who ruins your Sunday nights.
+f07 | .5 | ex=.45 || Every dollar you don't spend buys back a small piece of your own time.
+f08 | .35 | ex=.4 || A researcher once interviewed a thousand older Americans about what mattered most. | Not one of them said: work as hard as you can, to buy the things you want.
+f09 | 1.1 | ex=.35 || They talked about friends. About being part of something. | About slow, ordinary, unplanned time, with their children.
+# ---- CLOSE
+g01 | .35 | ex=.55 || So, here's the whole book, on one page, for 2027.
+g02 | .3 || One. Save, even without a reason. Mice exist. | Two. Choose a plan you can sleep with. Reasonable beats perfect.
+g03 | .3 || Three. Start now, and leave it alone. | Four. Spend money on your time, not on strangers' attention.
+g04 | .8 || And five. Write down your enough, before someone else writes it for you.
+g05 | .35 | ex=.45 || Remember Ronald Read? He often had breakfast at the hospital coffee shop. An old man, in an old coat, held together with safety pins.
+g06 | .7 | ex=.4 || Nobody there knew that, one day, he would leave that hospital almost five million dollars.
+g07 | .7 | ex=.4 || He never looked rich. But he had his mornings. His coffee. His firewood. | And enough.
+g08 | .6 | ex=.4 || So this year, when your phone tells you that you're falling behind, ask it one question. | Behind who?
+g09 | 1.8 | ex=.5 || Tell us in the comments: what's your enough? This was Toon Theory.

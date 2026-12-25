@@ -1,0 +1,98 @@
+a01 | in=fade:1:.6 | amb=wind:-20 | sfx=sfx/projector.wav@0:-16, pop@w(janitor):-8, swish@w(janitor):-8, stamp@w(ninety):-6
+a02_1 | in=tear | sfx=paper@-0.1:-8, carpass@0:-12, ding@0.75:-14, stamp@.6:-9
+a02_2 | in=slide:1 | sfx=whoosh@-0.15:-10, pencil@.3:-30, swish@.5:-12, swish@1.2:-12, swish@1.9:-13, stamp@w(seventeen):-9
+a02_3 | in=slide:-1 | amb=wind:-26 | sfx=whoosh@-0.15:-10, wood@.72:-3, wood@1.82:-3, wood@2.9:-3
+a03 | in=dip | sfx=paper@w(opened)-.15:-4, riser@.4:-14
+a04 | in=flash | sfx=impact@w(eight)-.1:-5, coins@w(eight):-6, cheer@w(eight)+.2:-14
+a05_1 | in=slide:1 | sfx=whoosh@-0.1:-10, paper@w(library)-.5:-8, paper@w(hospital)-.5:-8, stamp@w(library)+.1:-9, stamp@w(hospital)+.1:-9
+a05_2 | sfx=gasp@.1:-12, pop@w(lottery)-.35:-8, swish@w(lottery)+.15:-7, pop@w(uncle)-.35:-8, swish@w(uncle)+.15:-7, pop@w(secret)-.35:-8, swish@w(secret)+.15:-7
+a06_1 | in=tear:-1 | amb=city:-28 | sfx=paper@-0.1:-7, stamp@w(harvard):-7, stamp@w(MBA):-8, stamp@w(star):-8, ding@w(merrill):-12
+a06_2 | in=slide:1 | amb=water:-24 | sfx=whoosh@-0.1:-10, glass@.5:-12, stamp@w(retired):-8
+a07_1 | in=slide:1 | sfx=whoosh@-0.1:-10, stamp@w(eleven):-7, pop@w(eleven)+.2:-12, pop@w(eleven)+.4:-12, pop@w(eleven)+.6:-12, bell@w(elevators):-12, splash@w(swimming):-8
+a07_2 | sfx=counter@.2:-10, coins@.6:-8, wind@.4:-16
+a08_1 | in=flash | sfx=impact@-0.05:-3, thunder@.2:-9
+a08_2 | in=dip | amb=rain:-18 | sfx=hit@w(bankrupt)-.1:-3, thunder@w(bankrupt):-9
+a09 | in=tear | sfx=paper@-0.1:-8, boing@w(beat):-10, ding@w(beat)+.4:-10, pop@w(money):-9
+a10 | in=slide:1 | sfx=whoosh@-0.1:-10, heartbeat@.6:-10, blip@1.4:-16, blip@2.1:-16, blip@2.8:-16, blip@3.5:-16, blip@4.2:-16, stamp@w(harvard):-3
+a11 | in=slide:-1 | sfx=whoosh@-0.1:-10, pop@.1:-11, pop@.24:-11, pop@.38:-11, hit@w(happens)-.4:-8, boing@w(why):-8
+a12 | in=tear | sfx=paper@-0.1:-6, whoosh@.05:-7, impact@.35:-6, shimmer@.5:-10, stamp@w(part):-6, stamp@w(why):-6
+b01_1 | in=whip | sfx=paper@.3:-5, pop@.6:-10
+b01_2 | sfx=phonebuzz@.1:-14, tick@.6:-10, tick@.8:-10, tick@1:-10, tick@1.2:-10, tick@1.4:-10, ding@w(twenty):-12
+b01_3 | in=slide:1 | sfx=whoosh@-0.1:-10, typing@.4:-12, blip@.7:-14, blip@1:-14, blip@1.3:-14, ding@w(four)+.4:-8
+b02_1 | in=slide:-1 | sfx=whoosh@-0.1:-10, paper@.1:-9, paper@.45:-9, paper@.8:-9, murmur@.6:-20, stamp@w(much):-8
+b02_2 | in=tear | sfx=paper@-0.1:-7, riser@w(one)-2:-12, sfx/pencil.wav@.6:-14, impact@w(one):-5, sfx/circle.wav@w(one)+.2:-6
+b03 | in=whip | sfx=pop@.25:-9, sfx/marker_s.wav@w(never):-3, hit@w(we)-.05:-3
+b04_1 | in=tear | sfx=paper@-0.1:-6, sfx/marker_m.wav@w(little):-3
+b04_2 | sfx=sfx/marker_m.wav@.12:-3, sfx/circle.wav@w(behave)+.35:-3
+c01 | in=tear | sfx=paper@-0.1:-5, whoosh@.05:-7, impact@.35:-7, stamp@.55:-6
+c02_1 | in=slide:1 | sfx=whoosh@-0.1:-10, stamp@.7:-10, metal@w(uncle):-10, coins@w(uncle)+.2:-10, stamp@w(gold):-7
+c02_2 | in=whip | sfx=powerup@0:-12, coins@.5:-10, stamp@w(all):-6
+c02_3 | in=slide:1 | sfx=whoosh@-0.1:-10, metal@.35:-6, paper@.8:-9, stamp@w(biscuit):-7
+c03 | in=tear | sfx=paper@-0.1:-7, sfx/projector.wav@0:-12, pop@w(different):-9, pop@w(different)+.3:-9
+c04 | in=slide:1 | sfx=whoosh@-0.1:-10, stamp@w(1970):-8, sfx/pencil.wav@w(1970):-10, riser@w(ten)-1.6:-13, cheer@w(ten):-14, impact@w(ten):-7, sfx/pencil.wav@w(even):-8
+c05 | in=slide:1 | sfx=whoosh@-0.1:-10, stamp@w(1950):-8, sfx/pencil.wav@w(1950):-10, hit@w(nowhere):-5, sfx/marker_s.wav@w(nowhere)+.2:-6
+c06 | in=fade | amb=ambience:-28 | sfx=stamp@.1:-9, stamp@w(market):-9, glass@w(two)+.1:-12, pop@w(two)+.5:-7, hit@w(two)+1.1:-7, murmur@w(two)+.4:-18
+c07_1 | in=tear | sfx=paper@-0.1:-6, sfx/marker_m.wav@w(tiny)-.1:-3
+c07_2 | sfx=sfx/marker_l.wav@w(eighty):-3, sfx/circle.wav@w(eighty)+1.7:-4
+c08_1 | in=fade | amb=hum:-30 | sfx=pop@w(maybe):-9, heartbeat@w(pandemic)-.4:-7, stamp@w(pandemic):-6
+c08_2 | in=whip | sfx=pop@w(prices)-.2:-8, sfx/pencil_s.wav@w(prices)+.2:-8, pop@w(rent)-.2:-8, sfx/pencil_s.wav@w(rent)+.2:-8, stamp@w(never):-6
+c08_3 | in=slide:1 | sfx=whoosh@-0.1:-10, machine@.5:-8, powerup@.8:-12, stamp@w(job)-.3:-7
+c09 | in=iris | sfx=shimmer@.1:-12, sfx/marker_s.wav@w(broken)+.6:-3, ding@w(trained):-10, sfx/marker_s.wav@w(trained):-5
+c10 | in=fade:1:.8 | amb=wind:-24 | sfx=shimmer@w(what):-11
+d01 | in=tear | sfx=paper@-0.1:-5, whoosh@.05:-7, impact@.35:-7, stamp@.55:-6
+d02_1 | in=iris | amb=ambience:-24 | sfx=bell@.4:-12, stamp@.5:-7
+d02_2 | sfx=glitch@0:-10, hit@w(computer)-.1:-4
+d03_1 | in=slide:1 | amb=murmur:-24 | sfx=whoosh@-0.1:-10, stamp@.3:-8, coins@.6:-9, coins@1.9:-11
+d03_2 | in=slide:1 | sfx=paper@.05:-7, stamp@w(thirteen):-8, stamp@w(Bill):-5
+d04_1 | in=fade | sfx=counter@w(three):-10, shimmer@.1:-16, pop@w(three)-.2:-8
+d04_2 | sfx=whoosh@.2:-7, sfx/circle.wav@1.1:-5, sfx/pencil.wav@1.6:-9, impact@w(one):-4
+d05 | in=tear | sfx=paper@-0.1:-6, sfx/marker_s.wav@w(no):-3, sfx/marker_s.wav@w(Microsoft)-.2:-3
+d06 | in=slide:1 | sfx=whoosh@-0.1:-10, typing@.2:-11, pop@.4:-10, stamp@w(Kent):-6, ding@w(ambitious):-13
+d07_1 | in=slide:1 | sfx=phonering@0:-13, pop@.6:-11, pop@1.2:-11, pop@1.8:-11, pop@2.3:-11
+d07_2 | in=fade:1:.8 | sfx=clock@.1:-14, sfx/pencil.wav@w(number)-1:-9
+d08 | in=dip:1:1.2 | amb=wind:-15 | sfx=boom@w(mountain):-9, bell@w(too):-15
+d09 | in=fade:1:1 | sfx=wood@.4:-16, stamp@w(opposite)-.2:-9, stamp@w(opposite)+.3:-9
+d10_1 | in=whip | sfx=powerup@0:-9, pop@w(five)-.3:-8, pop@w(five)-.08:-8, pop@w(five)+.14:-8, pop@w(five)+.36:-8, pop@w(five)+.58:-8, carpass@1:-16
+d10_2 | in=dip:1:.4 | amb=hum:-22 | sfx=whoosh@.1:-7, pop@1.6:-10, hit@w(lost)-1.2:-4
+d11_1 | in=tear | sfx=paper@-0.1:-6, sfx/marker_m.wav@w(worship)-.4:-3, sfx/marker_m.wav@w(look)-.2:-3
+d11_2 | in=fade:1:.7 | sfx=shimmer@w(easy):-10, sfx/pencil.wav@w(easy):-9
+e01 | in=tear | sfx=paper@-0.1:-5, whoosh@.05:-7, impact@.35:-6, stamp@.55:-6
+e02_1 | in=iris | amb=murmur:-20 | sfx=glass@.4:-9, stamp@w(Kurt):-10, stamp@w(Joseph):-10, cheer@w(host):-11, swish@w(host)-.2:-7, coins@w(one):-7
+e02_2 | in=slide:1 | sfx=whoosh@-0.1:-10, riser@.2:-14, coins@.4:-9, hit@w(earned):-7
+e03 | in=fade:1:1 | sfx=glass@.2:-20
+e04 | in=cut | 
+e05_1 | in=fade:1:.8 | amb=city:-20 | sfx=bell@.3:-16, stamp@w(Kolkata)-.3:-8
+e05_2 | in=slide:1 | sfx=whoosh@-0.1:-10, footstep@.3:-8, footstep@.8:-8, footstep@1.3:-8, footstep@1.8:-8, footstep@2.3:-8, stamp@w(McKinsey):-5
+e06_1 | in=slide:1 | sfx=whoosh@-0.1:-10, counter@.4:-10, coins@.5:-9, impact@w(hundred)+.4:-7
+e06_2 | in=dip:1:.4 | sfx=shimmer@.1:-11, stamp@w(billionaire):-7
+e07 | in=slide:-1 | amb=roomtone:-26 | sfx=phonering@.1:-14, clock@1.2:-14, gasp@w(secret):-9, swish@w(Buffett)-.2:-8, impact@w(five):-5
+e08_1 | in=flash | sfx=clock@0:-6, hit@1.3:-4, blip@w(called)-.1:-12, phonering@w(called):-14
+e08_2 | in=dip:1:.4 | sfx=stamp@w(insider):-6, metal@w(prison)-.35:-2, door@w(prison)-.05:-1, impact@w(prison):-7
+e09 | in=tear | sfx=paper@-0.1:-7, sfx/marker_m.wav@w(needed)-1:-3, sfx/marker_l.wav@w(didn't)-.6:-3
+e10 | in=iris | sfx=pop@.2:-13, pop@.9:-13, pop@1.5:-13, whoosh@w(trap)-.7:-8, boing@w(trap):-9, hit@w(pocket):-6
+e11_1 | in=slide:1 | amb=ambience:-20 | sfx=sfx/projector.wav@0:-14, stamp@.5:-8
+e11_2 | in=whip | amb=hum:-26 | sfx=phonebuzz@.1:-13, pop@.3:-14, pop@.5:-14, pop@.7:-14, pop@.9:-14, impact@w(eight)-.1:-6, sfx/pencil.wav@w(before):-7
+e12_1 | in=slide:1 | amb=ambience:-24 | sfx=stamp@.15:-8, footstep@.3:-10, footstep@.6:-10, footstep@.9:-10, whistle@1.5:-8, whoosh@1.6:-7, stamp@2.5:-10, whistle@4.2:-8, whoosh@4.3:-7
+e12_2 | in=tear | sfx=paper@-0.1:-6, sfx/marker_l.wav@w(goalpost)-.7:-3, sfx/marker_s.wav@w(stop)+.3:-3
+f01 | in=tear:1:.9 | sfx=paper@-0.1:-7, whoosh@.05:-10, stamp@.55:-9
+f02 | in=dip:1:1.2 | sfx=bell@.4:-9
+f03_1 | in=slide:1 | sfx=whoosh@-0.1:-10, paper@.2:-8, paper@.5:-8, paper@.8:-8, paper@1.1:-8, counter@.1:-12, hit@1.5:-8
+f03_2 | in=iris | amb=ambience:-24 | sfx=glass@.4:-13, stamp@w(ten):-7, stamp@w(never):-7
+f04_1 | in=slide:1 | sfx=whoosh@-0.1:-10, sfx/pencil.wav@.4:-10, riser@w(eighty)-1.8:-13, impact@w(eighty):-5
+f04_2 | sfx=sfx/marker_l.wav@.8:-4, sfx/pencil_s.wav@1.6:-9, stamp@w(fiftieth):-6, stamp@w(after):-7
+f05_1 | in=iris | amb=ambience:-24 | sfx=boing@.3:-11, pop@w(twenties)-.3:-9, stamp@w(thirty):-7, coins@w(twenty):-8
+f05_2 | in=slide:1 | amb=ambience:-24 | sfx=whoosh@-0.1:-10, stamp@w(returns)-.8:-9, stamp@w(sixty)-.2:-7, swish@w(sixty)+.7:-7, wood@w(sixty)+.95:-6
+f06 | in=tear | sfx=paper@-0.1:-7, boing@w(twelve):-9, sfx/pencil_s.wav@w(twelve)+.3:-9, riser@w(Not)-1:-12, impact@w(Not)+.3:-5, hit@w(Ninety):-3
+f07 | in=fade:1:.8 | sfx=sfx/marker_s.wav@w(investing)-.4:-4, sfx/marker_s.wav@w(time)-.6:-3, sfx/circle.wav@w(time)+.25:-4
+f08_1 | in=slide:1 | sfx=sfx/chalk.wav@w(eight):-4, sfx/pencil_s.wav@w(seventy):-6, ding@w(seventy)+.2:-10
+f08_2 | in=whip | sfx=sfx/chalk.wav@.25:-4, riser@w(hundred)-2:-8, impact@w(hundred):0, boom@w(hundred):-3, thunder@w(hundred):-8
+f09 | in=slide:1 | amb=hum:-24 | sfx=whoosh@-0.1:-10, stamp@w(2027):-8, pop@w(buy):-5, ding@w(buy)+.1:-9, hit@w(breaking):-5, glitch@w(breaking):-9, counter@w(market):-11, stamp@w(market)+.5:-7
+f10 | in=dip:1:1 | amb=ambience:-20 | sfx=shimmer@.8:-13, stamp@w(leave):-9
+g01_1 | in=fade:1:.9 | amb=wind:-24 | sfx=wood@.5:-8, wood@1.4:-8, wood@2.3:-8, wood@3.2:-8, wood@4.1:-8, wood@5:-8, stamp@w(boring):-11
+g01_2 | in=fade:1:.4 | amb=wind:-20 | sfx=wood@w(log):-5
+g02_1 | in=fade:1:.7 | sfx=paper@w(richard)-.3:-9, swish@w(richard)+.3:-8, paper@w(bill)-.3:-9, swish@w(bill)+.3:-8, stamp@w(enough):-9
+g02_2 | in=fade:1:.6 | amb=wind:-22 | sfx=shimmer@.1:-13
+g03 | in=dip:1:1 | amb=roomtone:-28 | sfx=phonebuzz@.4:-15, swish@1.2:-6, paper@w(take):-5, sfx/pencil.wav@w(for):-3
+g04_1 | in=whip | sfx=stamp@.4:-8, stamp@1.2:-8, sfx/projector.wav@w(1929):-13, impact@w(1929):-4, murmur@w(1929):-14, counter@w(three)-.4:-8
+g04_2 | in=dip:1:.3 | sfx=boom@.1:-5, sfx/projector.wav@0:-14, hit@w(everything):-4
+g05 | in=fade:1:.8 | sfx=stamp@.3:-9, hit@w(staying):-7, whoosh@w(part)-.3:-6, impact@w(part):-3, shimmer@w(part)+.4:-8

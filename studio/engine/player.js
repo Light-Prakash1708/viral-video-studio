@@ -14,7 +14,8 @@ const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; 
 async function loadFonts() {
   const F = [['Fredoka', '600', 'fredoka/files/fredoka-latin-600-normal.woff2'], ['Fredoka', '700', 'fredoka/files/fredoka-latin-700-normal.woff2'],
     ['Nunito', '800', 'nunito/files/nunito-latin-800-normal.woff2'], ['Nunito', '900', 'nunito/files/nunito-latin-900-normal.woff2'],
-    ['Playfair Display', '900', 'playfair-display/files/playfair-display-latin-900-italic.woff2', 'italic']];
+    ['Playfair Display', '900', 'playfair-display/files/playfair-display-latin-900-italic.woff2', 'italic'],
+    ['Abril Fatface', '400', 'abril-fatface/files/abril-fatface-latin-400-normal.woff2'], ['Barlow Condensed', '700', 'barlow-condensed/files/barlow-condensed-latin-700-normal.woff2'], ['Barlow Condensed', '500', 'barlow-condensed/files/barlow-condensed-latin-500-normal.woff2'], ['Libre Baskerville', '400', 'libre-baskerville/files/libre-baskerville-latin-400-normal.woff2'], ['Libre Baskerville', '700', 'libre-baskerville/files/libre-baskerville-latin-700-normal.woff2'], ['Caveat', '700', 'caveat/files/caveat-latin-700-normal.woff2']];
   for (const [fam, w, file, style] of F) { try { const ff = new FontFace(fam, `url(/node_modules/@fontsource/${file})`, { weight: w, style: style || 'normal' }); await ff.load(); document.fonts.add(ff); } catch (e) { console.log('font missing', fam, w); } }
 }
 async function boot() {
@@ -85,7 +86,11 @@ function drawShot(buf, shot, lt) {
 const BARS = () => ({ none: 0, wide: V(60, 0), scope: V(138, 170), thin: V(30, 60) });
 const barVal = (s) => (typeof (s?.bars ?? E.cfg.bars) === 'number' ? (s.bars ?? E.cfg.bars) : BARS()[s?.bars ?? E.cfg.bars ?? V('wide', 'none')] ?? 0);
 
-window.renderFrame = function (f) {
+// Shots may ask for images on the fly (E.want = Map url -> Promise): load them, then draw the frame again.
+window.renderFrame = async function (f) { for (let k = 0; k < 4; k++) { E.want = new Map(); renderSync(f); if (!E.want.size) return; await Promise.all(E.want.values()); } };
+function tornX(y, W, H, seed) { const u = y / H; return W * (0.028 * Math.sin(u * 9 + seed) + 0.014 * Math.sin(u * 27 + seed * 2) + 0.007 * Math.sin(u * 71 + seed * 5) + 0.004 * Math.sin(u * 163)); }
+function tornPath(W, H, x, dir, off, seed) { mg.beginPath(); mg.moveTo(dir > 0 ? -9 : W + 9, -9); for (let i = 0; i <= 90; i++) { const y = H * i / 90; mg.lineTo(x + off + tornX(y, W, H, seed), y); } mg.lineTo(dir > 0 ? -9 : W + 9, H + 9); mg.closePath(); }
+function renderSync(f) {
   const t = f / E.fps, i = shotIndexAt(t), shot = E.shots[i], lt = t - shot.start;
   drawShot(bufA, shot, lt);
   const tr = shot.in || { type: 'cut' }, tdur = tr.dur ?? (tr.type === 'whip' ? 0.35 : 0.5);
@@ -98,6 +103,12 @@ window.renderFrame = function (f) {
     else if (tr.type === 'flash') { mg.drawImage(bufA, 0, 0); mg.filter = 'none'; mg.globalAlpha = (1 - lt / tdur) ** 2; mg.fillStyle = '#fff'; mg.fillRect(0, 0, W, H); }
     else if (tr.type === 'whip') { const dir = tr.dir || 1; for (let s = 0; s < 4; s++) { mg.globalAlpha = 0.3; mg.drawImage(bufB, -dir * k * W * 1.1 - dir * s * W * 0.02, 0); mg.drawImage(bufA, dir * (1 - k) * W * 1.1 + dir * s * W * 0.02, 0); } }
     else if (tr.type === 'zoom') { mg.drawImage(bufB, 0, 0); const s = 1.15 - 0.15 * k; mg.globalAlpha = k; mg.translate(W / 2, H / 2); mg.scale(s, s); mg.drawImage(bufA, -W / 2, -H / 2); mg.setTransform(1, 0, 0, 1, 0, 0); }
+    else if (tr.type === 'tear') { // the new picture is a sheet of torn paper sliding over the old one
+      const dir = tr.dir || 1, x = dir > 0 ? -W * .08 + k * W * 1.16 : W * 1.08 - k * W * 1.16; mg.drawImage(bufB, 0, 0);
+      mg.save(); mg.shadowColor = 'rgba(15,25,25,.55)'; mg.shadowBlur = W * .02; tornPath(W, H, x, dir, dir * W * .012, i); mg.fillStyle = '#fbf4e2'; mg.fill(); mg.restore();
+      mg.save(); tornPath(W, H, x, dir, 0, i); mg.clip(); mg.drawImage(bufA, 0, 0); mg.restore(); }
+    else if (tr.type === 'slide') { const dir = tr.dir || 1, up = tr.up; mg.drawImage(bufB, up ? 0 : -dir * k * W, up ? -k * H : 0); mg.drawImage(bufA, up ? 0 : dir * (1 - k) * W, up ? (1 - k) * H : 0); }
+    else if (tr.type === 'iris') { mg.drawImage(bufB, 0, 0); mg.save(); mg.beginPath(); mg.arc(W * (tr.x ?? .5), H * (tr.y ?? .5), k * W * .62, 0, 7); mg.fillStyle = '#fbf4e2'; mg.fill(); mg.beginPath(); mg.arc(W * (tr.x ?? .5), H * (tr.y ?? .5), Math.max(0, k * W * .62 - W * .008), 0, 7); mg.clip(); mg.drawImage(bufA, 0, 0); mg.restore(); }
     else mg.drawImage(bufA, 0, 0);
   } else mg.drawImage(bufA, 0, 0);
   mg.globalAlpha = 1; mg.filter = 'none'; mg.setTransform(1, 0, 0, 1, 0, 0);
