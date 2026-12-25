@@ -1,0 +1,3303 @@
+{
+"duration": 446.442,
+"shots": [
+{
+"id": "a000_1",
+"start": 0,
+"line": "This man made the equivalent of three billion dollars... in a single day.",
+"end": 5.5,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.6
+},
+"amb": {
+"name": "roomtone",
+"gain": -24.0
+},
+"sfx": [
+{
+"name": "shimmer",
+"at": 0.3,
+"gain": -13.0
+},
+{
+"name": "stamp",
+"at": 0.25,
+"gain": -9.0
+},
+{
+"name": "riser",
+"at": 1.26,
+"gain": -14.0
+},
+{
+"name": "impact",
+"at": 2.66,
+"gain": -3.0
+},
+{
+"name": "coins",
+"at": 2.76,
+"gain": -8.0
+},
+{
+"name": "impact",
+"at": 4.7,
+"gain": -4.0
+}
+]
+},
+{
+"id": "a000_2",
+"start": 5.5,
+"line": "Four years later, he was broke.",
+"end": 7.74,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.1,
+"gain": -8.0
+},
+{
+"name": "hit",
+"at": 1.54,
+"gain": -2.0
+},
+{
+"name": "thunder",
+"at": 1.54,
+"gain": -10.0
+}
+]
+},
+{
+"id": "a000_3",
+"start": 7.74,
+"line": "This book explains what he got wrong.",
+"end": 10.156,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "shimmer",
+"at": 0.5,
+"gain": -13.0
+},
+{
+"name": "impact",
+"at": 1.19,
+"gain": -5.0
+},
+{
+"name": "impact",
+"at": 1.44,
+"gain": -4.0
+}
+]
+},
+{
+"id": "a01",
+"start": 10.156,
+"line": "October twenty-ninth, nineteen twenty-nine. Wall Street, in panic.",
+"end": 15.347,
+"in": {
+"type": "flash",
+"dir": 1,
+"dur": 0.5
+},
+"amb": {
+"name": "murmur",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "sfx/projector.wav",
+"at": 0.0,
+"gain": -18.0
+},
+{
+"name": "impact",
+"at": 0.25,
+"gain": -5.0
+},
+{
+"name": "stamp",
+"at": 3.0,
+"gain": -8.0
+},
+{
+"name": "hit",
+"at": 4.22,
+"gain": -3.0
+}
+]
+},
+{
+"id": "a02_1",
+"start": 15.347,
+"line": "A man comes home to his mansion in New York. His wife is at the door, crying.",
+"end": 20.347,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"amb": {
+"name": "wind",
+"gain": -26.0
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "footstep",
+"at": 0.6,
+"gain": -12.0
+},
+{
+"name": "footstep",
+"at": 1.1,
+"gain": -12.0
+},
+{
+"name": "footstep",
+"at": 1.6,
+"gain": -12.0
+},
+{
+"name": "footstep",
+"at": 2.1,
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 0.4,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 4.06,
+"gain": -9.0
+}
+]
+},
+{
+"id": "a02_2",
+"start": 20.347,
+"line": "His children are crying. Her mother is hiding in another room, screaming.",
+"end": 24.134,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.5,
+"gain": -10.0
+},
+{
+"name": "door",
+"at": 1.46,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 1.46,
+"gain": -10.0
+},
+{
+"name": "gasp",
+"at": 2.92,
+"gain": -6.0
+},
+{
+"name": "hit",
+"at": 2.92,
+"gain": -6.0
+}
+]
+},
+{
+"id": "a03",
+"start": 24.134,
+"line": "They've heard the news. They think they've lost everything.",
+"end": 26.961,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": 0.05,
+"gain": -8.0
+},
+{
+"name": "paper",
+"at": 0.5,
+"gain": -5.0
+},
+{
+"name": "impact",
+"at": 0.55,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 1.96,
+"gain": -4.0
+}
+]
+},
+{
+"id": "a04",
+"start": 26.961,
+"line": "Jesse Livermore just stands there, confused. And then he understands.",
+"end": 31.468,
+"in": {
+"type": "slide",
+"dir": -1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.4,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 2.0,
+"gain": -11.0
+},
+{
+"name": "pop",
+"at": 2.18,
+"gain": -11.0
+},
+{
+"name": "pop",
+"at": 2.36,
+"gain": -11.0
+},
+{
+"name": "ding",
+"at": 3.18,
+"gain": -7.0
+},
+{
+"name": "shimmer",
+"at": 3.18,
+"gain": -11.0
+}
+]
+},
+{
+"id": "a05_1",
+"start": 31.468,
+"line": "No, darling, he says. I've just had my best trading day ever.",
+"end": 36.048,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 0.15,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 2.96,
+"gain": -5.0
+},
+{
+"name": "shimmer",
+"at": 2.96,
+"gain": -11.0
+}
+]
+},
+{
+"id": "a05_2",
+"start": 36.048,
+"line": "He had bet that the market would crash.",
+"end": 38.728,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -9.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 0.1,
+"gain": -16.0
+},
+{
+"name": "impact",
+"at": 1.64,
+"gain": -4.0
+}
+]
+},
+{
+"id": "a06",
+"start": 38.728,
+"line": "In one day, he'd made the equivalent of more than three billion dollars.",
+"end": 43.706,
+"in": {
+"type": "flash",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.3,
+"gain": -9.0
+},
+{
+"name": "counter",
+"at": 2.96,
+"gain": -12.0
+},
+{
+"name": "impact",
+"at": 2.96,
+"gain": -4.0
+},
+{
+"name": "coins",
+"at": 3.46,
+"gain": -6.0
+},
+{
+"name": "cheer",
+"at": 3.56,
+"gain": -15.0
+}
+]
+},
+{
+"id": "a07",
+"start": 43.706,
+"line": "That same week, another man was seen near the Stock Exchange, tearing ticker tape into little pieces, and scattering it on the sidewalk as he walked away.",
+"end": 52.828,
+"in": {
+"type": "dip",
+"dir": 1,
+"dur": 0.5
+},
+"amb": {
+"name": "wind",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.3,
+"gain": -11.0
+},
+{
+"name": "paper",
+"at": 3.96,
+"gain": -9.0
+},
+{
+"name": "paper",
+"at": 4.96,
+"gain": -10.0
+},
+{
+"name": "paper",
+"at": 5.96,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 4.34,
+"gain": -11.0
+},
+{
+"name": "footstep",
+"at": 8.06,
+"gain": -12.0
+},
+{
+"name": "footstep",
+"at": 8.66,
+"gain": -13.0
+},
+{
+"name": "footstep",
+"at": 9.26,
+"gain": -14.0
+}
+]
+},
+{
+"id": "a08",
+"start": 52.828,
+"line": "Abraham Germansky was a multimillionaire, too. He had bet the other way. As far as we know, that's the last time anyone saw him.",
+"end": 60.874,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.7
+},
+"amb": {
+"name": "wind",
+"gain": -22.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.2,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 1.42,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 3.62,
+"gain": -11.0
+}
+]
+},
+{
+"id": "a09",
+"start": 60.874,
+"line": "One man won everything. One man lost everything. But wait four years.",
+"end": 66.35,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 0.64,
+"gain": -7.0
+},
+{
+"name": "stamp",
+"at": 2.46,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 3.9,
+"gain": -4.0
+},
+{
+"name": "clock",
+"at": 4.3,
+"gain": -13.0
+}
+]
+},
+{
+"id": "a10_1",
+"start": 66.35,
+"line": "Livermore made bigger bets, and bigger bets, on bigger debts.",
+"end": 71.07,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "wood",
+"at": 0.3,
+"gain": -11.0
+},
+{
+"name": "wood",
+"at": 0.8,
+"gain": -11.0
+},
+{
+"name": "wood",
+"at": 1.3,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 0.86,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 3.46,
+"gain": -7.0
+}
+]
+},
+{
+"id": "a10_2",
+"start": 71.07,
+"line": "By 1933, it was all gone.",
+"end": 74.605,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.74,
+"gain": -6.0
+},
+{
+"name": "construction",
+"at": 0.94,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 2.5,
+"gain": -2.0
+}
+]
+},
+{
+"id": "a11",
+"start": 74.605,
+"line": "Two opposite men. The same ending. Both were brilliant at getting rich. And neither of them knew how to stay rich.",
+"end": 81.008,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.2,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 1.24,
+"gain": -7.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 3.14,
+"gain": -13.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 5.16,
+"gain": -13.0
+}
+]
+},
+{
+"id": "a12",
+"start": 81.008,
+"line": "The Psychology of Money, part two. How to keep it. And what money is really for.",
+"end": 87.228,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": 0.0,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 0.18,
+"gain": -4.0
+},
+{
+"name": "shimmer",
+"at": 0.24,
+"gain": -10.0
+},
+{
+"name": "whoosh",
+"at": 0.97,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 1.32,
+"gain": -6.0
+},
+{
+"name": "impact",
+"at": 2.48,
+"gain": -5.0
+},
+{
+"name": "impact",
+"at": 2.78,
+"gain": -3.0
+},
+{
+"name": "stamp",
+"at": 4.46,
+"gain": -8.0
+}
+]
+},
+{
+"id": "b01",
+"start": 87.228,
+"line": "Lesson five. Survive.",
+"end": 89.536,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -5.0
+},
+{
+"name": "whoosh",
+"at": 0.05,
+"gain": -8.0
+},
+{
+"name": "impact",
+"at": 0.02,
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 0.55,
+"gain": -10.0
+}
+]
+},
+{
+"id": "b02_1",
+"start": 89.536,
+"line": "Getting money takes optimism, and risk. Keeping money takes the opposite. Humility.",
+"end": 95.616,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "paper",
+"at": 0.0,
+"gain": -7.0
+},
+{
+"name": "sfx/marker_l.wav",
+"at": 0.52,
+"gain": -13.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 4.02,
+"gain": -13.0
+}
+]
+},
+{
+"id": "b02_2",
+"start": 95.616,
+"line": "And a little fear, that it can disappear as fast as it came.",
+"end": 99.703,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "sfx/marker_m.wav",
+"at": -0.06,
+"gain": -13.0
+},
+{
+"name": "sfx/circle.wav",
+"at": 1.96,
+"gain": -13.0
+}
+]
+},
+{
+"id": "b03",
+"start": 99.703,
+"line": "Everyone knows Warren Buffett and Charlie Munger. Almost nobody remembers that there used to be... a third guy.",
+"end": 106.45,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 1.02,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 2.0,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 3.48,
+"gain": -6.0
+},
+{
+"name": "hit",
+"at": 5.8,
+"gain": -4.0
+}
+]
+},
+{
+"id": "b04",
+"start": 106.45,
+"line": "Rick Guerin. Same deals. Same meetings. Just as smart. But Rick was in a hurry.",
+"end": 112.463,
+"in": {
+"type": "tear",
+"dir": -1,
+"dur": 0.7
+},
+"amb": {
+"name": "city",
+"gain": -26.0
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 0.62,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 1.42,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 2.56,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 3.86,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 5.4,
+"gain": -5.0
+},
+{
+"name": "footstep",
+"at": 5.6,
+"gain": -11.0
+},
+{
+"name": "footstep",
+"at": 5.8,
+"gain": -11.0
+}
+]
+},
+{
+"id": "b05_1",
+"start": 112.463,
+"line": "He'd invested with borrowed money.",
+"end": 114.503,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 0.94,
+"gain": -5.0
+},
+{
+"name": "impact",
+"at": 1.19,
+"gain": -5.0
+}
+]
+},
+{
+"id": "b05_2",
+"start": 114.503,
+"line": "And when the market crashed in the early seventies, the lenders came calling.",
+"end": 119.114,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "sfx/pencil.wav",
+"at": 0.1,
+"gain": -16.0
+},
+{
+"name": "impact",
+"at": 0.78,
+"gain": -4.0
+},
+{
+"name": "phonering",
+"at": 2.96,
+"gain": -9.0
+},
+{
+"name": "hit",
+"at": 3.31,
+"gain": -5.0
+}
+]
+},
+{
+"id": "b06_1",
+"start": 119.114,
+"line": "He had to sell his Berkshire shares, to Buffett, for less than forty dollars each.",
+"end": 123.414,
+"in": {
+"type": "dip",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.15,
+"gain": -10.0
+},
+{
+"name": "paper",
+"at": 0.44,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 2.08,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 3.06,
+"gain": -4.0
+}
+]
+},
+{
+"id": "b06_2",
+"start": 123.414,
+"line": "Today, one of those shares costs more than eight hundred thousand.",
+"end": 126.983,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "riser",
+"at": 0.4,
+"gain": -14.0
+},
+{
+"name": "counter",
+"at": 1.8,
+"gain": -12.0
+},
+{
+"name": "impact",
+"at": 2.35,
+"gain": -3.0
+},
+{
+"name": "stamp",
+"at": 2.55,
+"gain": -9.0
+}
+]
+},
+{
+"id": "b07",
+"start": 126.983,
+"line": "So the goal isn't the biggest win. The goal is to never get knocked out of the game.",
+"end": 133.032,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"sfx": [
+{
+"name": "blip",
+"at": 0.4,
+"gain": -13.0
+},
+{
+"name": "blip",
+"at": 1.3,
+"gain": -13.0
+},
+{
+"name": "blip",
+"at": 2.2,
+"gain": -13.0
+},
+{
+"name": "stamp",
+"at": 1.02,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 3.3,
+"gain": -4.0
+},
+{
+"name": "impact",
+"at": 3.76,
+"gain": -4.0
+},
+{
+"name": "powerup",
+"at": 4.16,
+"gain": -11.0
+}
+]
+},
+{
+"id": "c01",
+"start": 133.032,
+"line": "Which brings us, obviously... to mice.",
+"end": 135.717,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -5.0
+},
+{
+"name": "whoosh",
+"at": 0.05,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 0.55,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 1.62,
+"gain": -6.0
+},
+{
+"name": "footstep",
+"at": 1.82,
+"gain": -15.0
+}
+]
+},
+{
+"id": "c02_1",
+"start": 135.717,
+"line": "Late 1942. The Battle of Stalingrad. A German tank unit has been parked in the grass outside the city for weeks.",
+"end": 143.877,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"amb": {
+"name": "wind",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.32,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 2.68,
+"gain": -3.0
+},
+{
+"name": "boom",
+"at": 3.28,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 6.9,
+"gain": -9.0
+}
+]
+},
+{
+"id": "c02_2",
+"start": 143.877,
+"line": "Then, the order comes. Move.",
+"end": 146.108,
+"in": {
+"type": "flash",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "sfx/projector.wav",
+"at": 0.0,
+"gain": -18.0
+},
+{
+"name": "impact",
+"at": 1.66,
+"gain": -1.0
+}
+]
+},
+{
+"id": "c03",
+"start": 146.108,
+"line": "A hundred and four tanks. Fewer than twenty of them can fight.",
+"end": 149.967,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 0.28,
+"gain": -6.0
+},
+{
+"name": "metal",
+"at": 1.74,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 2.08,
+"gain": -4.0
+}
+]
+},
+{
+"id": "c04",
+"start": 149.967,
+"line": "Field mice had moved in, built nests, and eaten the insulation off the wiring.",
+"end": 155.107,
+"in": {
+"type": "slide",
+"dir": -1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.34,
+"gain": -8.0
+},
+{
+"name": "swish",
+"at": 1.76,
+"gain": -10.0
+},
+{
+"name": "buzz",
+"at": 3.04,
+"gain": -13.0
+},
+{
+"name": "buzz",
+"at": 3.64,
+"gain": -13.0
+},
+{
+"name": "impact",
+"at": 4.42,
+"gain": -4.0
+}
+]
+},
+{
+"id": "c05",
+"start": 155.107,
+"line": "Some of the most sophisticated machines on Earth. Defeated... by snacks.",
+"end": 160.028,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"amb": {
+"name": "wind",
+"gain": -24.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.5,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 2.5,
+"gain": -3.0
+},
+{
+"name": "pop",
+"at": 3.5,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 3.6,
+"gain": -4.0
+},
+{
+"name": "boing",
+"at": 3.9,
+"gain": -13.0
+}
+]
+},
+{
+"id": "c06",
+"start": 160.028,
+"line": "You can plan for every risk, except the one that's too silly to imagine.",
+"end": 164.678,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -7.0
+},
+{
+"name": "sfx/marker_l.wav",
+"at": 0.3,
+"gain": -13.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 2.6,
+"gain": -13.0
+}
+]
+},
+{
+"id": "c07_1",
+"start": 164.678,
+"line": "So, what's your mouse? In 2027, maybe it's a layoff. An algorithm. A landlord.",
+"end": 170.978,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 1.06,
+"gain": -5.0
+},
+{
+"name": "stamp",
+"at": 1.96,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 3.76,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 4.6,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 5.58,
+"gain": -9.0
+}
+]
+},
+{
+"id": "c07_2",
+"start": 170.978,
+"line": "A phone call at three in the morning.",
+"end": 173.09,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "phonering",
+"at": 0.1,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 1.0,
+"gain": -4.0
+}
+]
+},
+{
+"id": "c08",
+"start": 173.09,
+"line": "More than a third of American adults say they wouldn't cover a four hundred dollar emergency with cash.",
+"end": 178.89,
+"in": {
+"type": "dip",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "impact",
+"at": 0.52,
+"gain": -5.0
+},
+{
+"name": "stamp",
+"at": 1.02,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 3.32,
+"gain": -5.0
+},
+{
+"name": "stamp",
+"at": 4.86,
+"gain": -10.0
+}
+]
+},
+{
+"id": "c09_1",
+"start": 178.89,
+"line": "So an emergency fund isn't lazy money. It's mouse money. You don't need to know what it's for.",
+"end": 184.45,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "coins",
+"at": 0.3,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 1.42,
+"gain": -9.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 2.02,
+"gain": -13.0
+},
+{
+"name": "impact",
+"at": 3.02,
+"gain": -5.0
+},
+{
+"name": "coins",
+"at": 3.12,
+"gain": -9.0
+}
+]
+},
+{
+"id": "c09_2",
+"start": 184.45,
+"line": "That's the whole point.",
+"end": 186.338,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
+"sfx": [
+{
+"name": "impact",
+"at": 0.15,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 0.5,
+"gain": -4.0
+}
+]
+},
+{
+"id": "d01",
+"start": 186.338,
+"line": "Now, the good news. You're allowed to be wrong. A lot.",
+"end": 190.782,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -6.0
+},
+{
+"name": "stamp",
+"at": 0.15,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 2.12,
+"gain": -4.0
+},
+{
+"name": "impact",
+"at": 3.48,
+"gain": -4.0
+},
+{
+"name": "cheer",
+"at": 3.68,
+"gain": -16.0
+}
+]
+},
+{
+"id": "d02_1",
+"start": 190.782,
+"line": "By the mid-1930s, Walt Disney's studio had made more than four hundred cartoons.",
+"end": 196.922,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "sfx/projector.wav",
+"at": 0.3,
+"gain": -17.0
+},
+{
+"name": "stamp",
+"at": 0.3,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 0.5,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 4.12,
+"gain": -4.0
+},
+{
+"name": "stamp",
+"at": 4.42,
+"gain": -9.0
+}
+]
+},
+{
+"id": "d02_2",
+"start": 196.922,
+"line": "People loved them. And most of them lost a fortune.",
+"end": 200.231,
+"in": {
+"type": "slide",
+"dir": -1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.42,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 2.14,
+"gain": -4.0
+}
+]
+},
+{
+"id": "d03",
+"start": 200.231,
+"line": "As a cartoon channel, that one hurt.",
+"end": 203.571,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "pop",
+"at": 0.15,
+"gain": -9.0
+},
+{
+"name": "hit",
+"at": 1.92,
+"gain": -3.0
+},
+{
+"name": "boing",
+"at": 2.22,
+"gain": -14.0
+}
+]
+},
+{
+"id": "d04_1",
+"start": 203.571,
+"line": "Then came eighty-three minutes. Snow White. It earned eight million dollars in the first six months of 1938.",
+"end": 210.651,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"sfx": [
+{
+"name": "shimmer",
+"at": 0.4,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 2.48,
+"gain": -7.0
+},
+{
+"name": "counter",
+"at": 3.56,
+"gain": -12.0
+},
+{
+"name": "impact",
+"at": 4.06,
+"gain": -3.0
+},
+{
+"name": "cheer",
+"at": 4.06,
+"gain": -13.0
+}
+]
+},
+{
+"id": "d04_2",
+"start": 210.651,
+"line": "It paid off every debt, and built them a new studio.",
+"end": 213.667,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.71,
+"gain": -3.0
+},
+{
+"name": "whoosh",
+"at": 1.64,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 2.24,
+"gain": -7.0
+}
+]
+},
+{
+"id": "d05_1",
+"start": 213.667,
+"line": "Four hundred cartoons. One changed everything. In the book, these are called tails.",
+"end": 219.287,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 0.2,
+"gain": -16.0
+},
+{
+"name": "impact",
+"at": 2.2,
+"gain": -4.0
+},
+{
+"name": "impact",
+"at": 4.96,
+"gain": -3.0
+}
+]
+},
+{
+"id": "d05_2",
+"start": 219.287,
+"line": "A few moments end up doing almost all the work.",
+"end": 222.543,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -7.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 0.5,
+"gain": -13.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 1.6,
+"gain": -13.0
+}
+]
+},
+{
+"id": "d06",
+"start": 222.543,
+"line": "Buffett owned four or five hundred stocks in his life. He said he made most of his money on ten.",
+"end": 228.613,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 0.1,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 1.0,
+"gain": -6.0
+},
+{
+"name": "impact",
+"at": 4.98,
+"gain": -3.0
+},
+{
+"name": "coins",
+"at": 5.08,
+"gain": -7.0
+}
+]
+},
+{
+"id": "d07_1",
+"start": 228.613,
+"line": "Now picture three people, each investing one dollar a month, from 1900 to 2019.",
+"end": 234.453,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 0.62,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 0.8,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 0.98,
+"gain": -9.0
+},
+{
+"name": "coins",
+"at": 2.31,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 3.64,
+"gain": -9.0
+}
+]
+},
+{
+"id": "d07_2",
+"start": 234.453,
+"line": "Jim gets out whenever there's a recession. Tom panics late, and comes back late.",
+"end": 238.719,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "sfx/pencil.wav",
+"at": 0.1,
+"gain": -16.0
+},
+{
+"name": "stamp",
+"at": 0.72,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 1.08,
+"gain": -8.0
+},
+{
+"name": "footstep",
+"at": 2.44,
+"gain": -12.0
+},
+{
+"name": "footstep",
+"at": 2.74,
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 3.26,
+"gain": -9.0
+}
+]
+},
+{
+"id": "d08",
+"start": 238.719,
+"line": "Sue... does nothing. Wars, crashes, pandemics. She just keeps putting in her dollar.",
+"end": 243.987,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"amb": {
+"name": "ambience",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.1,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 0.74,
+"gain": -5.0
+},
+{
+"name": "whoosh",
+"at": 1.76,
+"gain": -8.0
+},
+{
+"name": "whoosh",
+"at": 1.76,
+"gain": -8.0
+},
+{
+"name": "whoosh",
+"at": 2.22,
+"gain": -8.0
+},
+{
+"name": "coins",
+"at": 4.58,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 4.58,
+"gain": -10.0
+}
+]
+},
+{
+"id": "d09_1",
+"start": 243.987,
+"line": "Tom ends up with two hundred and thirty-four thousand. Jim, two hundred and fifty-seven. And Sue?",
+"end": 250.227,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "whoosh",
+"at": 0.42,
+"gain": -11.0
+},
+{
+"name": "coins",
+"at": 1.02,
+"gain": -10.0
+},
+{
+"name": "whoosh",
+"at": 3.94,
+"gain": -11.0
+},
+{
+"name": "coins",
+"at": 4.54,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 6.14,
+"gain": -8.0
+}
+]
+},
+{
+"id": "d09_2",
+"start": 250.227,
+"line": "Four hundred and thirty-five thousand.",
+"end": 253.155,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "riser",
+"at": 0.0,
+"gain": -14.0
+},
+{
+"name": "impact",
+"at": 0.75,
+"gain": -1.0
+},
+{
+"name": "coins",
+"at": 0.8,
+"gain": -5.0
+},
+{
+"name": "cheer",
+"at": 0.9,
+"gain": -12.0
+}
+]
+},
+{
+"id": "d10",
+"start": 253.155,
+"line": "Sue wins, because Sue is boring. Be Sue.",
+"end": 257.984,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 2.22,
+"gain": -6.0
+},
+{
+"name": "stamp",
+"at": 2.57,
+"gain": -8.0
+},
+{
+"name": "impact",
+"at": 3.27,
+"gain": -2.0
+},
+{
+"name": "shimmer",
+"at": 3.37,
+"gain": -10.0
+}
+]
+},
+{
+"id": "e01_1",
+"start": 257.984,
+"line": "Lesson eight. Before he was a writer, Housel parked cars at a fancy hotel in Los Angeles.",
+"end": 263.604,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"amb": {
+"name": "murmur",
+"gain": -24.0
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -6.0
+},
+{
+"name": "stamp",
+"at": 0.1,
+"gain": -9.0
+},
+{
+"name": "carpass",
+"at": 1.0,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 2.98,
+"gain": -8.0
+}
+]
+},
+{
+"id": "e01_2",
+"start": 263.604,
+"line": "Ferraris. Lamborghinis. Rolls-Royces.",
+"end": 267.08,
+"in": {
+"type": "whip",
+"dir": 1,
+"dur": 0.35
+},
+"sfx": [
+{
+"name": "carpass",
+"at": 0.0,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 0.12,
+"gain": -7.0
+},
+{
+"name": "carpass",
+"at": 1.07,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 1.22,
+"gain": -7.0
+},
+{
+"name": "carpass",
+"at": 1.53,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 1.68,
+"gain": -7.0
+}
+]
+},
+{
+"id": "e02",
+"start": 267.08,
+"line": "And he noticed something odd. When a beautiful car pulled up, he never thought: wow, that driver is cool.",
+"end": 274.275,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "carpass",
+"at": 1.4,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 4.08,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 4.38,
+"gain": -9.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 6.48,
+"gain": -13.0
+},
+{
+"name": "stamp",
+"at": 6.58,
+"gain": -8.0
+}
+]
+},
+{
+"id": "e03",
+"start": 274.275,
+"line": "He thought: wow. If I had that car, people would think I'm cool.",
+"end": 279.197,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.96,
+"gain": -7.0
+},
+{
+"name": "shimmer",
+"at": 1.7,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 4.08,
+"gain": -5.0
+}
+]
+},
+{
+"id": "e04",
+"start": 279.197,
+"line": "Nobody was looking at the driver. Everybody was busy imagining themselves.",
+"end": 284.681,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"amb": {
+"name": "murmur",
+"gain": -24.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.42,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 2.6,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 2.76,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 2.92,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 3.08,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 3.5,
+"gain": -9.0
+}
+]
+},
+{
+"id": "e05",
+"start": 284.681,
+"line": "In 2027, we've just upgraded the car. It's the unboxing. It's the airport lounge. It's the phone, on twenty-four easy payments.",
+"end": 293.337,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 0.4,
+"gain": -8.0
+},
+{
+"name": "pop",
+"at": 3.55,
+"gain": -8.0
+},
+{
+"name": "paper",
+"at": 3.7,
+"gain": -9.0
+},
+{
+"name": "pop",
+"at": 4.99,
+"gain": -8.0
+},
+{
+"name": "pop",
+"at": 6.13,
+"gain": -8.0
+},
+{
+"name": "blip",
+"at": 6.86,
+"gain": -12.0
+},
+{
+"name": "blip",
+"at": 7.16,
+"gain": -12.0
+},
+{
+"name": "blip",
+"at": 7.46,
+"gain": -12.0
+}
+]
+},
+{
+"id": "e06",
+"start": 293.337,
+"line": "Last year, almost half of the people using buy now, pay later, paid late.",
+"end": 299.017,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "whoosh",
+"at": 1.0,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 2.74,
+"gain": -9.0
+},
+{
+"name": "hit",
+"at": 4.83,
+"gain": -4.0
+}
+]
+},
+{
+"id": "e07_1",
+"start": 299.017,
+"line": "One of Housel's regulars drove a Porsche. Everyone assumed he was rich.",
+"end": 302.957,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "carpass",
+"at": 0.5,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 1.64,
+"gain": -9.0
+},
+{
+"name": "shimmer",
+"at": 1.94,
+"gain": -12.0
+},
+{
+"name": "impact",
+"at": 3.42,
+"gain": -5.0
+}
+]
+},
+{
+"id": "e07_2",
+"start": 302.957,
+"line": "Then one day, he pulled up in an old Honda. The Porsche had been repossessed.",
+"end": 307.439,
+"in": {
+"type": "dip",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "machine",
+"at": 0.8,
+"gain": -14.0
+},
+{
+"name": "stamp",
+"at": 1.88,
+"gain": -9.0
+},
+{
+"name": "hit",
+"at": 3.42,
+"gain": -2.0
+},
+{
+"name": "metal",
+"at": 3.52,
+"gain": -7.0
+}
+]
+},
+{
+"id": "e08_1",
+"start": 307.439,
+"line": "Because here's the strange thing about wealth. You can't see it.",
+"end": 311.279,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -7.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 1.6,
+"gain": -13.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 2.68,
+"gain": -13.0
+}
+]
+},
+{
+"id": "e08_2",
+"start": 311.279,
+"line": "Wealth is the car you didn't buy. The watch you didn't wear. The upgrade you said no to.",
+"end": 316.743,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.78,
+"gain": -9.0
+},
+{
+"name": "coins",
+"at": 1.18,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 2.2,
+"gain": -9.0
+},
+{
+"name": "coins",
+"at": 2.6,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 3.58,
+"gain": -9.0
+},
+{
+"name": "coins",
+"at": 3.98,
+"gain": -11.0
+},
+{
+"name": "impact",
+"at": 4.48,
+"gain": -7.0
+}
+]
+},
+{
+"id": "e09",
+"start": 316.743,
+"line": "So the person who looks rich might be broke. And the quiet man, chopping firewood...",
+"end": 322.505,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.5,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 1.92,
+"gain": -5.0
+},
+{
+"name": "whoosh",
+"at": 2.64,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 3.04,
+"gain": -9.0
+},
+{
+"name": "wood",
+"at": 3.84,
+"gain": -8.0
+}
+]
+},
+{
+"id": "f01",
+"start": 322.505,
+"line": "But if you never spend it... then what is it for?",
+"end": 325.429,
+"in": {
+"type": "tear",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "paper",
+"at": -0.1,
+"gain": -7.0
+},
+{
+"name": "stamp",
+"at": 0.26,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 1.58,
+"gain": -5.0
+}
+]
+},
+{
+"id": "f02",
+"start": 325.429,
+"line": "A psychologist named Angus Campbell spent years studying what makes people happy. It was not income. It was not where they lived. And it was not education.",
+"end": 335.882,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.4,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 4.78,
+"gain": -10.0
+},
+{
+"name": "pop",
+"at": 6.28,
+"gain": -10.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 6.88,
+"gain": -12.0
+},
+{
+"name": "pop",
+"at": 7.98,
+"gain": -10.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 8.58,
+"gain": -12.0
+},
+{
+"name": "pop",
+"at": 9.12,
+"gain": -10.0
+},
+{
+"name": "sfx/marker_s.wav",
+"at": 9.72,
+"gain": -12.0
+}
+]
+},
+{
+"id": "f03",
+"start": 335.882,
+"line": "It was control. Feeling like your life... is yours.",
+"end": 340.088,
+"in": {
+"type": "flash",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "impact",
+"at": 0.4,
+"gain": -3.0
+},
+{
+"name": "shimmer",
+"at": 3.04,
+"gain": -10.0
+}
+]
+},
+{
+"id": "f04",
+"start": 340.088,
+"line": "That's the best thing money can ever buy. Not a thing. A morning. Waking up and saying: I can do whatever I want today.",
+"end": 348.163,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.8
+},
+"amb": {
+"name": "ambience",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.88,
+"gain": -11.0
+},
+{
+"name": "shimmer",
+"at": 3.94,
+"gain": -9.0
+},
+{
+"name": "impact",
+"at": 3.94,
+"gain": -9.0
+},
+{
+"name": "swish",
+"at": 4.42,
+"gain": -12.0
+},
+{
+"name": "pop",
+"at": 5.38,
+"gain": -10.0
+}
+]
+},
+{
+"id": "f05_1",
+"start": 348.163,
+"line": "A little saved? You can be sick for a week, without being scared.",
+"end": 351.603,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.15,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 1.8,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 3.18,
+"gain": -8.0
+}
+]
+},
+{
+"id": "f05_2",
+"start": 351.603,
+"line": "A bit more? You can wait for a good job, instead of the first job.",
+"end": 356.314,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 1.78,
+"gain": -9.0
+},
+{
+"name": "door",
+"at": 2.32,
+"gain": -8.0
+},
+{
+"name": "stamp",
+"at": 2.12,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 3.46,
+"gain": -10.0
+}
+]
+},
+{
+"id": "f06",
+"start": 356.314,
+"line": "More than that? You can walk away from the boss who ruins your Sunday nights.",
+"end": 361.056,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "whoosh",
+"at": -0.1,
+"gain": -10.0
+},
+{
+"name": "stamp",
+"at": 0.1,
+"gain": -10.0
+},
+{
+"name": "impact",
+"at": 1.36,
+"gain": -4.0
+},
+{
+"name": "footstep",
+"at": 1.86,
+"gain": -11.0
+},
+{
+"name": "footstep",
+"at": 2.36,
+"gain": -11.0
+},
+{
+"name": "footstep",
+"at": 2.86,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 3.36,
+"gain": -9.0
+}
+]
+},
+{
+"id": "f07",
+"start": 361.056,
+"line": "Every dollar you don't spend buys back a small piece of your own time.",
+"end": 365.702,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"sfx": [
+{
+"name": "swish",
+"at": 0.82,
+"gain": -10.0
+},
+{
+"name": "swish",
+"at": 1.22,
+"gain": -10.0
+},
+{
+"name": "swish",
+"at": 1.62,
+"gain": -10.0
+},
+{
+"name": "clock",
+"at": 0.6,
+"gain": -14.0
+},
+{
+"name": "impact",
+"at": 3.72,
+"gain": -5.0
+}
+]
+},
+{
+"id": "f08_1",
+"start": 365.702,
+"line": "A researcher once interviewed a thousand older Americans about what mattered most.",
+"end": 370.862,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "paper",
+"at": 0.2,
+"gain": -10.0
+},
+{
+"name": "paper",
+"at": 0.7,
+"gain": -11.0
+},
+{
+"name": "impact",
+"at": 1.97,
+"gain": -5.0
+},
+{
+"name": "stamp",
+"at": 2.47,
+"gain": -9.0
+}
+]
+},
+{
+"id": "f08_2",
+"start": 370.862,
+"line": "Not one of them said: work as hard as you can, to buy the things you want.",
+"end": 375.236,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "hit",
+"at": 0.3,
+"gain": -5.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 0.68,
+"gain": -15.0
+},
+{
+"name": "sfx/pencil_s.wav",
+"at": 2.16,
+"gain": -15.0
+}
+]
+},
+{
+"id": "f09_1",
+"start": 375.236,
+"line": "They talked about friends. About being part of something.",
+"end": 378.456,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.8
+},
+"amb": {
+"name": "ambience",
+"gain": -19.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.74,
+"gain": -12.0
+},
+{
+"name": "stamp",
+"at": 1.8,
+"gain": -13.0
+}
+]
+},
+{
+"id": "f09_2",
+"start": 378.456,
+"line": "About slow, ordinary, unplanned time, with their children.",
+"end": 383.805,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.8
+},
+"amb": {
+"name": "ambience",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "shimmer",
+"at": 1.98,
+"gain": -13.0
+}
+]
+},
+{
+"id": "g01",
+"start": 383.805,
+"line": "So, here's the whole book, on one page, for 2027.",
+"end": 387.965,
+"in": {
+"type": "slide",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "paper",
+"at": 0.05,
+"gain": -6.0
+},
+{
+"name": "stamp",
+"at": 2.76,
+"gain": -8.0
+}
+]
+},
+{
+"id": "g02_1",
+"start": 387.965,
+"line": "One. Save, even without a reason. Mice exist.",
+"end": 390.805,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "pop",
+"at": 0.58,
+"gain": -8.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 0.68,
+"gain": -15.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 1.48,
+"gain": -13.0
+}
+]
+},
+{
+"id": "g02_2",
+"start": 390.805,
+"line": "Two. Choose a plan you can sleep with. Reasonable beats perfect.",
+"end": 395.849,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "pop",
+"at": 1.5,
+"gain": -8.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 1.6,
+"gain": -15.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 2.4,
+"gain": -13.0
+}
+]
+},
+{
+"id": "g03_1",
+"start": 395.849,
+"line": "Three. Start now, and leave it alone.",
+"end": 398.149,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "pop",
+"at": 0.76,
+"gain": -8.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 0.86,
+"gain": -15.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 1.66,
+"gain": -13.0
+}
+]
+},
+{
+"id": "g03_2",
+"start": 398.149,
+"line": "Four. Spend money on your time, not on strangers' attention.",
+"end": 403.002,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "pop",
+"at": 1.3,
+"gain": -8.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 1.4,
+"gain": -15.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 2.2,
+"gain": -13.0
+}
+]
+},
+{
+"id": "g04",
+"start": 403.002,
+"line": "And five. Write down your enough, before someone else writes it for you.",
+"end": 407.827,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "pop",
+"at": 1.04,
+"gain": -8.0
+},
+{
+"name": "sfx/pencil.wav",
+"at": 1.14,
+"gain": -15.0
+},
+{
+"name": "sfx/marker_m.wav",
+"at": 1.94,
+"gain": -13.0
+}
+]
+},
+{
+"id": "g05",
+"start": 407.827,
+"line": "Remember Ronald Read? He often had breakfast at the hospital coffee shop. An old man, in an old coat, held together with safety pins.",
+"end": 416.587,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.8
+},
+"amb": {
+"name": "murmur",
+"gain": -22.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.38,
+"gain": -10.0
+},
+{
+"name": "glass",
+"at": 6.12,
+"gain": -15.0
+},
+{
+"name": "stamp",
+"at": 7.22,
+"gain": -11.0
+}
+]
+},
+{
+"id": "g06",
+"start": 416.587,
+"line": "Nobody there knew that, one day, he would leave that hospital almost five million dollars.",
+"end": 423.174,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.7
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 0.12,
+"gain": -11.0
+},
+{
+"name": "impact",
+"at": 4.16,
+"gain": -5.0
+},
+{
+"name": "shimmer",
+"at": 4.26,
+"gain": -10.0
+}
+]
+},
+{
+"id": "g07_1",
+"start": 423.174,
+"line": "He never looked rich. But he had his mornings. His coffee. His firewood.",
+"end": 427.754,
+"in": {
+"type": "fade",
+"dir": 1,
+"dur": 0.7
+},
+"amb": {
+"name": "ambience",
+"gain": -20.0
+},
+"sfx": [
+{
+"name": "stamp",
+"at": 2.2,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 3.04,
+"gain": -11.0
+},
+{
+"name": "stamp",
+"at": 3.84,
+"gain": -11.0
+}
+]
+},
+{
+"id": "g07_2",
+"start": 427.754,
+"line": "And enough.",
+"end": 429.18,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+}
+},
+{
+"id": "g08_1",
+"start": 429.18,
+"line": "So this year, when your phone tells you that you're falling behind, ask it one question.",
+"end": 434.64,
+"in": {
+"type": "dip",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "phonebuzz",
+"at": 0.5,
+"gain": -10.0
+},
+{
+"name": "blip",
+"at": 1.2,
+"gain": -12.0
+},
+{
+"name": "blip",
+"at": 1.9,
+"gain": -12.0
+},
+{
+"name": "blip",
+"at": 2.6,
+"gain": -12.0
+},
+{
+"name": "impact",
+"at": 2.34,
+"gain": -6.0
+}
+]
+},
+{
+"id": "g08_2",
+"start": 434.64,
+"line": "Behind who?",
+"end": 436.07,
+"in": {
+"type": "cut",
+"dir": 1,
+"dur": 0.5
+},
+"sfx": [
+{
+"name": "impact",
+"at": 0.12,
+"gain": -4.0
+},
+{
+"name": "impact",
+"at": 0.26,
+"gain": -2.0
+}
+]
+},
+{
+"id": "g09",
+"start": 436.07,
+"line": "Tell us in the comments. What's your enough? And thank you for watching Toon Theory.",
+"end": 446.442,
+"in": {
+"type": "iris",
+"dir": 1,
+"dur": 0.6
+},
+"sfx": [
+{
+"name": "impact",
+"at": 0.4,
+"gain": -7.0
+},
+{
+"name": "impact",
+"at": 1.64,
+"gain": -5.0
+},
+{
+"name": "stamp",
+"at": 1.1,
+"gain": -10.0
+},
+{
+"name": "whoosh",
+"at": 2.86,
+"gain": -9.0
+},
+{
+"name": "shimmer",
+"at": 3.26,
+"gain": -9.0
+},
+{
+"name": "stamp",
+"at": 3.66,
+"gain": -7.0
+}
+]
+}
+]
+}

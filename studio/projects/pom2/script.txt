@@ -11,7 +11,7 @@ a08 | .6 | ex=.35 || Abraham Germansky was a multimillionaire, too. He had bet t
 a09 | .5 || One man won everything. One man lost everything. But wait four years.
 a10 | .5 || Livermore made bigger bets, and bigger bets, on bigger debts. | By 1933, it was all gone.
 a11 | .6 | ex=.45 || Two opposite men. The same ending. Both were brilliant at getting rich. And neither of them knew how to stay rich.
-a12 | 1.1 || The Psychology of Money, part two. How to keep it. And what it's actually for.
+a12 | 1.1 || The Psychology of Money, part two. How to keep it. And what money is really for.
 # ---- 5 SURVIVE
 b01 | .4 || Lesson five. Survive.
 b02 | .5 || Getting money takes optimism, and risk. Keeping money takes the opposite. Humility. | And a little fear, that it can disappear as fast as it came.
@@ -35,7 +35,7 @@ d01 | .5 | ex=.6 || Now, the good news. You're allowed to be wrong. A lot.
 d02 | .3 || By the mid-1930s, Walt Disney's studio had made more than four hundred cartoons. | People loved them. And most of them lost a fortune.
 d03 | .5 | ex=.65 || As a cartoon channel, that one hurt.
 d04 | .3 || Then came eighty-three minutes. Snow White. It earned eight million dollars in the first six months of 1938. | It paid off every debt, and built them a new studio.
-d05 | .4 || Four hundred cartoons. One changed everything. Housel calls these tails. | A few moments end up doing almost all the work.
+d05 | .4 || Four hundred cartoons. One changed everything. In the book, these are called tails. | A few moments end up doing almost all the work.
 d06 | .35 || Buffett owned four or five hundred stocks in his life. He said he made most of his money on ten.
 d07 | .3 || Now picture three people, each investing one dollar a month, from 1900 to 2019. | Jim gets out whenever there's a recession. Tom panics late, and comes back late.
 d08 | .3 | ex=.6 || Sue... does nothing. Wars, crashes, pandemics. She just keeps putting in her dollar.
@@ -52,8 +52,8 @@ e07 | .3 || One of Housel's regulars drove a Porsche. Everyone assumed he was ri
 e08 | .5 | ex=.45 || Because here's the strange thing about wealth. You can't see it. | Wealth is the car you didn't buy. The watch you didn't wear. The upgrade you said no to.
 e09 | .9 | ex=.45 || So the person who looks rich might be broke. And the quiet man, chopping firewood...
 # ---- 9 FREEDOM
-f01 | .5 || But if you never spend it, what is it for?
-f02 | .35 || A psychologist named Angus Campbell spent years studying what makes people happy. It wasn't income. It wasn't where they lived. It wasn't education.
+f01 | .5 || But if you never spend it... then what is it for?
+f02 | .35 || A psychologist named Angus Campbell spent years studying what makes people happy. It was not income. It was not where they lived. And it was not education.
 f03 | .5 | ex=.45 || It was control. Feeling like your life... is yours.
 f04 | .7 | ex=.45 || That's the best thing money can ever buy. Not a thing. A morning. Waking up and saying: I can do whatever I want today.
 f05 | .3 || A little saved? You can be sick for a week, without being scared. | A bit more? You can wait for a good job, instead of the first job.
@@ -70,4 +70,4 @@ g05 | .35 | ex=.45 || Remember Ronald Read? He often had breakfast at the hospit
 g06 | .7 | ex=.4 || Nobody there knew that, one day, he would leave that hospital almost five million dollars.
 g07 | .7 | ex=.4 || He never looked rich. But he had his mornings. His coffee. His firewood. | And enough.
 g08 | .6 | ex=.4 || So this year, when your phone tells you that you're falling behind, ask it one question. | Behind who?
-g09 | 1.8 | ex=.5 || Tell us in the comments: what's your enough? This was Toon Theory.
+g09 | 1.8 | ex=.5 || Tell us in the comments. What's your enough? And thank you for watching Toon Theory.

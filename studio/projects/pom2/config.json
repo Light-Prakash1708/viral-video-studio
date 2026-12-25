@@ -1,0 +1,28 @@
+{
+ "title": "pom2",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "note",
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.35,
+ "fadeOut": 1.2,
+ "music": {
+  "enabled": true,
+  "gainDb": -12,
+  "duckDb": -8,
+  "file": "input/music.wav"
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6,
+  "duckDb": -2,
+  "fitVoice": true,
+  "underDb": -11,
+  "freeDb": -5
+ },
+ "loudness": -14,
+ "voiceover": "input/voiceover.wav",
+ "duration": 446.442
+}

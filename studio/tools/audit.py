@@ -2,7 +2,7 @@ import json,subprocess,sys
 import numpy as np
 from PIL import Image,ImageDraw
 V,ids,fr,out=sys.argv[1],sys.argv[2].split('+'),[float(x) for x in sys.argv[3].split(',')],sys.argv[4]
-S=json.load(open('/root/growkaz-stickman-studio/projects/pom1/story/shots.json'))['shots']
+S=json.load(open('/root/growkaz-stickman-studio/'+(sys.argv[5] if len(sys.argv)>5 else 'projects/pom1')+'/story/shots.json'))['shots']
 T=[(f"{s['id']} {f}",round((s['start']+(s['end']-s['start'])*f)*24)) for s in S if any(s['id'].startswith(i) for i in ids) for f in fr]
 w,h,c=480,270,len(fr) if len(fr)>3 else len(fr)*2
 sel='+'.join(f'eq(n,{n})' for _,n in T)
