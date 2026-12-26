@@ -126,11 +126,15 @@ class Person:
         cav('o',[(.031*cos(a),-.014+.042*sin(a)) for a in[k*2*PI/24 for k in range(24)]],0,True)
         cav('teeth',[(.078*cos(a)*(1),.0+.03*math.copysign(abs(sin(a))**.7,sin(a))+.012*cos(a)**2) for a in[k*2*PI/30 for k in range(30)]],3,False)
     # ---- hair helpers
-    def shell(s,k,keep,m,th=.02,off=(0,0,0),it=3):
+    def shell(s,k,keep,m,th=.02,off=(0,0,0),it=3,edge=0):
         bm=bmesh.new(); bmesh.ops.create_uvsphere(bm,u_segments=72,v_segments=56,radius=1)
         for v in bm.verts:
             z=v.co.z; q=math.hypot(v.co.x,v.co.y); a=math.atan2(v.co.y,v.co.x); w,d=s.ring(z*.999); v.co=((w*k+.0)*cos(a),(d*k)*sin(a),z*s.hs[2]*k)
-        bmesh.ops.delete(bm,geom=[v for v in bm.verts if not keep(*v.co)],context='VERTS'); me=bm2(bm,180); me=applied(me,[('SOLIDIFY',dict(thickness=th,offset=1)),('SMOOTH',dict(factor=.5,iterations=it))]); return obj(finish(me,180),m,s.H,off)
+        bmesh.ops.delete(bm,geom=[v for v in bm.verts if not keep(*v.co)],context='VERTS')
+        for _ in range(edge):   # relax the open border so the hairline is a smooth curve, not grid steps
+            nv={v:sum((e.other_vert(v).co for e in v.link_edges if e.is_boundary),Vector())/2 for v in bm.verts if sum(e.is_boundary for e in v.link_edges)==2}
+            for v,p in nv.items(): v.co=v.co.lerp(p,.6)
+        me=bm2(bm,180); me=applied(me,[('SOLIDIFY',dict(thickness=th,offset=1)),('SMOOTH',dict(factor=.5,iterations=it))]); return obj(finish(me,180),m,s.H,off)
     def scalp(s,front=.62,side_=.25,back_=-.35): # hairline test in head heights
         h=s.hs[2]; d=s.hs[1]
         def keep(x,y,z):
@@ -230,9 +234,9 @@ def b_granny(s):
     [ball(.0165,M('#fff8ec',.15,0,1),B,(.098*sin(a),-.1*cos(a)-.02,T*.955-.028*cos(a))) for a in[lerp(-1.9,1.9,k/14) for k in range(15)]]; [ball(.013,M('#fff8ec',.15,0,1),H,(x*(s.ring(-.3)[0]+.022),.0,-.075)) for x in(-1,1)]
 def b_winner(s):
     H,B=s.H,s.body; hm=M('#4a2917',.6,0,.1); h=s.hs[2]; hat(s,'#2f6fd0'); r=random.Random(8); mz=s.mz
-    s.shell(1.035,lambda x,y,z:(z<h*.56 and y>-.02 and z>-h*.72),hm,.022)
+    s.shell(1.035,lambda x,y,z:(z<h*.56 and y>-.02 and z>-h*.72),hm,.022,edge=14)
     def keep(x,y,z): return y<.06 and z<max(-h*.24,-h*.24+(abs(x)-.13)*2.2) and not((x/.088)**2+((z-mz-.0)/.055)**2<1 and y<0)
-    s.shell(1.03,keep,hm,.03,it=2)
+    s.shell(1.03,keep,hm,.03,it=2,edge=14)
     for i in range(26): a=lerp(-1.5,1.5,i/25)+r.uniform(-.04,.04); zz=-.62+r.uniform(-.1,.12)-.22*cos(a); w,d=s.ring(max(-.9,zz)); p=Vector((w*1.03*sin(a),-d*1.03*cos(a),zz*h)); o=Vector((sin(a),-cos(a),0)); lock(H,[p,p+o*.022+Vector((0,0,-.045)),p+o*.008+Vector((0,0,-.1))],.03,hm,(.8,1,.12))
     for x in(-1,1): lock(H,[s.on(x*.004,mz+.062,.02),s.on(x*.05,mz+.062,.036),s.on(x*.098,mz+.034,.03),s.on(x*.128,mz+.046,.03)],.03,hm,(.95,1.1,.8,.12))
     T=s.T; hp,wa,ch,sh=s.R; br=M('#8a4f28',.6)

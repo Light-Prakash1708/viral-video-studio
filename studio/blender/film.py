@@ -23,7 +23,7 @@ class LED:
     def __init__(s,x,y):
         s.root=e=empty(None,(x,y,.14)); st=M('#aeb6bd',.28,.9); [cyl(.05,2.3,st,e,(a,.08,0)) for a in(-.6,.6)]; b=empty(e,(0,0,2.75)); rbox((2.1,.22,2.3),.12,M('#20242b',.4,0,.5),b); rbox((2.2,.1,2.4),.14,M('#f2f4f6',.45),b,(0,.1,0)); rbox((1.86,.02,1.3),.04,M('#07080a',.25,0,.8),b,(0,-.115,-.32)); rbox((1.86,.02,.44),.04,M('#1f5fb4',.4,0,.5),b,(0,-.115,.78)); text('AVERAGE SPEED',.2,.006,M('#ffffff',.4),b,(0,-.13,.78),bev=0); text('km/h',.2,.006,M('#ffffff',.4,0,0,.6),b,(0,-.13,-.84),bev=0)
         s.b=b; s.d={}
-        for n,c in(('red','#ff3a24'),('amber','#ffae1a'),('green','#35f07c')): s.d[n]=text('32',1.12,.01,M(c,.3,0,0,1.5),b,(0,-.135,-.27),bev=.004)
+        for n,c in(('red','#ff3a24'),('amber','#ffae1a'),('green','#35f07c')): s.d[n]=text('32',1.12,.01,M(c,.3,0,0,1.5),b,(0,-.135,-.27),bev=0)
         s.v=None
     def set(s,v):
         v=int(round(v)); c='red' if v>29 else 'amber' if v>25 else 'green'
@@ -182,14 +182,14 @@ class Film:
         if f<.62: o=bpy.data.objects['sun']; o.rotation_euler=(.9,lerp(.9,-.9,f/.62),-.2)
         s.view((4.6-1.6*q,-15.5,6.6-.5*q),(.2,1.8,2.5),37); fl=[s.a+j/5.2 for j in range(1,19)]; s.sc3(head=(1.3+.35*sin(t*9),3.1,3.4),mood='wow',look=(sin(t*9),-.6),flash=s.flash(*fl)*.8)
         L=['wagon','taxi','olds','beetle','chall']
-        for j,n in enumerate(L): dr=1 if j%2==0 else -1; x=((t*15+j*7.3)%26)-13; s.drive(n,x*dr,-1.7*dr,dr,8,eyes='normal',mouth='smile',shades=n=='chall')
+        for j,n in enumerate(L): dr=1 if j%2==0 else -1; x=((t*15+(0,5,8.7,18,17.4)[j])%26)-13; s.drive(n,x*dr,-1.7*dr,dr,8,eyes='normal',mouth='smile',shades=n=='chall')
     def s10_1(s,t,u,D,q):
-        a,b=at('to',99) if False else at('thirtytwo'),at('twentyfive',1); v=lerp(24,32,io(t,s.a+.1,s.a+.9)); v=lerp(v,25,io(t,b-.45,b+.45)); s.led.root.location=(-.15,4.5,.14); s.led.set(v); s.on.add(s.led.root); s.view((-1.2+.8*q,-6.0+.4*q,2.0),(.25,4.5,2.4),26,f=5,focus=10.8); sl=io(t,b-.5,b+.4)
+        a,b=at('to',99) if False else at('thirtytwo'),at('twentyfive',1); v=lerp(24,32,io(t,s.a+.1,s.a+.9)); v=lerp(v,25,io(t,b-.45,b+.45)); s.led.root.location=(-.15,4.5,-.24); s.led.set(v); s.on.add(s.led.root); s.view((-1.2+.8*q,-6.0+.4*q,2.0),(.25,4.5,2.4),26,f=5,focus=10.8); sl=io(t,b-.5,b+.4)
         s.sc3(pos=(2.35,4.7,.14),head=(1.62,4.05,3.35),mood='curious' if t<b else 'happy',look=(-.8,-.1)); X=t*lerp(8,8,sl)
         for n,dl,y,dr in(('chall',.0,-1.7,1),('taxi',.5,1.7,-1),('olds',1.35,-1.7,1),('wagon',2.0,1.7,-1)):
             x=-8+9*(u-dl); s.drive(n,x*dr,y,dr,8,eyes='normal',shades=n=='chall') if -8<x<8 else None
     def s10_2(s,t,u,D,q):
-        s.led.root.location=(-.15,4.5,.14); s.led.set(25); s.on.add(s.led.root); s.view((-.4+.3*q,-5.6+.2*q,2.0),(.25,4.5,2.4),26,f=5,focus=10.4); s.sc3(pos=(2.35,4.7,.14),head=(1.62,4.05,3.35+.1*abs(sin(t*7))),mood='star',tilt=.1*sin(t*6)); x=-3.2+1.9*u; s.drive('beetle',x,-1.7,1,3,eyes='happy',mouth='grin',R=UP(-1,t,.4)) 
+        s.led.root.location=(-.15,4.5,-.24); s.led.set(25); s.on.add(s.led.root); s.view((-.4+.3*q,-5.6+.2*q,2.0),(.25,4.5,2.4),26,f=5,focus=10.4); s.sc3(pos=(2.35,4.7,.14),head=(1.62,4.05,3.35+.1*abs(sin(t*7))),mood='star',tilt=.1*sin(t*6)); x=-3.2+1.9*u; s.drive('beetle',x,-1.7,1,3,eyes='happy',mouth='grin',R=UP(-1,t,.4)) 
     def s11_1(s,t,u,D,q):
         s.view((.4-.3*q,-8.9+.45*q,1.35),(.02,-3,1.27),31,f=4,focus=4.0); b=.05*abs(sin(t*8)); s.act('winner',(-.05,-4.75),.0,eyes='star',mouth='grin',L=((.36,-.16,.2),(.5,-.34,.12)),R=((-.36,-.16,.2),(-.5,-.34,.12)),hands=('fist','fist'),bob=b,head=(.1*sin(t*4),0,.06*sin(t*5))); o=s.cheque; k=io(t,s.a-.15,s.a+.4); o.location=(-.05,-5.25,.14+.62+b*.5); o.rotation_euler=(-.1,.015*sin(t*3),0); o.scale=(.93*lerp(.6,1,k),)*3; s.use(o); h=at('three',1); s.chq.scale=(1+.16*math.exp(-max(0,t-h-.12)*5)*prog(t,h,h+.12),)*3
         c=s.cars['wagon']; rc.drive(c,-.7,-1.7,1,t,0); s.on.add(c['root']); s.sc3(pos=(2.35,4.4,.14),head=(1.7,3.2,3.55),mood='star',tilt=.12*sin(t*6)); s.rain(s.coin,28,(.3,-3.2,3.4),h-.25,11,3.8,3.2,6.5); s.rain(s.conf,60,(0,-3.4,3.6),s.a+.05,12,5,3.6,3.2,spin=9)
