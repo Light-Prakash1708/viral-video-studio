@@ -173,7 +173,7 @@ class SpeedCam:
         for b,k in zip(s.neck.data.splines[0].bezier_points,(0,.33,.67,1)): b.co=bz(k); b.handle_left_type=b.handle_right_type='AUTO'
         T,B,tl,ir=dict(neutral=(.12,.05,0,'blue'),angry=(.3,.12,-.42,'red'),curious=(.02,.0,0,'blue'),happy=(.06,.3,0,'green'),star=(0,0,0,None),sleepy=(.62,.1,0,'blue'),shut=(1.0,0,0,'blue'),wow=(0,0,0,'blue'),sly=(.38,.2,.1,'green'))[mood]
         if lid is not None: T=lid
-        elif mood not in('star','shut') and (t%3.1)<.13: T=max(T,.95)
+        elif mood not in('star','shut') and ((t+1.6)%3.1)<.13: T=max(T,.95)
         s.lids(T,B,tl)
         for n,g in s.iris.items(): show(g,n==ir)
         show(s.pup,ir is not None and T<.9); show(s.star,ir is None); s.star.rotation_euler=(0,.18*sin(t*6),0); k=1+.07*sin(t*9); s.star.scale=(k,k,k)
