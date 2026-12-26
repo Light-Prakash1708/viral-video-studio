@@ -122,7 +122,7 @@ class Film:
         o,sc=s.SEAT[k]; t=s.t; z=clamp(z); h=kw.pop('head',(0,0,0)); rk=0
         if stop is not None: rk=.22*math.sin(clamp((t-stop+.45)/.55)*PI)*(t<stop+.1)-.07*spring(t,stop+.1,11,5)*(t>=stop+.1)
         w=.012*sin(t*13)*joy; W=lambda x:tuple((a,b,c+w*x) for a,b,c in WHEEL(x))
-        s.drive(k,x,1.7,-1,v,out=o,sc=sc,lean=(rk+.05*z,.10*z),head=(lerp(.12,.92,smooth(z))+h[0]+.06*sin(t*8.5)*joy,-.10*z-rk*.7+h[1]+.05*sin(t*17)*joy,-.10*z+h[2]+.09*sin(t*8.5)*joy),bob=.016*abs(sin(t*8.5))*joy,L=W(1),R=W(-1),**kw)
+        s.drive(k,x,1.7,-1,v,out=o,sc=sc,lean=(rk+.05*z,.10*z),head=(lerp(.12,.92,smooth(z))+h[0]+.06*sin(t*8.5)*joy,-.10*z-rk*.7+h[1]+(.05 if k!='chall' else .025)*sin(t*17)*joy,-.10*z+h[2]+(.09 if k!='chall' else .05)*sin(t*8.5)*joy),bob=(-.018 if k=='chall' else .016)*abs(sin(t*8.5))*joy,L=W(1),R=W(-1),**kw)
         c=s.cars[k]; zz=1.10 if k=='chall' else 1.0; c['body'].scale=(1,1,zz); c['seat'].scale=(1,1,1/zz); s.key.energy=6; s.keyo.location=(x-.75,.15,1.62); s.keyo.rotation_euler=(Vector((x+.25,1.35,1.02))-s.keyo.location).to_track_quat('-Z','Y').to_euler()
         for q in list(s.P[s.seat[k]].leg)+list(s.P[s.seat[k]].shoe): show(q,False)
     HD=staticmethod(lambda dz=0,dy=0:(-.02,2.45+dy,1.98+dz)); PS=(-.55,4.4,.14)
@@ -136,7 +136,7 @@ class Film:
         s.light('gold'); T1=at('doesnt')-.07; p=at('pays'); s.duo((t-T1)/(at('in')-T1)); w=t>p; J=prog(t,p,p+.25); s.window('chall',0,0,1,stop=T1+.45,joy=J,eyes='star' if w else 'wide',mouth='grin' if w else 'o',look=(-.05,.3)); k=back(t,p-.05,p+.4)
         s.sc3(pos=s.PS,head=s.HD(.05*abs(sin((t-p)*8))*w),mood='star' if t>p-.05 else 'curious',lid=0,look=(.35,-.6),tilt=.14+.08*sin(t*7)*J,sz=1.0); s.rain(s.coin,24,(-.1,2.2,2.5),p,3,2.2,2.4,6.0); s.rain(s.conf,50,(0,2.0,2.7),p,5,3.2,2.5,3.0,spin=9); s.give(s.tk[0],k,.37,t)
     def give(s,o,k,sc,t):   # paper glides from the speed camera to the driver's window
-        if k<=0: return
+        if k<=.12: return
         e=smooth(clamp(k)); a=(-.2,1.95,1.75); b=(-.53,.45,1.0); o.location=(lerp(a[0],b[0],e),lerp(a[1],b[1],e),lerp(a[2],b[2],e)+.12*sin(e*PI)+.012*sin(t*4)); o.rotation_euler=(0,.05*sin(t*3)-.05+.3*(1-e),-.36); o.scale=(sc*lerp(.12,1,e),)*3; s.use(o)
     def traffic(s,t,t0,L,v=9):   # L: (car, lane, dir, delay)
         for k,y,d,dl in L: x=d*(-13+v*(t-t0-dl)); (s.drive(k,x,y,d,v,eyes='normal' if k!='chall' else 'smug',shades=k=='chall') if -14<x*d<13 else None)
