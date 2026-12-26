@@ -1,0 +1,806 @@
+{
+ "duration": 69.9,
+ "sfx": [
+  {
+   "name": "sfx/v8_in.wav",
+   "t": 0,
+   "gain": -7
+  },
+  {
+   "name": "sfx/skid.wav",
+   "t": 0.35,
+   "gain": -15
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 0.59,
+   "gain": -6
+  },
+  {
+   "name": "sfx/angry.wav",
+   "t": 0.25,
+   "gain": -13
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 0.93,
+   "gain": -13
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 2.35,
+   "gain": -9
+  },
+  {
+   "name": "coins",
+   "t": 2.42,
+   "gain": -9
+  },
+  {
+   "name": "pop",
+   "t": 2.37,
+   "gain": -14
+  },
+  {
+   "name": "whoosh",
+   "t": 3.079,
+   "gain": -16
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 3.729,
+   "gain": -9
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 4.279,
+   "gain": -9
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 4.979,
+   "gain": -9
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 5.679,
+   "gain": -9
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 6.329,
+   "gain": -9
+  },
+  {
+   "name": "bell",
+   "t": 3.479,
+   "gain": -20
+  },
+  {
+   "name": "sfx/v8_by.wav",
+   "t": 7.95,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 9.09,
+   "gain": -13
+  },
+  {
+   "name": "sfx/thud.wav",
+   "t": 9.41,
+   "gain": -7
+  },
+  {
+   "name": "sfx/rip.wav",
+   "t": 9.54,
+   "gain": -9
+  },
+  {
+   "name": "sfx/v8_by.wav",
+   "t": 9.12,
+   "gain": -9
+  },
+  {
+   "name": "whoosh",
+   "t": 10.062,
+   "gain": -18
+  },
+  {
+   "name": "pop",
+   "t": 10.462,
+   "gain": -15
+  },
+  {
+   "name": "pop",
+   "t": 11.542,
+   "gain": -16
+  },
+  {
+   "name": "sfx/coin8.wav",
+   "t": 10.302,
+   "gain": -19
+  },
+  {
+   "name": "sfx/game_over.wav",
+   "t": 15.142,
+   "gain": -10
+  },
+  {
+   "name": "sfx/game_good.wav",
+   "t": 16.602,
+   "gain": -9
+  },
+  {
+   "name": "coins",
+   "t": 16.922,
+   "gain": -13
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 18.994,
+   "gain": -7
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 19.594,
+   "gain": -7
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 20.384,
+   "gain": -7
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 20.814,
+   "gain": -7
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 18.394,
+   "gain": -14
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 18.744,
+   "gain": -14
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 19.744,
+   "gain": -14
+  },
+  {
+   "name": "sfx/v8_in.wav",
+   "t": 21.145,
+   "gain": -11
+  },
+  {
+   "name": "sfx/skid.wav",
+   "t": 21.645,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 22.015,
+   "gain": -8
+  },
+  {
+   "name": "sfx/angry.wav",
+   "t": 21.445,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 22.365,
+   "gain": -14
+  },
+  {
+   "name": "stamp",
+   "t": 22.855,
+   "gain": -13
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 23.355,
+   "gain": -15
+  },
+  {
+   "name": "swish",
+   "t": 24.305,
+   "gain": -15
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 24.635,
+   "gain": -9
+  },
+  {
+   "name": "shimmer",
+   "t": 24.735,
+   "gain": -16
+  },
+  {
+   "name": "pop",
+   "t": 25.687,
+   "gain": -13
+  },
+  {
+   "name": "sfx/theory.wav",
+   "t": 27.657,
+   "gain": -5
+  },
+  {
+   "name": "sfx/scan.wav",
+   "t": 27.827,
+   "gain": -14
+  },
+  {
+   "name": "coins",
+   "t": 28.917,
+   "gain": -17
+  },
+  {
+   "name": "coins",
+   "t": 29.917,
+   "gain": -17
+  },
+  {
+   "name": "pop",
+   "t": 28.937,
+   "gain": -14
+  },
+  {
+   "name": "ding",
+   "t": 30.137,
+   "gain": -15
+  },
+  {
+   "name": "swish",
+   "t": 31.386,
+   "gain": -15
+  },
+  {
+   "name": "sfx/chain.wav",
+   "t": 31.436,
+   "gain": -15
+  },
+  {
+   "name": "sfx/clank.wav",
+   "t": 32.616,
+   "gain": -8
+  },
+  {
+   "name": "boing",
+   "t": 32.756,
+   "gain": -15
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 33.086,
+   "gain": -14
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 34.916,
+   "gain": -12
+  },
+  {
+   "name": "pop",
+   "t": 31.576,
+   "gain": -16
+  },
+  {
+   "name": "pop",
+   "t": 32.696,
+   "gain": -16
+  },
+  {
+   "name": "cheer",
+   "t": 34.766,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 35.396,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 35.816,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 36.236,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 36.656,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 37.076,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 37.496,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 37.916,
+   "gain": -15
+  },
+  {
+   "name": "sfx/pass.wav",
+   "t": 38.336,
+   "gain": -15
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 35.578,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 35.76,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 35.941,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 36.123,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 36.305,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 36.487,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 36.669,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 36.851,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 37.032,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 37.214,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 37.396,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 37.578,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 37.76,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 37.941,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 38.123,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 38.305,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 38.487,
+   "gain": -16
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 38.669,
+   "gain": -16
+  },
+  {
+   "name": "tick",
+   "t": 35.396,
+   "gain": -11
+  },
+  {
+   "name": "tick",
+   "t": 36.594,
+   "gain": -11
+  },
+  {
+   "name": "tick",
+   "t": 37.793,
+   "gain": -11
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.151,
+   "gain": -18
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.271,
+   "gain": -18
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.391,
+   "gain": -18
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.511,
+   "gain": -18
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.631,
+   "gain": -18
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.751,
+   "gain": -18
+  },
+  {
+   "name": "sfx/led.wav",
+   "t": 41.871,
+   "gain": -18
+  },
+  {
+   "name": "ding",
+   "t": 41.871,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "t": 42.241,
+   "gain": -11
+  },
+  {
+   "name": "shimmer",
+   "t": 42.341,
+   "gain": -17
+  },
+  {
+   "name": "cheer",
+   "t": 44.831,
+   "gain": -12
+  },
+  {
+   "name": "coins",
+   "t": 45.781,
+   "gain": -12
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 44.981,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 47.091,
+   "gain": -15
+  },
+  {
+   "name": "pop",
+   "t": 48.591,
+   "gain": -13
+  },
+  {
+   "name": "sfx/crickets.wav",
+   "t": 49.756,
+   "gain": -15
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 51.366,
+   "gain": -18
+  },
+  {
+   "name": "sfx/theory.wav",
+   "t": 51.893,
+   "gain": -8
+  },
+  {
+   "name": "buzz",
+   "t": 52.853,
+   "gain": -17
+  },
+  {
+   "name": "sfx/thud.wav",
+   "t": 52.873,
+   "gain": -12
+  },
+  {
+   "name": "pop",
+   "t": 54.613,
+   "gain": -12
+  },
+  {
+   "name": "coins",
+   "t": 55.103,
+   "gain": -13
+  },
+  {
+   "name": "stamp",
+   "t": 56.813,
+   "gain": -6
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 57.68,
+   "gain": -16
+  },
+  {
+   "name": "sfx/sleepy.wav",
+   "t": 59.16,
+   "gain": -9
+  },
+  {
+   "name": "sfx/v8_idle.wav",
+   "t": 60.678,
+   "gain": -17
+  },
+  {
+   "name": "bell",
+   "t": 62.638,
+   "gain": -18
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 64.278,
+   "gain": -12
+  },
+  {
+   "name": "pop",
+   "t": 64.278,
+   "gain": -17
+  },
+  {
+   "name": "pop",
+   "t": 64.368,
+   "gain": -17
+  },
+  {
+   "name": "pop",
+   "t": 64.458,
+   "gain": -17
+  },
+  {
+   "name": "pop",
+   "t": 64.548,
+   "gain": -17
+  },
+  {
+   "name": "pop",
+   "t": 64.638,
+   "gain": -17
+  },
+  {
+   "name": "shimmer",
+   "t": 64.478,
+   "gain": -16
+  },
+  {
+   "name": "pop",
+   "t": 66.029,
+   "gain": -15
+  },
+  {
+   "name": "sfx/angry.wav",
+   "t": 68.129,
+   "gain": -15
+  },
+  {
+   "name": "pop",
+   "t": 67.709,
+   "gain": -17
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 68.809,
+   "gain": -10
+  },
+  {
+   "name": "ding",
+   "t": 68.829,
+   "gain": -15
+  },
+  {
+   "name": "sfx/shutter.wav",
+   "t": 69.73,
+   "gain": -8
+  }
+ ],
+ "shots": [
+  {
+   "id": "film",
+   "start": 0,
+   "end": 69.9,
+   "line": "",
+   "bars": 0,
+   "vignette": false,
+   "beats": [
+    {
+     "id": "s1_1",
+     "start": 0,
+     "end": 2.15,
+     "line": "This speed camera doesn't fine you."
+    },
+    {
+     "id": "s1_2",
+     "start": 2.15,
+     "end": 3.229,
+     "line": "It pays you."
+    },
+    {
+     "id": "s2",
+     "start": 3.229,
+     "end": 7.83,
+     "line": "In 2010, cars kept rushing past a school in Stockholm."
+    },
+    {
+     "id": "s3",
+     "start": 7.83,
+     "end": 10.182,
+     "line": "The usual answer? A bigger fine."
+    },
+    {
+     "id": "s4_1",
+     "start": 10.182,
+     "end": 13.342,
+     "line": "But Kevin Richardson made video games for a living."
+    },
+    {
+     "id": "s4_2",
+     "start": 13.342,
+     "end": 18.244,
+     "line": "And good games don't just punish mistakes. They reward good moves."
+    },
+    {
+     "id": "s5",
+     "start": 18.244,
+     "end": 21.295,
+     "line": "So he imagined a camera that catches everyone."
+    },
+    {
+     "id": "s6_1",
+     "start": 21.295,
+     "end": 23.255,
+     "line": "Too fast? You get a fine."
+    },
+    {
+     "id": "s6_2",
+     "start": 23.255,
+     "end": 25.637,
+     "line": "Under the limit? You get a lottery ticket."
+    },
+    {
+     "id": "s7_1",
+     "start": 25.637,
+     "end": 27.657,
+     "line": "And here's the clever part."
+    },
+    {
+     "id": "s7_2",
+     "start": 27.657,
+     "end": 31.336,
+     "line": "On paper, the speeders' fines pay the winner's prize."
+    },
+    {
+     "id": "s8",
+     "start": 31.336,
+     "end": 35.396,
+     "line": "So Volkswagen and a Swedish road safety group built it for real."
+    },
+    {
+     "id": "s9",
+     "start": 35.396,
+     "end": 38.991,
+     "line": "Three days. Almost twenty-five thousand cars."
+    },
+    {
+     "id": "s10_1",
+     "start": 38.991,
+     "end": 42.191,
+     "line": "And the average speed fell from thirty-two, to twenty-five."
+    },
+    {
+     "id": "s10_2",
+     "start": 42.191,
+     "end": 44.681,
+     "line": "Twenty-two percent slower."
+    },
+    {
+     "id": "s11_1",
+     "start": 44.681,
+     "end": 47.141,
+     "line": "One man won about three thousand dollars,"
+    },
+    {
+     "id": "s11_2",
+     "start": 47.141,
+     "end": 49.706,
+     "line": "just for driving like a normal person."
+    },
+    {
+     "id": "s12",
+     "start": 49.706,
+     "end": 52.053,
+     "line": "So why isn't this on your street?"
+    },
+    {
+     "id": "s13_1",
+     "start": 52.053,
+     "end": 55.733,
+     "line": "Because the speeders never paid for it. Volkswagen did."
+    },
+    {
+     "id": "s13_2",
+     "start": 55.733,
+     "end": 57.58,
+     "line": "It was also an advert."
+    },
+    {
+     "id": "s14",
+     "start": 57.58,
+     "end": 60.178,
+     "line": "And Kevin says the novelty would wear off."
+    },
+    {
+     "id": "s15_1",
+     "start": 60.178,
+     "end": 63.578,
+     "line": "Still, for three days, the best way to stop a speeder,"
+    },
+    {
+     "id": "s15_2",
+     "start": 63.578,
+     "end": 65.929,
+     "line": "was to pay everyone else."
+    },
+    {
+     "id": "s16",
+     "start": 65.929,
+     "end": 69.9,
+     "line": "So what would slow you down? A fine, or a prize?"
+    }
+   ]
+  }
+ ]
+}

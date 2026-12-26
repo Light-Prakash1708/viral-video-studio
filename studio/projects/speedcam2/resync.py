@@ -1,0 +1,2 @@
+import json,importlib.util
+P='projects/speedcam2'; J=json.load(open(P+'/story/shots.json')); W=json.load(open(P+'/timeline/words.json'))['words']; B=J['shots'][0]['beats']; sp=importlib.util.spec_from_file_location('cues',P+'/cues.py'); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m); J['sfx']=m.cues(W,B,J['duration']); json.dump(J,open(P+'/story/shots.json','w'),indent=1); print(len(J['sfx']),'cues')
