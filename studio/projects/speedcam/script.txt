@@ -1,0 +1,16 @@
+s1 | .28 | voice=storyteller ex=.62 || This speed camera doesn't fine you. | It pays you.
+s2 | .18 | voice=storyteller ex=.55 || In 2010, cars kept rushing past a school in Stockholm.
+s3 | .28 | voice=storyteller ex=.6 || The usual answer? A bigger fine.
+s4 | .22 | voice=storyteller ex=.55 || But Kevin Richardson made video games for a living. | And good games don't just punish mistakes. They reward good moves.
+s5 | .2 | voice=storyteller ex=.55 || So he imagined a camera that catches everyone.
+s6 | .3 | voice=storyteller ex=.62 || Too fast? You get a fine. | Under the limit? You get a lottery ticket.
+s7 | .25 | voice=storyteller ex=.55 || And here's the clever part. | On paper, the speeders' fines pay the winner's prize.
+s8 | .2 | voice=storyteller ex=.55 || So Volkswagen and a Swedish road safety group built it for real.
+s9 | .22 | voice=storyteller ex=.6 || Three days. Almost twenty-five thousand cars.
+s10 | .28 | voice=storyteller ex=.6 || And the average speed fell from thirty-two, to twenty-five. | Twenty-two percent slower.
+s11 | .32 | voice=storyteller ex=.62 || One man won about three thousand dollars, | just for driving like a normal person.
+s12 | .4 | voice=storyteller ex=.6 || So why isn't this on your street?
+s13 | .25 | voice=storyteller ex=.58 || Because the speeders never paid for it. Volkswagen did. | It was also an advert.
+s14 | .3 | voice=storyteller ex=.5 || And Kevin says the novelty would wear off.
+s15 | .35 | voice=storyteller ex=.5 || Still, for three days, the best way to stop a speeder, | was to pay everyone else.
+s16 | .2 | voice=storyteller ex=.6 || So what would slow you down? A fine, or a prize?

@@ -1,0 +1,170 @@
+{
+ "duration": 14.7,
+ "sfx": [
+  {
+   "name": "whoosh",
+   "t": 2.977,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 3.607,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 3.747,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 5.142,
+   "gain": -15
+  },
+  {
+   "name": "sfx/drip.wav",
+   "t": 5.562,
+   "gain": -8
+  },
+  {
+   "name": "pop",
+   "t": 5.742,
+   "gain": -12
+  },
+  {
+   "name": "sfx/knock.wav",
+   "t": 8.729,
+   "gain": -9
+  },
+  {
+   "name": "riser",
+   "t": 8.499,
+   "gain": -17
+  },
+  {
+   "name": "sfx/theory.wav",
+   "t": 9.009,
+   "gain": -5
+  },
+  {
+   "name": "powerup",
+   "t": 9.299,
+   "gain": -17
+  },
+  {
+   "name": "swish",
+   "t": 9.549,
+   "gain": -18
+  },
+  {
+   "name": "swish",
+   "t": 9.679,
+   "gain": -18
+  },
+  {
+   "name": "swish",
+   "t": 9.809,
+   "gain": -18
+  },
+  {
+   "name": "swish",
+   "t": 9.939,
+   "gain": -18
+  },
+  {
+   "name": "tick",
+   "t": 10.049,
+   "gain": -14
+  },
+  {
+   "name": "tick",
+   "t": 10.209,
+   "gain": -14
+  },
+  {
+   "name": "tick",
+   "t": 10.369,
+   "gain": -14
+  },
+  {
+   "name": "tick",
+   "t": 10.529,
+   "gain": -14
+  },
+  {
+   "name": "ding",
+   "t": 11.603,
+   "gain": -13
+  },
+  {
+   "name": "shimmer",
+   "t": 11.723,
+   "gain": -15
+  },
+  {
+   "name": "tick",
+   "t": 11.623,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 11.693,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 11.763,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 11.833,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 11.903,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 11.973,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 12.043,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 12.113,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 12.183,
+   "gain": -20
+  },
+  {
+   "name": "sfx/truck.wav",
+   "t": 0,
+   "gain": -13
+  },
+  {
+   "name": "sfx/desert.wav",
+   "t": 0,
+   "gain": -24
+  }
+ ],
+ "shots": [
+  {
+   "id": "ice",
+   "start": 0,
+   "end": 14.7,
+   "line": "",
+   "bars": 0,
+   "vignette": false
+  }
+ ]
+}

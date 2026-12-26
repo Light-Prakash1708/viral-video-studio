@@ -1,0 +1,5 @@
+l1 | .05 | voice=storyteller ex=.6 || He drove three tons of ice across the Sahara.
+l2 | .12 | voice=storyteller ex=.55 || With no fridge.
+l3 | .25 | voice=storyteller ex=.55 || You'd expect a puddle.
+l4 | .3 | voice=storyteller ex=.6 || But look inside.
+l5 | .4 | voice=storyteller ex=.6 || Wrapped in glass wool, almost ninety percent of it survived.

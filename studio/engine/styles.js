@@ -163,3 +163,4 @@ STYLES.vivid = { ...STYLES.cinema, name: 'Vivid Toon 3D', desc: 'Segment-Zero br
 
 STYLES.note = { ...STYLES.cinema, name: 'Living Banknote', desc: 'Cream paper, engraved guilloche, gouache cut-out toons, real photos printed in ink.', grade: { contrast: 1, sat: 1, lift: [0, 0, 0], gamma: [1, 1, 1], gain: [1, 1, 1], vignette: 0.10, grain: 0.05, bloom: 0 } };
 export const STYLE_IDS = Object.keys(STYLES);
+STYLES.theory = { ...STYLES.vivid, name: 'Theory Mode', desc: 'Ink sticker characters in a toy-theatre 3D world that flips into a glowing blueprint.', grade: { contrast: 1.04, sat: 1.08, vignette: 0, grain: 0, bloom: .3 } };
