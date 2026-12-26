@@ -215,8 +215,8 @@ def b_kevin(s):
     e=empty(B,(.0,-ch*s.sy-.012,T*.55)); 
     me=side(extr_me([[(-.05,-.022),(-.028,-.022),(-.016,-.006),(.016,-.006),(.028,-.022),(.05,-.022),(.042,.024),(-.042,.024)]],.008)); obj(me,M('#ffd23a',.5),e)
 def b_slick(s):
-    H,B=s.H,s.body; hm=M('#17141c',.18,0,.9); h=s.hs[2]; s.shell(1.045,s.scalp(.70,.2,-.45),hm,.022); r=random.Random(2)
-    for i in range(8): x=lerp(-.125,.125,i/7); a=Vector((x,-s.hs[1]*.55,h*.76)); lock(H,[a,a+Vector((x*.2,-.12,.07)),a+Vector((x*.1,-.10,.17)),a+Vector((x*-.1,.06,.17)),a+Vector((x*.1,.2,.06))],.062,hm,(.9,1.2,1.15,.9,.15))
+    H,B=s.H,s.body; hm=M('#2a1a14',.42,0,.25); h=s.hs[2]; s.shell(1.045,s.scalp(.70,.2,-.45),hm,.022); r=random.Random(2)
+    for i in range(8): x=lerp(-.125,.125,i/7); a=Vector((x,-s.hs[1]*.55,h*.76)); lock(H,[a,a+Vector((x*.2,-.11,.045)),a+Vector((x*.1,-.08,.115)),a+Vector((x*-.1,.06,.115)),a+Vector((x*.1,.2,.03))],.06,hm,(.9,1.2,1.15,.9,.15))
     [lock(H,[(x*s.ring(.4)[0]*1.03,-.03,h*.42),(x*s.ring(.1)[0]*1.08,-.05,h*.05),(x*s.ring(-.2)[0]*1.03,-.07,-h*.25)],.024,hm,(1,1,.5)) for x in(-1,1)]
     s.sunglasses(); T=s.T; hp,wa,ch,sh=s.R; lt=M('#231a1e',.3,0,.55,bump=(50,.12,.1)); partial([(hp*1.1,-.02),(hp*1.12,.04),(wa*1.13,T*.4),(ch*1.12,T*.68),(sh*1.1,T*.89)],.5,2*PI-.5,lt,B,.022,sy=s.sy)
     for x in(-1,1): P=[(0,0),(.09,.04),(.075,-.09),(.02,-.13)]; me=side(extr_me([[(x*a,b) for a,b in smoothpoly(P,4)]],.02,.006,2)); obj(me,lt,B,(x*.062,-.135*s.sy-.01,T*.86),(-.45,0,x*.4)); 

@@ -55,6 +55,7 @@ def room():
     return R,node,im,ld,ctl
 def bricks2():
     m=town.bricks('#b0763f','#5e3a1c',1.6,.17,(0,0,0),'floor'); m.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.35; return m
+SILL=((.34,-.12,.34),(.16,-.36,.40))
 class Film:
     def __init__(s,pct=40,spp=10,only=None):
         T=time.time(); reset(); setup(1080,1920,pct,spp); s.sc=bpy.context.scene; coll('city'); s.C=town.build(); C=s.C; s.cam=C['cam']; s.town=[C[k] for k in('ground','school','fence','houses','sky','trees','bush','props','clouds')]
@@ -67,17 +68,17 @@ class Film:
         for b in bases: b.hide_render=True
         s.scrap=[]; b=extr([[(-.2,-.12),(.1,-.16),(.22,.05),(.02,.17),(-.17,.1)]],.012,M('#fbfaf5',.8)); b.hide_render=True
         for k in range(20): e=empty(); dup(b,e,(0,0,0)); s.scrap.append(e)
-        e=s.cheque=empty(); rbox((1.62,.03,.78),.03,M('#fffdf2',.55),e,seg=3); rbox((1.54,.01,.7),.02,M('#cfe8cf',.6),e,(0,-.012,0)); rbox((1.48,.01,.64),.02,M('#fffdf2',.6),e,(0,-.016,0)); text('GOOD DRIVER PRIZE',.115,.005,M('#2a3a30',.5),e,(0,-.024,.2),bev=0); text('20,000 kr',.27,.006,M('#1f8f4a',.4),e,(0,-.024,-.02),bev=.003); tube([(.2+k*.05,-.024,-.24+.02*(-1)**k) for k in range(9)],.006,M('#2a3a80',.4),e); flat1(e)
+        e=s.cheque=empty(); rbox((1.62,.03,.78),.03,M('#fffdf2',.55),e,seg=3); rbox((1.54,.01,.7),.02,M('#cfe8cf',.6),e,(0,-.012,0)); rbox((1.48,.01,.64),.02,M('#fffdf2',.6),e,(0,-.016,0)); text('GOOD DRIVER PRIZE',.108,.005,M('#2a3a30',.5),e,(0,-.024,.235),bev=0); text('20,000 Swedish kronor',.088,.005,M('#2a3a30',.5),e,(0,-.024,-.245),bev=0); flat1(e); s.chq=empty(e,(0,-.03,-.005)); text('$3,000',.4,.012,M('#128a43',.4,0,.4),s.chq,(0,0,0),bev=.005); flat1(s.chq)
         s.led=LED(0,4.5); s.stump=empty(); lathe([(.44,0),(.44,.07),(.38,.12),(.3,.14),(.27,.36),(.22,.42),(.2,.36),(0,.36)],M('#3a3f49',.5,0,.3,bump=(20,.2,.05)),s.stump); [cyl(.03,.03,chrome(),s.stump,(.36*cos(a),.36*sin(a),.1),seg=6) for a in[k*PI/3 for k in range(6)]]; [tube([(x,0,.3),(x*1.5,-.03,.5),(x*2.6,-.08,.52)],.014,M(c,.4),s.stump) for x,c in((-.06,'#e8432f'),(.02,'#ffc91c'),(.08,'#3f8cff'))]
         s.hook=empty(); tube([(0,0,0),(0,0,12)],.03,M('#2a2d33',.4,.5),s.hook,kind='POLY'); tube([(0,0,0),(.1,0,-.06),(.12,0,-.2),(0,0,-.28),(-.1,0,-.2)],.035,paint('#ffc61a'),s.hook)
-        s.room,s.gnode,s.gimg,s.tvl,s.ctl=room(); s.win=M('#8fc3df',.06,.35,1); s.fl=bpy.data.lights.new('flash','AREA'); s.fl.size=.5; s.fl.energy=0; s.flo=link(bpy.data.objects.new('flash',s.fl))
+        s.room,s.gnode,s.gimg,s.tvl,s.ctl=room(); s.win=M('#8fc3df',.06,.35,1); s.fl=bpy.data.lights.new('flash','AREA'); s.key=bpy.data.lights.new('key','AREA'); s.key.size=.4; s.key.spread=.75; s.key.color=(1,.93,.82); s.key.energy=0; s.keyo=link(bpy.data.objects.new('key',s.key)); s.fl.size=.5; s.fl.energy=0; s.flo=link(bpy.data.objects.new('flash',s.fl))
         s.dyn=[c['root'] for c in s.cars.values()]+[p.root for p in s.P.values()]+[s.fineB,s.fineH,s.fine,s.cheque,s.led.root,s.stump,s.hook,s.room,s.ctl,C['cam'].root,C['sign'],C['tl'].root,C['tl2'].root]+s.tk+s.coin+s.conf+s.scrap
         s.t0=None; print('film built',round(time.time()-T,1),'objs',len(bpy.data.objects),flush=True)
     # helpers
     def use(s,*r):
         for o in r: s.on.add(o); show(o,True)
-    def drive(s,k,x,y,d=1,v=6,brake=0,yaw=0,**kw):
-        c=s.cars[k]; rc.drive(c,x,y,d,s.t,v,brake,0,yaw); s.on.add(c['root']); p=s.P[s.seat[k]]; p.scale=c['s']; a=dict(L=WHEEL(1),R=WHEEL(-1),hands=('fist','fist'),t=s.t); a.update(kw); rc.sit(c,p,**a); s.on.add(p.root); return c
+    def drive(s,k,x,y,d=1,v=6,brake=0,yaw=0,out=None,sc=None,**kw):
+        c=s.cars[k]; c['body'].scale=c['seat'].scale=(1,1,1); S=rc.SPEC[k]['seat']; c['seat'].location=tuple(a+b for a,b in zip(S,out or (0,0,0))); rc.drive(c,x,y,d,s.t,v,brake,0,yaw); s.on.add(c['root']); p=s.P[s.seat[k]]; p.scale=sc or c['s']; a=dict(L=WHEEL(1),R=WHEEL(-1),hands=('fist','fist'),t=s.t); a.update(kw); rc.sit(c,p,**a); s.on.add(p.root); return c
     def act(s,n,pos,yaw=0,**kw):
         p=s.P[n]; p.seated=kw.pop('seated',False); 
         if n in s.seat.values(): p.scale=p.cs
@@ -99,12 +100,13 @@ class Film:
         if k==s.mode: return
         s.mode=k
         if k=='day': world('#3a8fe0','#d3ecfb',.82); sun((.85,-.12,-.55),3.7,'#fff1d6',.03)
+        if k=='gold': world('#2f86e6','#ffe2b8',1.0); sun((1.02,-.06,-.95),4.3,'#ffd9a2',.025)
         if k=='dusk': world('#6a86dc','#ffd2ae',.95); sun((1.08,-.1,-.8),3.3,'#ffc894',.05)
         if k=='night': world('#142266','#4a62b8',.8); sun((.7,.1,.5),1.3,'#9db8ff',.05)
         if k=='room': world('#4a5688','#4a5688',.7); sun((.8,0,1),0)
         b=s.win.node_tree.nodes['Principled BSDF'].inputs; b['Emission Color'].default_value=(*lin('#ffcf7a'),1); b['Emission Strength'].default_value=2.4 if k=='night' else .55 if k=='dusk' else 0
     def frame(s,t):
-        s.t=t; s.on=set(); i=max(0,next((k for k,b in enumerate(BE) if t<b['end']),len(BE)-1)); b=BE[i]; s.id=b['id']; s.u=t-b['start']; s.D=b['end']-b['start']; s.q=clamp(s.u/s.D); s.a=b['start']; s.eyeto=(0,-9,1.5); s.fl.energy=0
+        s.t=t; s.on=set(); i=max(0,next((k for k,b in enumerate(BE) if t<b['end']),len(BE)-1)); b=BE[i]; s.id=b['id']; s.u=t-b['start']; s.D=b['end']-b['start']; s.q=clamp(s.u/s.D); s.a=b['start']; s.eyeto=(0,-9,1.5); s.fl.energy=0; s.key.energy=0
         if t<.01 or not hasattr(s,'mode'): s.mode=None if not hasattr(s,'mode') else s.mode
         rm=s.id in('s4_1','s4_2'); [show(o,not rm) for o in s.town]; s.C['flag'](t) if not rm else None
         if not rm: s.light('day'); s.use(s.C['sign'],s.C['tl'].root,s.C['tl2'].root); s.C['tl'].set('green'); s.C['tl2'].set('green')
@@ -112,14 +114,30 @@ class Film:
         for o in s.dyn:
             if o not in s.on: show(o,False)
     # ------------------------------------------------ beats
+    def duo(s,q):   # window two-shot: driver seated inside, speed camera peering over the roof
+        q=smooth(clamp(q)); s.view((-1.25+.2*q,-1.55+.35*q,1.24),(lerp(.02,.12,q),1.42,lerp(1.40,1.35,q)),lerp(35,29.5,q),f=5,focus=lerp(3.1,2.8,q))
+    duoh=duo
+    SEAT=dict(chall=((-.02,.07,.045),.67),beetle=((-.03,.12,.0),.84),wagon=((0,.13,.05),.80))
+    def window(s,k,x,v,z,stop=None,joy=0,**kw):   # z 0..1 = how far the driver has turned to the window; stop = time the car halts (body rocks, then settles)
+        o,sc=s.SEAT[k]; t=s.t; z=clamp(z); h=kw.pop('head',(0,0,0)); rk=0
+        if stop is not None: rk=.22*math.sin(clamp((t-stop+.45)/.55)*PI)*(t<stop+.1)-.07*spring(t,stop+.1,11,5)*(t>=stop+.1)
+        w=.012*sin(t*13)*joy; W=lambda x:tuple((a,b,c+w*x) for a,b,c in WHEEL(x))
+        s.drive(k,x,1.7,-1,v,out=o,sc=sc,lean=(rk+.05*z,.10*z),head=(lerp(.12,.92,smooth(z))+h[0]+.06*sin(t*8.5)*joy,-.10*z-rk*.7+h[1]+.05*sin(t*17)*joy,-.10*z+h[2]+.09*sin(t*8.5)*joy),bob=.016*abs(sin(t*8.5))*joy,L=W(1),R=W(-1),**kw)
+        c=s.cars[k]; zz=1.10 if k=='chall' else 1.0; c['body'].scale=(1,1,zz); c['seat'].scale=(1,1,1/zz); s.key.energy=6; s.keyo.location=(x-.75,.15,1.62); s.keyo.rotation_euler=(Vector((x+.25,1.35,1.02))-s.keyo.location).to_track_quat('-Z','Y').to_euler()
+        for q in list(s.P[s.seat[k]].leg)+list(s.P[s.seat[k]].shoe): show(q,False)
+    HD=staticmethod(lambda dz=0,dy=0:(-.02,2.45+dy,1.98+dz)); PS=(-.55,4.4,.14)
     def s1_1(s,t,u,D,q):
-        k=out(t,-.25,1.15); x=lerp(-6.4,-.15,k); br=max(0,math.sin(clamp((t-.55)/.75)*PI)) if t<1.3 else .5*spring(t,1.3,14,6); fl=s.flash(at('camera'))
-        s.view((4.65-.2*q,-6.1+.35*q,1.42),(.02,.05,1.82),35,f=6,focus=7.6); a=t<at('doesnt')-.1; hd=(.5+.1*sin(t*2),2.4-.5*io(t,.2,.9),3.5-.3*io(t,.2,.9))
-        s.drive('chall',x,-1.7,1,8*(1-k),br,shades=t<at('camera')+.05,eyes='wide' if t>at('camera') else 'smug',mouth='o' if t>at('camera') else 'smug',look=(.6,.5)); s.sc3(head=hd,mood='angry' if a else 'curious',look=(-.55,-.5),flash=fl,tilt=-.12 if a else .14*out(t,at('doesnt')-.1,at('doesnt')+.3)); 
+        s.light('gold'); T1=at('doesnt')-.07; fl=s.flash(at('camera')+.02); Q=(t-T1)/(at('in')-T1)
+        if t<T1:
+            k=clamp(t/T1); x=lerp(6.2,.75,k**.85); s.view((-3.9+.35*k,.35,.80+.05*k),(1.4,2.35,1.58),42,f=5,focus=max(2,x+2)); s.window('chall',x,11,0,shades=True,eyes='smug',mouth='smug'); s.sc3(pos=(1.9,4.4,.14),head=(1.7,3.55,3.25-.1*k),mood='angry',look=(.45,-.45),flash=fl,tilt=.1)
+        else:
+            s.duo(Q); y=io(t,T1,T1+.7); s.window('chall',.9*(1-out(t,T1-.1,T1+.55)),3*(1-prog(t,T1,T1+.5)),io(t,T1+.12,T1+.62),stop=T1+.45,eyes='wide',mouth='o',look=(-.05,.35)); s.sc3(pos=s.PS,head=s.HD(.22*(1-y),.3*(1-y)),mood='curious',lid=0,look=(.35,-.6),tilt=.14*y,sz=1.0)
     def s1_2(s,t,u,D,q):
-        p=at('pays'); s.view((4.45-.15*q,-5.75+.2*q,1.42),(.02,.05,1.9),35,f=6,focus=7.4); s.drive('chall',-.15,-1.7,1,0,0,eyes='star' if t>p else 'wide',mouth='grin' if t>p else 'o',L=None if t<p else UP(1,t),R=WHEEL(-1)); k=back(t,p-.05,p+.3)
-        s.sc3(head=(.5,1.9,3.2+.18*abs(sin((t-p)*9))*(t>p)),mood='star' if t>p-.05 else 'curious',look=(-.5,-.5),tilt=.12*sin(t*8)); s.rain(s.coin,22,(.35,1.3,3.6),p,3,4.6,5.2,8.5); s.rain(s.conf,46,(.35,1.3,4.1),p,5,6,4.6,3.6,spin=9)
-        if k>0: o=s.tk[0]; o.location=(-1.35,.4,2.8+.05*sin(t*5)); o.rotation_euler=(0,.1*sin(t*4)-.08,.8); o.scale=(1.65*k,)*3; s.use(o)
+        s.light('gold'); T1=at('doesnt')-.07; p=at('pays'); s.duo((t-T1)/(at('in')-T1)); w=t>p; J=prog(t,p,p+.25); s.window('chall',0,0,1,stop=T1+.45,joy=J,eyes='star' if w else 'wide',mouth='grin' if w else 'o',look=(-.05,.3)); k=back(t,p-.05,p+.4)
+        s.sc3(pos=s.PS,head=s.HD(.05*abs(sin((t-p)*8))*w),mood='star' if t>p-.05 else 'curious',lid=0,look=(.35,-.6),tilt=.14+.08*sin(t*7)*J,sz=1.0); s.rain(s.coin,24,(-.1,2.2,2.5),p,3,2.2,2.4,6.0); s.rain(s.conf,50,(0,2.0,2.7),p,5,3.2,2.5,3.0,spin=9); s.give(s.tk[0],k,.37,t)
+    def give(s,o,k,sc,t):   # paper glides from the speed camera to the driver's window
+        if k<=0: return
+        e=smooth(clamp(k)); a=(-.2,1.95,1.75); b=(-.53,.45,1.0); o.location=(lerp(a[0],b[0],e),lerp(a[1],b[1],e),lerp(a[2],b[2],e)+.12*sin(e*PI)+.012*sin(t*4)); o.rotation_euler=(0,.05*sin(t*3)-.05+.3*(1-e),-.36); o.scale=(sc*lerp(.12,1,e),)*3; s.use(o)
     def traffic(s,t,t0,L,v=9):   # L: (car, lane, dir, delay)
         for k,y,d,dl in L: x=d*(-13+v*(t-t0-dl)); (s.drive(k,x,y,d,v,eyes='normal' if k!='chall' else 'smug',shades=k=='chall') if -14<x*d<13 else None)
     def kids(s,t,m='o',e='worry',y=4.55,x=0,**k): s.act('boy',(x-.42,y),.12,eyes=e,mouth=m,**k); s.act('girl',(x+.42,y),-.12,eyes=e,mouth=m,**k)
@@ -148,13 +166,9 @@ class Film:
         F=[s.a+.75,s.a+1.4,at('everyone')+.02,at('everyone')+.45]; s.view((-.6+1.2*q,-9.6,1.9),(.55,0,2.15),35,f=6,focus=11); hx=.4*sin((t-s.a)*2.4); s.sc3(head=(1.0+hx,2.5,3.4+.12*sin(t*3)),mood='curious' if t<s.a+.7 else 'wow',look=(hx*1.2,-.55),flash=s.flash(*F),tilt=.1*sin(t*2.6))
         s.traffic(t,s.a-1.0,[('wagon',-1.7,1,0),('taxi',1.7,-1,.1),('chall',-1.7,1,1.1),('beetle',1.7,-1,1.15),('olds',-1.7,1,2.05)],8.5)
     def s6_1(s,t,u,D,q):
-        f=at('fine',2); g=at('get',0); k=out(t,s.a-.5,s.a+.95); x=lerp(-8,-.15,k); s.view((4.65-.2*q,-6.1+.35*q,1.42),(.02,.05,1.82),35,f=6,focus=7.6); s.drive('chall',x,-1.7,1,8*(1-k),max(0,sin(clamp(u/.95)*PI)),eyes='smug' if t<f-.1 else 'wide',shades=t<f-.1,mouth='smug' if t<f-.1 else 'sad'); s.sc3(head=(.5,2.2-.3*out(t,s.a,s.a+.5),3.4-.2*out(t,s.a,s.a+.5)),mood='angry',look=(-.5,-.5),flash=s.flash(s.a+.72),tilt=-.1)
-        z=out(t,g-.05,f+.05)
-        if z>0: o=s.fine; o.location=mix((.4,1.3,2.9),(-1.15,-.1,2.8),z); o.rotation_euler=(0,.1*sin(t*3)-.06,.8); o.scale=(lerp(.2,1.35,z),)*3; s.use(o)
+        f=at('fine',2); g=at('get',0); b=s.a+.72; k=out(t,s.a-.25,s.a+.8); w=t<b+.05; y=io(t,b-.2,b+.4); s.duo(q); s.window('chall',lerp(6.5,0,k),9*(1-k),io(t,b,b+.4),stop=s.a+.62,shades=w,eyes='smug' if w else 'wide' if t<f else 'sad',mouth='smug' if w else 'o' if t<f else 'sad',look=(-.05,.3),brake=max(0,sin(clamp(u/.95)*PI))); s.sc3(pos=s.PS,head=s.HD(.15*(1-y),.2*(1-y)),mood='angry',look=(.35,-.6),flash=s.flash(b),tilt=.1,sz=1.0); s.give(s.fine,out(t,g-.05,f+.15),.39,t)
     def s6_2(s,t,u,D,q):
-        l=at('lottery'); k=out(t,s.a-.6,s.a+1.05); x=lerp(-8,-.1,k); s.view((4.65-.2*q,-6.1+.35*q,1.42),(.02,.05,1.82),35,f=6,focus=7.6); s.drive('beetle',x,-1.7,1,4*(1-k),0,eyes='star' if t>l else 'happy',mouth='grin' if t>l else 'smile',L=UP(1,t,.6) if t>l else WHEEL(1)); s.sc3(head=(.5,2.0,3.3),mood='star' if t>l else 'happy',look=(-.5,-.5),tilt=.12*sin(t*5)*(t>l)); z=back(t,at('get',1)+.1,l+.1)
-        if z>0: o=s.tk[0]; o.location=mix((.4,1.3,2.9),(-1.25,.1,2.85),clamp(z)); o.rotation_euler=(0,.09*sin(t*4)-.05,.8); o.scale=(max(.05,1.4*z),)*3; s.use(o)
-        s.rain(s.conf,46,(.35,1.3,4.0),l,7,6,4.4,3.6,spin=9)
+        l=at('lottery'); b=s.a+.62; k=out(t,s.a-.35,s.a+.85); w=t>l; J=prog(t,l,l+.25); s.duo(q); s.window('beetle',lerp(5.5,0,k),4*(1-k),io(t,b,b+.45),stop=s.a+.7,joy=J,eyes='star' if w else 'happy',mouth='grin' if w else 'smile',look=(-.05,.3)); s.sc3(pos=s.PS,head=s.HD(.16),mood='star' if w else 'happy',look=(.35,-.6),tilt=.1*sin(t*5)*J,sz=1.0); s.give(s.tk[0],out(t,at('get',1)+.05,l+.2),.37,t); s.rain(s.conf,46,(0,2.0,2.7),l,7,3.2,2.5,3.0,spin=9)
     def s7_1(s,t,u,D,q):
         w=at('clever'); s.view((.5-.25*q,-8.9+.6*q,1.3),(.3,-3,1.42),28,f=4,focus=4.2); s.act('hero',(-.1,-4.75),.05,eyes='normal' if t<w else 'smug',mouth='grin' if t<at('part')+.2 else 'smug',look=(.0,.1),R=((-.3,-.12,.22),(-.42,-.28,.42+.03*sin(t*6))) if t<w else CHIN(-1),L=HIP(1) if t<w else POINT(1,(.35,-.35,.75),.36),hands=('open','fist') if t<w else ('fist','point'),head=(.12*sin(t*2.2),.03,.08*sin(t*1.8)),bob=.012*abs(sin(t*7))); s.sc3(pos=(2.35,4.4,.14),head=(1.65,3.4,3.35),mood='happy',look=(-.35,-.6)); s.drive('chall',-4.3,-1.7,1,0,shades=True,eyes='smug',mouth='smug'); s.drive('beetle',4.4,1.7,-1,0,eyes='happy',mouth='smile')
     s7_2=lambda s,t,u,D,q:s.s7_1(t,2.0+u,2,1)
@@ -177,10 +191,10 @@ class Film:
     def s10_2(s,t,u,D,q):
         s.led.root.location=(-.15,4.5,.14); s.led.set(25); s.on.add(s.led.root); s.view((-.4+.3*q,-5.6+.2*q,2.0),(.25,4.5,2.4),26,f=5,focus=10.4); s.sc3(pos=(2.35,4.7,.14),head=(1.62,4.05,3.35+.1*abs(sin(t*7))),mood='star',tilt=.1*sin(t*6)); x=-3.2+1.9*u; s.drive('beetle',x,-1.7,1,3,eyes='happy',mouth='grin',R=UP(-1,t,.4)) 
     def s11_1(s,t,u,D,q):
-        s.view((.5-.4*q,-9.6+.5*q,1.45),(.05,-3,1.62),33,f=4,focus=5); b=.05*abs(sin(t*8)); s.act('winner',(-.05,-4.75),.0,eyes='star',mouth='grin',L=((.36,-.16,.2),(.5,-.34,.12)),R=((-.36,-.16,.2),(-.5,-.34,.12)),hands=('fist','fist'),bob=b,head=(.1*sin(t*4),0,.06*sin(t*5))); o=s.cheque; k=back(t,s.a-.1,s.a+.3); o.location=(-.05,-5.25,.14+.52+b); o.rotation_euler=(-.14,.03*sin(t*5),0); o.scale=(.84*max(.05,k),)*3; s.use(o); s.drive('wagon',-.9,-1.7,1,0,eyes='normal') if False else None
-        c=s.cars['wagon']; rc.drive(c,-.7,-1.7,1,t,0); s.on.add(c['root']); s.sc3(pos=(2.35,4.4,.14),head=(1.7,3.2,3.55),mood='star',tilt=.12*sin(t*6)); s.rain(s.coin,28,(.3,-3.9,3.4),at('three',1)-.25,11,3.8,3.2,6.5); s.rain(s.conf,60,(0,-4.0,3.6),s.a+.05,12,5,3.6,3.2,spin=9)
+        s.view((.4-.3*q,-8.9+.45*q,1.35),(.02,-3,1.27),31,f=4,focus=4.0); b=.05*abs(sin(t*8)); s.act('winner',(-.05,-4.75),.0,eyes='star',mouth='grin',L=((.36,-.16,.2),(.5,-.34,.12)),R=((-.36,-.16,.2),(-.5,-.34,.12)),hands=('fist','fist'),bob=b,head=(.1*sin(t*4),0,.06*sin(t*5))); o=s.cheque; k=io(t,s.a-.15,s.a+.4); o.location=(-.05,-5.25,.14+.62+b*.5); o.rotation_euler=(-.1,.015*sin(t*3),0); o.scale=(.93*lerp(.6,1,k),)*3; s.use(o); h=at('three',1); s.chq.scale=(1+.16*math.exp(-max(0,t-h-.12)*5)*prog(t,h,h+.12),)*3
+        c=s.cars['wagon']; rc.drive(c,-.7,-1.7,1,t,0); s.on.add(c['root']); s.sc3(pos=(2.35,4.4,.14),head=(1.7,3.2,3.55),mood='star',tilt=.12*sin(t*6)); s.rain(s.coin,28,(.3,-3.2,3.4),h-.25,11,3.8,3.2,6.5); s.rain(s.conf,60,(0,-3.4,3.6),s.a+.05,12,5,3.6,3.2,spin=9)
     def s11_2(s,t,u,D,q):
-        x=-3+4.2*u; s.view((x+3.0,-3.9,1.5),(x-.12,-1.5,1.06),25,f=2.4,focus=3.75); s.drive('wagon',x,-1.7,1,5,eyes='bored',mouth='flat',look=(0,0),brow=(0,.05)) ; s.C['tl'].set('green')
+        x=2.4-3.6*u; s.view((x-1.15,-.95,1.26),(x+.06,1.45,1.24),33,f=2.8,focus=2.7); s.window('wagon',x,5,.62,eyes='bored',mouth='flat',look=(-.15,0),brow=(0,.05)); s.C['tl'].set('green')
     def s12(s,t,u,D,q):
         s.light('dusk'); s.view((.9-.4*q,-1.3+.3*q,1.5),(.62,4.5,1.6),32,f=4,focus=5.9); s.stump.location=(1.45,4.5,.14); s.use(s.stump); st=at('street'); s.act('hero',(.0,4.4),.08,eyes='worry',mouth='wavy',look=(.8,-.2) if t<st else (0,.05),head=(.45*(1-io(t,st-.3,st)),0,.08),L=SHRUG(1,t),R=SHRUG(-1,t))
     s13_1=lambda s,t,u,D,q:s.s12(t,2.3,2.3,1); s13_2=s13_1
