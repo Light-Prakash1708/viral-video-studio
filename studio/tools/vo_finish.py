@@ -4,7 +4,7 @@
 import sys,os,re,json,difflib,numpy as np,soundfile as sf
 P=sys.argv[1]; only=sys.argv[2:]; PA=json.load(open(P+'/pauses.json')) if os.path.exists(P+'/pauses.json') else {}
 from faster_whisper import WhisperModel
-W=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=3); os.makedirs(P+'/vo',exist_ok=True); ASR=json.load(open(P+'/vo_raw/asr.json')) if os.path.exists(P+'/vo_raw/asr.json') else {}
+W=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=int(os.environ.get("TH","3"))); os.makedirs(P+'/vo',exist_ok=True); ASR=json.load(open(P+'/vo_raw/asr.json')) if os.path.exists(P+'/vo_raw/asr.json') else {}
 nz=lambda s:re.sub(r'[^a-z]','',s.lower())
 def snd(s): # rough sound key, so "tattvam"="tat tvam", "mimansa"="mimamsa"
     s=nz(s); 

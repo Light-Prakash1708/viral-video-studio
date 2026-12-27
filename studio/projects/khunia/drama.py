@@ -60,9 +60,14 @@ fx('riser',s['g1']-3.9,-13); fx('sting',s['g1']-.15,-10); fx('rev',e['g2']-.2,-1
 fx('rail',s['h1']-3.4,-20,-.5); fx('creak',s['h1']-1.6,-19); fx('rail',s['h3']-1.4,-21,-.4); fx('low',s['h4']-.6,-15); fx('whisper',s['h4']-.2,-20); fx('riser',s['h6']-3.9,-13); fx('screech',s['h6']+.42,-7); fx('stop',s['h6']+2.1,-7); fx('boom',s['h6']+2.1,-12); fx('heartbeat',s['h7']-1.6,-15); fx('heartbeat',e['h7']+.3,-17); fx('step',s['h7']-.7,-15); fx('green',s['h9']-.3,-20)
 fx('low',e['i4']+.6,-17); fx('suck',s['i5']-2.5,-16); fx('boom',e['i5']+.15,-13); fx('creak',s['i6']-2.2,-18); fx('step',s['i6']-1.2,-17); fx('step',s['i6']-.6,-18); fx('shawl',e['i6']+.3,-19); fx('green',e['i6']+1.2,-15); fx('rail',e['i6']+1.6,-20); fx('rev',e['i6']+2.2,-20)
 fx('ring',s['j1']-2.5,-15); fx('low',e['j3']+.4,-17); fx('bowed',s['j4']-.6,-22); fx('stab',e['j4']+.25,-18); fx('green',e['j5']+.1,-20); fx('static',s['k1']-3.0,-19); fx('whisper',s['k1']-2.0,-21); fx('sting',e['k1']+.3,-6); fx('boom',e['k1']+.35,-8)
+fx('low',s['c3']+1.45,-17); fx('suck',s['c3']+.6,-21); fx('cloth',e['f8']+.45,-15); fx('low',e['f8']+.1,-18); fx('step',s['j5']-1.0,-26)
 # ------- mix: score and effects step back whenever somebody speaks
 m=np.abs(V).max(1); k=int(.02*S); env=np.sqrt(np.convolve(m**2,np.ones(k)/k,'same'))[::480]; g=np.ones(len(env)); y=0.
 for i,v in enumerate(env): z=min(1,v/.03); y=y+(z-y)*(.4 if z>y else .035); g[i]=y
-g=np.interp(np.arange(len(m)),np.arange(len(g))*480,g)[:,None]; X=V*1.32+B*.86*(1-.64*g)+F*.92*(1-.56*g); X=X[:int(END*S)]; X/=max(1e-6,np.abs(X).max()); pk=.98; X=np.tanh(X*1.25)/np.tanh(1.25)*pk
+g=np.interp(np.arange(len(m)),np.arange(len(g))*480,g)[:,None]; X=V*1.28+B*.80*(1-.66*g)+F*1.05*(1-.56*g); X=X[:int(END*S)]; X/=max(1e-6,np.abs(X).max()); pk=.98; X=np.tanh(X*1.05)/np.tanh(1.05)*pk
 f=wave.open(P+'/build/raw.wav','wb'); f.setnchannels(2); f.setsampwidth(2); f.setframerate(S); f.writeframes((np.clip(X,-1,1)*32767).astype('<i2').tobytes()); f.close()
-subprocess.run(['ffmpeg','-y','-v','error','-i',P+'/build/raw.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=13','-ar','48000',P+'/build/drama.wav'],check=True); print('drama',round(END/60,2),'min',len(Q),'lines')
+# one fixed gain to -14 LUFS and a soft ceiling: silence stays silent, a scare stays loud
+import re; r=subprocess.run(['ffmpeg','-hide_banner','-i',P+'/build/raw.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr; I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1]); gain=-14.0-I
+for _ in range(2):
+    subprocess.run(['ffmpeg','-y','-v','error','-i',P+'/build/raw.wav','-af',f'volume={gain:.2f}dB,alimiter=limit=0.82:attack=4:release=90:level=false','-ar','48000',P+'/build/drama.wav'],check=True); r=subprocess.run(['ffmpeg','-hide_banner','-i',P+'/build/drama.wav','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr; I2=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1]); gain+=-14.0-I2
+print('raw',I,'final',I2,'LRA',re.findall(r'LRA:\s+([\d.]+) LU',r)[-1],'peak',re.findall(r'Peak:\s+(-?[\d.]+) dBFS',r)[-1]); print('drama',round(END/60,2),'min',len(Q),'lines')

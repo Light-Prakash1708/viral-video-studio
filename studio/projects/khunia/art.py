@@ -2,7 +2,7 @@
 import json,os; A='projects/khunia/assets/'; M=json.load(open(A+'crop.json')); L=json.load(open('projects/khunia/lm.json')); O={}
 for n,c in M.items():
     k,x,y=c['k'],c['x'],c['y']; d={}; l=dict(L.get(n,{})); 
-    if 'like' in l: l={**L[l['like']],**{a:b for a,b in l.items() if a!='like'}}
+    if 'like' in l: l={**L[l['like']],**{a:b for a,b in l.items() if a!='like'}}; l.pop('iris',None) if n.endswith(('_dead','_false')) else None; l.pop('eyes',None) if n.endswith(('_dead','_false')) else None
     P=lambda q:[q[0]*k-x,q[1]*k-y]
     if 'neck' in l: d['neck']=P(l['neck'])
     if 'face' in l: d['face']=P(l['face'])+[l['face'][2]*k,l['face'][3]*k]
@@ -11,6 +11,7 @@ for n,c in M.items():
     if 'iris' in l: d['iris']=[P(e)+[e[2]*k] for e in l['iris']]
     if 'foot' in l: d['foot']=P(l['foot'])
     if 'headY' in l: d['headY']=l['headY']*k-y
+    if 'seg' in l: d['seg']=[v*k-y for v in l['seg']]
     if 'jaw' in l: d['jaw']=l['jaw']*k
     for a in ('skin','lid','lip'): 
         if a in l: d[a]=l[a]

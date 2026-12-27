@@ -1,0 +1,83 @@
+# KHUNIA MODE (Hindi). id | speaker | how it is said || Devanagari for the voice || Hinglish caption
+# HUD all through: clock, km, fuel, "GAADI MEIN: n". Question on screen: RUKNA HAI YA NAHI?
+## 0 COLD OPEN  8:47 PM  61 KM
+a1 | tuli | whisper, scared || पापा... इन लोगों को तो हम पीछे छोड़ आए थे ना? || Papa... in logon ko toh hum peeche chhod aaye the na?
+a2 | papa | casual || किन लोगों को, बेटा? || Kin logon ko, beta?
+a3 | tuli | whisper || वो... जो हाथ उठाकर खड़े हैं। || Woh... jo haath uthakar khade hain.
+a4 | bunty | voice breaking || ये... ये तीसरी बार है। || Ye... ye teesri baar hai.
+a5 | mummy | alarmed || राजीब भैया, गाड़ी रोको! इतनी ठंड में मर जाएँगे बेचारे! || Rajib bhaiya, gaadi roko! Itni thand mein mar jayenge bechare!
+a6 | rajib | low, final || नहीं दीदी। इस मोड़ पर... कोई नहीं रुकता। || Nahi didi. Is mod par... koi nahi rukta.
+## 1 EK GHANTA PEHLE  7:45 PM  97 KM
+b1 | papa | proud || देखो, सत्तानवे किलोमीटर। दस बजे तक हम रिसॉर्ट में, गरम गरम चाय। || Dekho, 97 kilometre. Dus baje tak hum resort mein, garam garam chai.
+b2 | dadi | dry || सुबह से यही सुन रही हूँ। || Subah se yahi sun rahi hoon.
+b3 | bunty | vlogger voice, then flat || हेलो गाइज़! हम हैं डुआर्स के जंगल में, और सिग्नल है... ज़ीरो। || Hello guys! Hum hain Dooars ke jungle mein, aur signal hai... zero.
+b4 | rajib | polite, serious || साहब, आगे जंगल है। तीन बातें मान लीजिए। || Sahab, aage jungle hai. Teen baatein maan lijiye.
+b5 | rajib | slow || एक। रास्ते में कोई भी हाथ दे, गाड़ी नहीं रुकेगी। || Ek. Raaste mein koi bhi haath de, gaadi nahi rukegi.
+b6 | rajib | slower || दो। कोई आपका नाम पुकारे, तो पीछे मुड़कर नहीं देखना। || Do. Koi aapka naam pukare, toh peeche mudkar nahi dekhna.
+b7 | rajib | almost a whisper || तीन। लाल बत्ती दिखे, तो रुकना है। चाहे मैं ख़ुद बोलूँ... कि चलो। || Teen. Laal batti dikhe, toh rukna hai. Chahe main khud boloon... ki chalo.
+b8 | papa | laughing || अरे भई, इक्कीसवीं सदी है! || Arre bhai, ikkisvi sadi hai!
+b9 | dadi | unimpressed || सदी जो भी हो, तारीख़ देखी है? आज भूत चतुर्दशी है। || Sadi jo bhi ho, tareekh dekhi hai? Aaj Bhoot Chaturdashi hai.
+b10 | tuli | curious || वो क्या होता है, दादी? || Woh kya hota hai, Dadi?
+b11 | dadi | hushed || साल की सबसे काली रात। जब जाने वाले... घर लौटते हैं। || Saal ki sabse kaali raat. Jab jaane wale... ghar lautte hain.
+## 2 FIRST PASS  8:47 PM  61 KM
+c1 | mummy | kind || अरे, देखो! कोई लिफ्ट माँग रहा है। बच्चे हैं बेचारे। || Arre, dekho! Koi lift maang raha hai. Bachche hain bechare.
+c2 | rajib | tight || मत देखिए, दीदी। || Mat dekhiye, didi.
+c3 | mummy | upset || कैसी बातें करते हो! लड़की के पैर में चप्पल भी नहीं है! || Kaisi baatein karte ho! Ladki ke pair mein chappal bhi nahi hai!
+c4 | tuli | quiet, after a silence || मम्मी... उनकी परछाई नहीं थी। || Mummy... unki parchhai nahi thi.
+c5 | papa | too quickly || हेडलाइट का एंगल होता है, बेटा। साइंस। || Headlight ka angle hota hai, beta. Science.
+## 3 SECOND PASS  8:47 PM  61 KM, the clock has not moved, the fuel has
+d1 | bunty | nervous || पापा... इकसठ वाला पत्थर तो अभी गया था ना? || Papa... iksath wala patthar toh abhi gaya tha na?
+d2 | papa | nervous laugh || दो पत्थर होंगे। सरकारी काम है। || Do patthar honge. Sarkari kaam hai.
+d3 | bunty | rising || और घड़ी? आठ सैंतालीस। दस मिनट से आठ सैंतालीस! || Aur ghadi? 8:47. Dus minute se 8:47!
+d4 | mummy | breath gone || वही लड़की... वही लड़का... पर इस बार... पास हैं। || Wahi ladki... wahi ladka... par is baar... paas hain.
+d5 | rajib | calm || सीट बेल्ट लगाइए। || Seat belt lagaiye.
+## 4 GAADI MEIN: 7
+e1 | tuli | very small || पापा, हम कितने लोग हैं? || Papa, hum kitne log hain?
+e2 | papa | counting || छह। मैं, मम्मी, दादी, तुम दोनों, और राजीब। || Chhah. Main, Mummy, Dadi, tum dono, aur Rajib.
+e3 | tuli | barely a voice || तो फिर... पीछे कौन बैठा है? || Toh phir... peeche kaun baitha hai?
+e4 | bunty | terrified, polite || अ... अंकल? आप... कब बैठे? || A... uncle? Aap... kab baithe?
+e5 | shawl | dry, very close || ठंड बहुत है। || Thand bahut hai.
+e6 | bunty | babbling || आपको... भूतों से डर नहीं लगता? इस रास्ते पे? || Aapko... bhooton se darr nahi lagta? Is raaste pe?
+e7 | shawl | a small chuckle, slow || डर? मुझे? नहीं बेटा। मुझे भूतों से... बिलकुल डर नहीं लगता। || Darr? Mujhe? Nahi beta. Mujhe bhooton se... bilkul darr nahi lagta.
+e8 | dadi | commanding || कोई चिल्लाएगा नहीं! गुड़ निकालो। मेरे झोले में, लाल डिब्बा। || Koi chillayega nahi! Gud nikalo. Mere jhole mein, laal dibba.
+e9 | papa | cracking || गुड़?! || Gud?!
+e10 | dadi | matter of fact || देवता हो या भूत, मीठा सबको चाहिए। || Devta ho ya bhoot, meetha sabko chahiye.
+e11 | tuli | wonder || दादी... किसी ने ले लिया। || Dadi... kisi ne le liya.
+## 5 KOHRA
+f1 | rajib | strained || कोहरा। कुछ नहीं दिख रहा। || Kohra. Kuch nahi dikh raha.
+f2 | mummy_out | tender, outside the glass || तुली... तुली बेटा... शीशा खोलो। मैं बाहर रह गई। || Tuli... Tuli beta... sheesha kholo. Main baahar reh gayi.
+f3 | tuli | panic || मम्मी बाहर है! || Mummy baahar hai!
+f4 | mummy | right beside her, steady || तुली। मैं यहाँ हूँ। पीछे मत देखना। || Tuli. Main yahan hoon. Peeche mat dekhna.
+f5 | mummy_out | same voice, colder || तुली... वो मैं नहीं हूँ। || Tuli... woh main nahi hoon.
+f6 | tuli | crying || असली मम्मी कौन है? || Asli Mummy kaun hai?
+f7 | mummy | crying and furious || जो सुबह से तुझे स्वेटर पहनने को बोल रही है, वो! || Jo subah se tujhe sweater pehenne ko bol rahi hai, woh!
+f8 | tuli | sure at last || ये असली है। || Ye asli hai.
+## 6 THIRD PASS  they stand in the middle of the road
+g1 | bunty | voice breaking || ये... ये तीसरी बार है। || Ye... ye teesri baar hai.
+g2 | rajib | hard || पकड़ के बैठिए। || Pakad ke baithiye.
+## 7 LAAL BATTI
+h1 | papa | lost || ये... रेलवे क्रॉसिंग? मैप पे तो कोई लाइन नहीं है। || Ye... railway crossing? Map pe toh koi line nahi hai.
+h2 | rajib | flat || बंद है साहब। पचास साल से। चलते हैं। || Band hai sahab. Pachaas saal se. Chalte hain.
+h3 | tuli | whisper || लाल बत्ती। || Laal batti.
+h4 | rajib | not quite his voice || चलो, चलो, कुछ नहीं है। || Chalo, chalo, kuch nahi hai.
+h5 | tuli | trembling, brave || आपने कहा था। चाहे आप ख़ुद बोलें। || Aapne kaha tha. Chahe aap khud bolein.
+h6 | tuli | scream || रोको! || ROKO!
+h7 | papa | whisper || पुल... पुल नहीं है। || Pul... pul nahi hai.
+h8 | bunty | slowly || वो... वो लिफ्ट नहीं माँग रहे थे। || Woh... woh lift nahi maang rahe the.
+h9 | mummy | tears || वो हमें रोक रहे थे। || Woh humein rok rahe the.
+## 8 RAJIB
+i1 | rajib | quiet || बारह साल पहले, इसी रात, इसी मोड़ पर, दो लोगों ने मुझे हाथ दिया था। मैं नहीं रुका। || Barah saal pehle, isi raat, isi mod par, do logon ne mujhe haath diya tha. Main nahi ruka.
+i2 | rajib | heavy || थोड़ा आगे जाकर मन नहीं माना। गाड़ी मोड़ी। पर वहाँ... कोई नहीं था। || Thoda aage jaakar mann nahi maana. Gaadi modi. Par wahan... koi nahi tha.
+i3 | rajib | breaking || उस रात उनके लिए कोई नहीं रुका, दीदी। कोई नहीं। || Us raat unke liye koi nahi ruka, didi. Koi nahi.
+i4 | dadi | gently, she already knows || और तुम, बेटा? तुम उस रात घर पहुँचे? || Aur tum, beta? Tum us raat ghar pahunche?
+i5 | rajib | after a long silence || पुल... उस रात भी नहीं था। || Pul... us raat bhi nahi tha.
+i6 | rajib | to the couple, tender || आइए। देर हो गई। माफ़ करना। || Aaiye. Der ho gayi. Maaf karna.
+## 9 SUBAH  5:58 AM
+j1 | agency | cheerful, phone || हेलो सर! सिलीगुड़ी ट्रैवल्स से। सर, आप कहाँ हैं? आपका ड्राइवर रात भर से एनजेपी स्टेशन पे खड़ा है! || Hello sir! Siliguri Travels se. Sir, aap kahan hain? Aapka driver raat bhar se NJP station pe khada hai!
+j2 | papa | empty || क्या? || Kya?
+j3 | agency | puzzled || सर, आप तो बाहर निकले ही नहीं। || Sir, aap toh baahar nikle hi nahi.
+j4 | bunty | slowly || तो फिर... हम किसकी गाड़ी में आए? || Toh phir... hum kiski gaadi mein aaye?
+j5 | tuli | waving at the empty road || थैंक यू, राजीब भैया। || Thank you, Rajib bhaiya.
+j6 | dadi | satisfied || कहा था ना। मीठा सबको चाहिए। || Kaha tha na. Meetha sabko chahiye.
+## 10 NEXT YEAR, another family, another car
+k1 | rajib | exactly as before || साहब, आगे जंगल है। तीन बातें मान लीजिए। || Sahab, aage jungle hai. Teen baatein maan lijiye.

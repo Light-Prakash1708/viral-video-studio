@@ -1,5 +1,5 @@
 import sys; sys.path.insert(0,'tools'); from yt import write
-write('projects/darshan/','/home/user/viral-video-studio/deliverables/indian-philosophy-film/',
+write('projects/darshan/','/home/user/viral-video-studio/deliverables/indian-philosophy/',
 [('a1','The Question'),('b1','A Way of Seeing: the Vedas'),('c1','Nyaya: How Do You Know?'),('d1','Vaisheshika: The Atom Eater'),('e1','Samkhya: The Dancer'),('f1','Yoga: The Still Lake'),('g1','Mimamsa: The Right Hour'),('h1','Vedanta: Salt in the Water'),('i1','Charvaka: The Ones Who Laughed'),('j1','The Jains: A Little Right'),('k1','The Buddha: One Mustard Seed'),('l1','Ajivika: The Ball of Thread'),('m1','Ajnana: The One Who Stayed'),('n1','Ik Onkar: One Floor, One Lunch'),('o1','So, Where Did She Go?')],
 '''TITLE (pick one)
 1. Where Did She Go? 3,000 Years of Indian Philosophy in One Question
@@ -37,7 +37,7 @@ MUSIC (all CC BY 4.0)
 "Eastern Thought", "Vadodora Chill Mix", "Hidden Wonders", "Dhaka", "Jalandhar" by Kevin MacLeod (incompetech.com), CC BY 4.0
 http://creativecommons.org/licenses/by/4.0/
 
-Narration and background paintings are AI-generated. Characters, animation and sound effects are original.
+Narration: AI voice by ElevenLabs. Characters, places, animation and sound effects are original.
 
 #IndianPhilosophy #Animation #ToonTheory
 
