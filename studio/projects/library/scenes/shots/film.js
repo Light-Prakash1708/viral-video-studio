@@ -28,9 +28,9 @@ const shop = (g, t, u, wx = 0, wy = 0) => { g.save(); g.filter = 'blur(4px)'; hi
 const DAY = [['#fff0d0', 1400, 200, 1000, .4]], NK = b => [b, b + .85, b + 1.7];
 // ============ COLD OPEN
 cut(0, (g, t, u, a) => push(g, u, 1.0, 1.16, 960, 520, () => { HL({ b: 0, z: 1.06 })(g, t, u); }), { fade: 0 });
-cut(s('a2') - .4, (g, t, u, a) => push(g, u, 1.0, 1.14, 960, 560, () => { HL({ dim: .4 })(g, t, u); dead(g, 960, 1090, 900, eu(t, a, a + 1.2)); }));
+cut(s('a2') - .4, (g, t, u, a) => push(g, u, 1.0, 1.12, 1180, 520, () => page(g, t, ['यहाँ', 'जो', 'ज़ोर', 'से', 'पढ़ोगे...', 'वो', 'सच', 'हो', 'जाएगा।'], 'a2', { lift: 1 })));
 cut(s('a3') - .4, say('ravi', 'ravi', { bg: HL({ dim: .3 }), mood: 'terror', s: .92, shiver: .8, k1: 1.14, look: (u, t) => [t > fr('a3', .5) ? 0 : -.5, 0], bl: () => 0 }));
-cut(e('a3') + .1, (g, t, u, a) => push(g, u, 1.0, 1.1, 960, 560, () => { HL({ dim: .5 })(g, t, u); crowd(g, t, .3 + .5 * u, {}); }), { hit: .7 });
+cut(e('a3') + .1, (g, t, u, a) => push(g, u, 1.0, 1.14, 960, 560, () => { doorIn(g, t, [a + .06, a + .42, a + .74]); dim(g, .25); }), { hit: .7 });
 cut(e('a3') + 1.0, (g, t, u, a) => { black(g); const T = t - a, q = clamp(T / .8), out = 1 - eu(t, a + 4.4, a + 5.4); g.save(); g.globalAlpha = .75 * q * out; push(g, u, 1.0, 1.1, 960, 520, () => pl('l_house', { b: 0, z: 1.06, lamp: 0, dn: 0 })(g, t, u)); g.restore(); dim(g, .35 * out); snow(g, t, .8 * out); big(g, 'RAAT KI LIBRARY', 960, 360, 190 * lerp(1.05, 1, ease(clamp(T / 3))), '#f2e6cc', q * out); big(g, 'रात की लाइब्रेरी', 960, 550, 116, '#c9a0ff', eu(t, a + .9, a + 1.8) * out, 'center', 'DevT'); big(g, 'Ek kaalpanik kahani', 960, 930, 30, '#c9d2e4', .8 * eu(t, a + 1.6, a + 2.4) * out, 'center', 'Nun'); }, { nohud: 1 });
 // ============ THE LOCKED DOOR
 cut(s('b1') - 1.4, (g, t, u, a) => push(g, u, 1.1, 1.0, 960, 560, () => { hill(g, t); g.save(); g.translate(lerp(240, 470, u), 960); g.scale(1.25, 1.25); PP.person(g, t, { ...PP.ARJ, n: 'rv', skin: '#b57e52', top: '#b8482f', bot: '#39405a', hair: 'curly' }, PP.walkD(PP.ARJ, t * 120, 1)); F(g, box(-46, -142, 34, 66, 12), '#4f86cf', 5); g.restore(); }), { fade: .8 });

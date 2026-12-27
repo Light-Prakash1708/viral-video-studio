@@ -1,3 +1,4 @@
+import { opening } from './opening.js';
 // Act one: the river, the smoke, the question
 import * as Z from '/engine/darshan/stage.js';
 const { W, H, View, path, plate, near, light, fig, reflect, smoke, mist, rays, drift, birds, wash, sparkle, flame, diya, glow, stars, ghost, iris, letter, words, note, school, vigw, io, lerp, clamp, ease, walkD, walkZ, SITX, SITB, KNEEL, DAWN, BLUE, NIGHT, FIRE, SUNNY, B7, B10, MAA, RIT, FOLK, sin, cos, PI, max, min, abs, puff, ell, pf, ln, smooth, pol, box, T, L, al, grad, sun } = Z;
@@ -30,4 +31,4 @@ const a4c = (g, t, s) => { const v = close(g, t, s, 1.06), no = s.at('a4', 'nobo
 export const sunroad = (g, t, s, o = {}) => { const v = o.v || path(t, [[s.t0, { z: 1.0, y: 10, fx: 960, fy: 560 }], [s.t1 + 1, { z: 1.12, y: -14, fx: 960, fy: 560 }]]); light({ ...SUNNY, dir: [0, -.9], rimA: 1, rimW: 2.3, shadeA: .56, amb: [.86, .76, .8] }); plate(g, v, 'road', { t }); return v; };
 const a5 = (g, t, s) => { const wk = s.at('a5', 'walk') - .3, v = sunroad(g, t, s), d = max(0, t - wk) * .72, up = io(t, s.t0 + .1, s.t0 + 1); v.on(g, .45, g => { const y = 985 - d * 26, k = 2.9 * (1 - d * .062), w = t < wk ? { hip: [0, -B7.leg + 14 * (1 - up)] } : walkZ(B7, d); fig(g, t, B7, 960 - d * 6, y, k, { ...w, back: 1, trail: 1, wind: 1.5 }, {}); }); near(g, v, 'road'); rays(g, t, { x: 960, y: 470, ang: PI / 2, sp: 2.6, n: 7, a: .10, len: 1300 }); drift(g, t, { n: 60, a: .8 }); drift(g, t, { kind: 'petal', n: 12, vx: 40, vy: 14, a: .9, s: 1.1 }); birds(g, t, { x: 700, y: 250, n: 6, vx: 26 });
   const T0 = s.e('a5') + .35; letter(g, 'Indian Philosophy', 960, 196, { size: 116, k: clamp((t - T0) / 1.3), a: 1 }); letter(g, 'in a nutshell', 960, 262, { size: 58, it: 1, col: '#fff3da', k: clamp((t - T0 - .7) / 1) }); vigw(g, .42); };
-export const A = [['a1', a1], ['a2', a2a, 'mist'], ['a2_2', a2b, 'mist', .1], ['a3', a3a, 'mist'], ['a3_2', a3b, 'fade', .3], ['a4', a4a, 'mist'], ['a4_1', a4b, 'fade', .35, 'uncle'], ['a4_1', a4c, 'fade', .35, 'river'], ['a5', a5, 'slow', .5]];
+export const A = [['a1', opening], ['a4', a4a, 'mist'], ['a4_1', a4b, 'fade', .35, 'uncle'], ['a4_1', a4c, 'fade', .35, 'river'], ['a5', a5, 'slow', .5]];

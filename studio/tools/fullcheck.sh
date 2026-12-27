@@ -1,0 +1,2 @@
+# fullcheck.sh file out.jpg : streams, decode errors in 4 parallel parts, loudness, black gaps, contact sheet
+F=$1; N=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $F); T=$(mktemp -d); bash ~/media/ch/check.sh $F $2 & for k in 0 1; do (ffmpeg -v error -ss $(python3 -c "print($N*$k/2)") -t $(python3 -c "print($N/2)") -i $F -f null - 2> $T/$k) & done; wait; echo "decode errors: $(cat $T/* | wc -l)"
