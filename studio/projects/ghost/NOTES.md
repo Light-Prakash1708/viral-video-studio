@@ -12,3 +12,19 @@ Source stories (retell in own words, credit in the description):
 3. A reader's story from Shimla: the drenched old man under an umbrella who slows when you slow.
 
 Working idea: one family, one hired car, one night (Bhoot Chaturdashi). Rajib the driver gives them three rules for the forest road. Each rule gets broken. The couple who hail the car are trying to stop it, not to get in. The guard's lamp shows red, then green. Last turn: the agency says Rajib has been dead for ten years; he drives families through every year. No gore; the couple's death is told gently.
+
+## Story outline, draft 1: "Nobody Stops at Khunia More"
+Theme: they were never asking for a lift. They were telling us to stop.
+Look: the living in full colour with ink outlines; the dead are white scratchy chalk that flickers at 8 drawings a second; night forest of thick patterned leaves, crescent moon, fireflies, hanging roots (the user's picture). Close-ups in a hired Tata Sumo. HUD: clock, km to Siliguri, fuel, headcount in the car.
+Cast: Rajib (driver, kind, tired), Papa (explains everything), Maa, Dida (grandmother, knows everything, carries jaggery), Tuli (9, notices everything), Bunty (14, films everything).
+1. 0:00 In the middle: 8:47 PM. Tuli, very quietly: "Papa, we already passed them." A couple by the road, arms raised, chalk white in the rear window.
+2. Rajib's three rules for this road tonight: do not stop for anyone; if someone calls your name, do not look back; if you see a red lamp, stop, even if I tell you to go. Dilemma on screen: STOP or DON'T STOP?
+3. The milestone says 61 km. Ten minutes later it says 61 km. Same couple, one step closer to the road. The clock has not moved. Fuel has. Maa wants to stop, Papa has a scientific reason, each pass is shorter and closer.
+4. Dida: it is Bhoot Chaturdashi. The headcount in the HUD changes from 6 to 7 before anyone notices. A man in a shawl on the back seat. Bunty offers small talk: aren't you afraid of ghosts? "Me? Not at all." The shawl falls empty.
+5. Fog. A friendly hand on the glass, pointing the way. Tuli's name, called in Maa's voice, while Maa is sitting next to her. Rule two.
+6. An old railway crossing on a line that closed long ago. A guard swings a red lamp. Rajib says drive. Rule three says stop. Tuli pulls the handbrake.
+7. Silence. Headlights show the road: ten metres ahead there is no bridge. The couple step out of the trees, arms still raised. They were never asking for a lift.
+8. Rajib tells it: years ago he drove past two people on this bend, thought about it, turned back, and nobody was there. Nobody had stopped for them that night. He gets out. In the headlights he is chalk.
+9. Dawn, phone signal. Papa thanks the agency for the driver. "Sir, your driver is still waiting at NJP station. You never came out."
+10. Last picture: an empty Sumo pulls up at Khunia More. The back door opens. Two chalk figures get in. Somebody finally stopped. The lamp turns green.
+Tone: family comedy between scares, no gore, the couple's death told in one gentle line. Open question for the user: Hindi dialogue like the references, or English like the rest of the channel.
