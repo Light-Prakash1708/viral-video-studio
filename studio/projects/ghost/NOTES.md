@@ -28,3 +28,23 @@ Cast: Rajib (driver, kind, tired), Papa (explains everything), Maa, Dida (grandm
 9. Dawn, phone signal. Papa thanks the agency for the driver. "Sir, your driver is still waiting at NJP station. You never came out."
 10. Last picture: an empty Sumo pulls up at Khunia More. The back door opens. Two chalk figures get in. Somebody finally stopped. The lamp turns green.
 Tone: family comedy between scares, no gore, the couple's death told in one gentle line. Open question for the user: Hindi dialogue like the references, or English like the rest of the channel.
+
+## Decision (user, 27 Dec 2026): two films
+"give me two horror stories video one in hindi and one in english"
+- Film 1, HINDI: the outline above, "Nobody Stops at Khunia More", told by its characters in Hindi, a voice each, Hinglish captions with speaker names.
+- Film 2, ENGLISH: a different story, below.
+
+## Film 2 outline, draft 1: "The Dead Man's Signal"
+Theme: he was still on duty.
+Setting: a narrow-gauge timber railway in the forests of Chhota Nagpur, 1920s. Lamplight, steam, fireflies, malaria season. The dead are white chalk here too, so the two films belong together.
+Cast: Banerjee, young station master from Calcutta, talks too much when he is afraid; Bahadur, the old Nepali guard, says little, always has a cold cigarette behind his ear; the orderly; the engine driver.
+1. In the middle: a train is leaving without him. Banerjee runs along the track in the dark, shouting. In the last cabin somebody lifts a lamp. Green.
+2. Back six hours. Fever has taken Bahadur. He is laid out under a white sheet to wait for the morning train. His only rule, said every night: the train does not move until I say so.
+3. The eight o'clock goods must run. Banerjee takes the dead man's rifle, lamp and seat. HUD: lamp oil, distance, minutes to the next signal.
+4. He falls asleep to the wheels and wakes to silence. The train has stopped. He counts the reasons: bandits, bear, engine. He climbs down and walks forward, one wagon at a time, with only his lamp.
+5. Behind him, in the firefly dark, two of the lights do not blink. He walks faster. So do they.
+6. The whistle. The train moves. Nobody gave the signal. He runs. The cabin comes level, a hand comes out of the dark and pulls him up, and it is ice cold. The lamp swings green. He knows the face.
+7. Below, where he stood a second ago, a tiger crosses the rails.
+8. Years later, the last train out of Howrah on the darkest night of the year. One other passenger, wrapped to the eyes in a shawl. Banerjee, frightened, talks. Aren't you afraid of ghosts? He offers a cigarette. The man puts it behind his ear.
+9. "Me? No, sir. I am on duty." The shawl folds down onto an empty seat. The train jolts to a stop: a broken rail ahead. Far down the line a small lamp is swinging. Red.
+10. Banerjee, old now, tells every new guard the same thing: never leave on the last train without looking back. If somebody waves, wave back.
