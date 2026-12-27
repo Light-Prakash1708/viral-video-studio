@@ -3,11 +3,13 @@ import json,re,sys,os
 D='/home/user/viral-video-studio/deliverables/housing-film/'; P='projects/chalk/'; os.makedirs(D,exist_ok=True)
 J=json.load(open(P+'story/shots.json'))['shots'][0]['beats']; B={b['id']:b['start'] for b in J}; f=lambda b:B.get(b,B.get(b+'_1')); m=lambda t:f'{int(t)//60}:{int(t)%60:02d}'
 CH=[('a1','The ₹20 house'),('b1','1. The Rulebook'),('c1','2. The House That Ran Away'),('d1','3. Not Just Them'),('e1','4. What It Does to Your Head'),('f1','5. The Other Side of the Road'),('g1','6. The Rain'),('h1','7. Pass the Chalk')]
-T='''TITLE (pick one)
+T='''TITLE
+Why Your Generation Can't Buy a Home
+
+OTHER TITLES TO TEST
 1. They Bought a House for ₹20
 2. The House That Kept Getting Smaller
-3. Why Your Generation Can't Buy a Home (An Animated Story)
-4. The Flat That Earned More Than Both of Them
+3. The Flat That Earned More Than Both of Them
 
 DESCRIPTION
 Meera and Arjun followed every rule: study, work, save, buy a house. Then the house moved. This is an animated story about one couple, one rooftop and a home made of chalk, and about what happens to a generation when home becomes something you can only draw.
