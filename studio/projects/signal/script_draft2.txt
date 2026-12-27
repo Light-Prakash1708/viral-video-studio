@@ -1,0 +1,81 @@
+# THE DEAD MAN'S SIGNAL (English), draft 2: more voices (user: "you can also use two three person different voice to add more suspense")
+# id | speaker | how it is said || line        [sfx] = sound that carries the moment
+# old = Banerjee at seventy, on a platform at night; young = Banerjee at twenty-four; bahadur; orderly; driver = engine driver; shawl; new = the new guard; master = station master
+## 0  in the middle
+a1 | old | low, inviting || Imagine a train. The last one of the night. Now imagine that it is leaving without you.
+a2 | young | shouting, running || Stop! Stop the train!
+a3 | old | quiet || The forest is full of bears, and bandits. And something has been walking behind you for ten minutes.
+a4 | young | out of breath || Who gave the signal? I'm the guard! I didn't give the signal!
+a5 | old | slowly || So I looked up at the last cabin. | And somebody was standing there. | Waving. Green.
+## 1  six hours earlier
+b1 | old | amused at himself || Six hours earlier, I was a very modern young man. Two shirts, one umbrella, and no superstitions.
+b2 | young | bright, nervous || You must be Bahadur. Banerjee. The new station master. From Calcutta.
+b3 | bahadur | looks at the umbrella || It will not help, Sahib.
+b4 | young | || Against the rain?
+b5 | bahadur | || Against the forest.
+b6 | old | fond || Thirty years on the line. Perhaps ten words a day. And always one cigarette behind his ear. Never lit.
+b7 | young | curious || Why don't you smoke it?
+b8 | bahadur | calm || After duty, Sahib.
+b9 | young | || And when does your duty end?
+b10 | bahadur | a small pause, like a prayer || The train does not move, until I say so.
+## 2  the third fever
+c1 | orderly | out of breath || Master Babu! Master Babu! Bahadur is gone.
+c2 | young | || Gone where?
+c3 | orderly | breaking || Gone, Babu.
+c4 | old | gentle || We covered him with a white sheet. He would go home on the morning train.
+c5 | driver | rough, embarrassed || Eight o'clock goods is ready, Babu. No guard, no signal. No signal, no train.
+c6 | young | steadying himself || Then I will be the guard.
+c7 | driver | || He never got down from that cabin at night. Not once. You remember that.
+c8 | old | a small regret || I took his rifle. I took his lamp. I left the cigarette. I remember thinking, somebody should have lit it.
+## 3  the last cabin
+d1 | old | hushed || Do you know what a forest sounds like, from the last cabin of a slow train? | It breathes.
+d2 | young | counting, sleepy || Three hundred and ninety eight. Three hundred and ninety nine. Four hun...
+d3 | old | after a long silence || It was the silence that woke me.
+d4 | young | whisper || Why have we stopped?
+## 4  he climbs down
+e1 | young | calling, trying to sound brave || Driver? | Driver!
+e2 | old | || Nobody answered. So I did the one thing I had been told never to do.
+e3 | young | counting with his steps, whisper || One. Two. Three. Four.
+e4 | old | charmed || There were fireflies in the trees. Thousands of them. On, and off. On, and off. All together.
+e5 | old | very quiet || Except two. | Two of them did not blink.
+e6 | young | hardly any voice || Eighteen. Nineteen.
+e7 | old | || I walked faster. | So did they. | I stopped. | They stopped.
+e8 | young | || Who's there?
+## 5  the whistle
+f1 | young | panic || No. No, no, no. Stop! Stop the train!
+f2 | old | fast || I ran. And behind me, the grass was running too.
+f3 | bahadur | very close, sharp || Hand, Sahib!
+f4 | old | wonder || A hand came out of the dark, and took my wrist. It was cold. Not cold like winter. Cold like a key.
+f5 | old | || It pulled me up as if I were a child. | And on the rails, exactly where I had been, a tiger stepped out, and looked at me, and sat down.
+f6 | young | shaking, laughing, not looking round || Thank you. Thank you, brother. I thought... who...
+f7 | bahadur | dry, right behind him || The train does not move, until I say so.
+f8 | young | turning || Bahadur?
+f9 | old | || There was only the lamp. Swinging. | And it was still warm.
+## 6  under the sheet
+g1 | orderly | || He has been here all night, Babu. I sat with him myself.
+g2 | young | || Then why are his boots wet?
+g3 | orderly | very slowly || Babu. | Where is his cigarette?
+## 7  forty years later, the last train out of Howrah
+h1 | old | || Forty years passed. I stopped telling the story. And then one winter I missed my train, and took the last one out of Howrah. On Bhoot Chaturdashi. The darkest night of the year. By Singur, there were only two of us.
+h2 | old | to the stranger, too cheerful || Cold night. | Going far?
+h3 | old | wry || Nothing. A shawl, up to the eyes. I talk when I am frightened, so I went on.
+h4 | old | || Cigarette?
+h5 | old | || He took it. He did not light it. I should have noticed that.
+h6 | old | to the stranger || Aren't you afraid, travelling alone, tonight? They say the dead come home.
+h7 | shawl | a slow chuckle || Afraid? Of ghosts? | No, Sahib.
+h8 | old | chilled || Nobody had called me Sahib in forty years.
+h9 | old | barely || What did you say?
+h10 | shawl | very close || I am on duty.
+h11 | old | || And the shawl folded down onto the seat. Like a tent, when you take away the pole. | There was nobody in it.
+## 8  red
+i1 | old | || The train stopped. Far down the line, in the middle of the track, there was a lamp. Swinging. | Red.
+i2 | old | || The rail ahead was broken. Clean through. There were nineteen people on that train. | All nineteen went home.
+## 9  now
+j1 | new | young, polite || And the man with the lamp? Did they ever find him?
+j2 | old | warm || You are the new guard. So I will give you the only rule there is. If you are ever on the last train, and you feel somebody standing behind you, do not be afraid. | Make a little room for him.
+j3 | new | || And if he waves?
+j4 | old | || Wave back.
+j5 | master | calling from far away || Boy! Who are you talking to?
+j6 | new | || The old inspector, sir. Banerjee Sahib.
+j7 | master | after a long pause || There is nobody on that bench.
+# last picture: the empty bench, two cigarettes side by side, both lit. far down the line, a green lamp.
