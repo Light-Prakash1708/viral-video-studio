@@ -3,7 +3,7 @@ import json,re,sys
 D='/home/user/viral-video-studio/deliverables/bank-heist-documentary/'; P='projects/heist/'
 J=json.load(open(P+'story/shots.json'))['shots'][0]['beats']; B={b['id']:b['start'] for b in J}; f=lambda b:B.get(b,B.get(b+'_1')); m=lambda t:f'{int(t)//60}:{int(t)%60:02d}'
 CH=[('a1','Nobody shared an OTP'),('b1','1. The Warning'),('c1','2. The Two Keys'),('d1','3. The Hack'),('e1','4. Four Quiet Days'),('f1','5. The Money Runs'),('g1','6. Who Did It?'),('h1','7. The Bigger Storm'),('i1','8. What About You?')]
-R=json.load(open('/root/media/heistimg/credits.json')); used=[k for k in ('bom','wank','wank2','rbi','rbi2','pune','pune2','pune3','road','hk','patna','bb','fed','rack','auto')]
+R=json.load(open('/root/media/heistimg/credits.json')); used=[k for k in ('bom','wank','wank2','rbi','rbi2','pune','pune2','pune3','hk','patna','bb','fed','rack','auto')]
 seen=set(); ph=[]
 for k in used:
     r=R[k]; ph.append(f"{r['title'].rsplit('.',1)[0][:70]}, by {r['by']} ({r['lic']})")
@@ -31,7 +31,7 @@ The Pioneer: https://www.dailypioneer.com/business/bank-of-maharashtra-cyber-fra
 CERT-In "Crafty Falcon" advisory (Cybersecurity ASEAN): https://cybersecurityasean.com/daily-news/cert-in-crafty-falcon-payment-api-attacks-banks-fintechs
 Bangladesh Bank robbery: https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery
 Cosmos Bank, 2018: https://scroll.in/latest/891814
-RBI customer protection directions: https://www.corplawupdates.in/updates/rbi-fraudulent-ebt-customer-protection-compensation-directions
+RBI customer liability rules, in force from 1 January 2027 (paras 76L and 76M): https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0
 
 PHOTOS (Wikimedia Commons, cropped and colour-toned)
 '''+'\n'.join(ph)+'''
