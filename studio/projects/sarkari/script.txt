@@ -29,5 +29,5 @@ g2 | .70 | x || The clock strikes one. | Vikas looks at the clock. He looks at t
 g3 | .60 | x || And here is what nobody says out loud. Nobody ever dreamed of the files. Nobody ever dreamed of the office. | They dreamed of the other side of the counter.
 g4 | .60 | x || The side where nobody can make you wait. And nobody can take your roof away.
 g5 | .85 | x || We don't love government jobs. We love certainty. And when a country can only give it to a few, | everyone else has to stand in line for it.
-g6 | .90 | x || Vikas puts his hand on the shutter. | The boy hasn't moved.
+g6 | .90 | x || And Vikas puts his hand on the shutter. | The boy hasn't moved.
 g7 | .60 | x || So, tell me. | Does he say it?
