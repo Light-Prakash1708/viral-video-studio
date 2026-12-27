@@ -1,0 +1,60 @@
+# EK SIKKA ZYADA (Hindi). id | speaker | how it is said || Devanagari for the voice || Hinglish caption
+# told by Hiralal, the boatman. HUD: SAWARI n / 12, SIKKE n, the clock
+## 0 COLD OPEN, the middle of the river
+a1 | hira | low, close || मैंने नाव में ग्यारह लोग बैठाए थे। | नदी के बीच में पहुँचकर गिने... तो बारह थे। || Maine naav mein gyarah log baithaye the. Nadi ke beech mein pahunchkar gine... toh barah the.
+a2 | hira | barely || और बारहवें ने... किराया भी दिया था। || Aur barahve ne... kiraya bhi diya tha.
+a3 | mastr | frightened whisper || हीरा भाई... नाव के नीचे कौन खटखटा रहा है? || Hira bhai... naav ke neeche kaun khatkhata raha hai?
+## 1 THREE RULES
+b1 | hira | warm, telling || मैं हीरालाल। कजरी नदी पर नाव चलाता हूँ। मेरे बाबा भी यही करते थे। और बाबा के तीन नियम थे। || Main Hiralal. Kajri nadi par naav chalata hoon. Mere Baba bhi yahi karte the. Aur Baba ke teen niyam the.
+b2 | shyam | slow, stern || एक। सूरज डूबने के बाद, नाव नहीं खुलेगी। || Ek. Suraj doobne ke baad, naav nahi khulegi.
+b3 | shyam | stern || दो। बारह से ज़्यादा सवारी... कभी नहीं। || Do. Barah se zyada sawari... kabhi nahi.
+b4 | shyam | lower || तीन। नदी के बीच में, सवारियाँ मत गिनना। || Teen. Nadi ke beech mein, sawariyan mat ginna.
+b5 | hira | curious || क्यों बाबा? || Kyun Baba?
+b6 | shyam | after a silence || जिसे गिन लो... वो भी उतरना चाहता है। || Jise gin lo... woh bhi utarna chahta hai.
+b7 | hira | thoughtful || मैंने कभी पूछा नहीं, कि बीच नदी में... उतरेगा कौन। || Maine kabhi poocha nahi, ki beech nadi mein... utrega kaun.
+## 2 THE WET COIN
+c1 | hira | simple || किराया दस रुपये। चढ़ने से पहले। ग्यारह सवारी, ग्यारह सिक्के। || Kiraya dus rupaye. Chadhne se pehle. Gyarah sawari, gyarah sikke.
+c2 | hira | puzzled || लेकिन सात दिन से, डिब्बे में एक सिक्का ज़्यादा निकल रहा था। || Lekin saat din se, dibbe mein ek sikka zyada nikal raha tha.
+c3 | janki | teasing || ज़्यादा निकला है, तो ख़ुशी मनाओ ना! || Zyada nikla hai, toh khushi manao na!
+c4 | hira | quiet || ये देख, जानकी। पुराना। घिसा हुआ। | और गीला। || Ye dekh, Janki. Purana. Ghisa hua. Aur geela.
+c5 | janki | the smile goes || बाक़ी सब तो... सूखे हैं। || Baaki sab toh... sookhe hain.
+## 3 THE COUNT
+d1 | hira | hushed || आठवें दिन, कोहरा पाँच बजे ही उतर आया। मैंने एक एक को गिनकर बैठाया। ग्यारह। || Aathve din, kohra paanch baje hi utar aaya. Maine ek ek ko ginkar baithaya. Gyarah.
+d2 | hira | slower || फिर नाव... एक तरफ़ झुकी। | जैसे कोई और बैठ गया हो। || Phir naav... ek taraf jhuki. Jaise koi aur baith gaya ho.
+d3 | mastr | impatient || चलो हीरा भाई, अँधेरा हो रहा है। || Chalo Hira bhai, andhera ho raha hai.
+d4 | hira | confessing || और बीच नदी में, मुझसे बाबा का तीसरा नियम टूट गया। || Aur beech nadi mein, mujhse Baba ka teesra niyam toot gaya.
+d5 | hira | counting under his breath || एक। दो। तीन। चार। पाँच। छह। सात। आठ। नौ। दस। ग्यारह। | बारह। || Ek. Do. Teen. Chaar. Paanch. Chhah. Saat. Aath. Nau. Dus. Gyarah. Barah.
+d6 | hira | whisper || आख़िरी पटरे पर, नीली साड़ी में एक औरत। सिर ढका हुआ। और गोद में... कुछ लिपटा हुआ। | एक बच्चे जितना। || Aakhiri patre par, neeli saadi mein ek aurat. Sir dhaka hua. Aur god mein... kuch lipta hua. Ek bachche jitna.
+d7 | mastr | frightened || हीरा भाई... नाव के नीचे कौन है? || Hira bhai... naav ke neeche kaun hai?
+d8 | hira | very slow || फिर सब चुप हो गए। और ग्यारह के ग्यारह लोगों ने... एक साथ... पीछे देखा। || Phir sab chup ho gaye. Aur gyarah ke gyarah logon ne... ek saath... peeche dekha.
+d9 | hira | breath || पटरा ख़ाली था। | बस, एक गीला निशान। || Patra khaali tha. Bas, ek geela nishaan.
+## 4 THE TEA SELLER
+e1 | moti | without looking up || नीली साड़ी थी? || Neeli saadi thi?
+e2 | hira | shaken || काका... आपको कैसे पता? || Kaka... aapko kaise pata?
+e3 | moti | dry || तेरे बाप के ज़माने में भी आती थी। बस, उसने कभी गिना नहीं। || Tere baap ke zamane mein bhi aati thi. Bas, usne kabhi gina nahi.
+e4 | moti | remembering || चौंतीस साल पहले, भरी बरसात में नाव पलटी थी। बारह की जगह, पंद्रह बैठे थे। | एक औरत... कभी नहीं मिली। || Chauntees saal pehle, bhari barsaat mein naav palti thi. Barah ki jagah, pandrah baithe the. Ek aurat... kabhi nahi mili.
+e5 | moti | wonder || उसका दो साल का बच्चा मिला। झाड़ियों में। ज़िंदा। | जैसे किसी ने... पानी के ऊपर पकड़ रखा हो। || Uska do saal ka bachcha mila. Jhaadiyon mein. Zinda. Jaise kisi ne... paani ke upar pakad rakha ho.
+e6 | hira | || तो वो... किराया क्यों देती है? || Toh woh... kiraya kyun deti hai?
+e7 | moti | gentle || इस नदी में मुफ़्त कोई नहीं बैठता, बेटा। | और उतरती इसलिए नहीं... कि उसे पता ही नहीं, उतरना कहाँ है। || Is nadi mein muft koi nahi baithta, beta. Aur utarti isliye nahi... ki use pata hi nahi, utarna kahan hai.
+## 5 THE FATHER
+f1 | hira | low || उस रात मैंने वो सिक्का, बाबा के हाथ पर रख दिया। और बाबा का हाथ... काँपने लगा। || Us raat maine woh sikka, Baba ke haath par rakh diya. Aur Baba ka haath... kaampne laga.
+f2 | shyam | broken || ये... ये तेरी माँ, अपने पल्लू में बाँधकर रखती थी। || Ye... ye teri Maa, apne pallu mein baandhkar rakhti thi.
+f3 | hira | not understanding || बाबा... आपने तो कहा था, माँ बीमारी से गई। || Baba... aapne toh kaha tha, Maa bimaari se gayi.
+f4 | shyam | ashamed || झूठ कहा था। | ताकि तू नदी से ना डरे। || Jhooth kaha tha. Taaki tu nadi se na dare.
+f5 | shyam | crying || नाव मैं चला रहा था, हीरा। पंद्रह मैंने ही बैठाए थे। | तीन किरायों के लालच में। || Naav main chala raha tha, Hira. Pandrah maine hi baithaye the. Teen kirayon ke laalach mein.
+f6 | shyam | hardly able to say it || उसने तुझे दोनों हाथों से, पानी के ऊपर उठा रखा था। मैंने तुझे पकड़ लिया। | और जब उसका हाथ पकड़ने को मुड़ा... || Usne tujhe dono haathon se, paani ke upar utha rakha tha. Maine tujhe pakad liya. Aur jab uska haath pakadne ko muda...
+f7 | hira | a whisper, realising || उसकी गोद में जो बच्चा था... | वो मैं था। || Uski god mein jo bachcha tha... woh main tha.
+## 6 AMMA
+g1 | hira | calm now || अगली शाम मैंने ग्यारह ही बैठाए। और आख़िरी पटरे का कोना... ख़ाली रखा। || Agli shaam maine gyarah hi baithaye. Aur aakhiri patre ka kona... khaali rakha.
+g2 | mastr | || यहाँ बैठ जाऊँ, हीरा भाई? || Yahan baith jaoon, Hira bhai?
+g3 | hira | soft || नहीं मास्टर जी। वहाँ... कोई बैठता है। || Nahi Master ji. Wahan... koi baithta hai.
+g4 | hira | slow || बीच नदी में, नाव एक तरफ़ झुकी। इस बार मैंने गिना नहीं। मुड़कर देखा भी नहीं। बस, इतना कहा। || Beech nadi mein, naav ek taraf jhuki. Is baar maine gina nahi. Mudkar dekha bhi nahi. Bas, itna kaha.
+g5 | hira | voice breaking, a small boy again || अम्मा... आज किराया मत देना। | बस... बैठी रहो। || Amma... aaj kiraya mat dena. Bas... baithi raho.
+g6 | hira | wonder, tears || पीछे से एक साँस आई। लंबी। | जैसे कोई चौंतीस साल से... रोके बैठा हो। || Peeche se ek saans aayi. Lambi. Jaise koi chauntees saal se... roke baitha ho.
+g7 | hira | tender || उस रात डिब्बे में, एक भी सिक्का ज़्यादा नहीं था। पटरे पर बस... नीली साड़ी का एक धागा था। | सूखा। || Us raat dibbe mein, ek bhi sikka zyada nahi tha. Patre par bas... neeli saadi ka ek dhaaga tha. Sookha.
+## 7 ONE YEAR LATER
+h1 | hira | smiling || एक साल बाद, मेरा छोटू पहली बार नाव में बैठा। दौड़कर, सीधे... आख़िरी पटरे पर। || Ek saal baad, mera Chhotu pehli baar naav mein baitha. Daudkar, seedhe... aakhiri patre par.
+h2 | chhotu | delighted, whispering a secret || बाबा! यहाँ ना... कोई लोरी गा रहा है। || Baba! Yahan na... koi lori ga raha hai.
+h3 | hira | after a silence || उस रात मैंने डिब्बा गिना। | एक सिक्का ज़्यादा था। || Us raat maine dibba gina. Ek sikka zyada tha.
+h4 | hira | smiling through tears || पुराना। घिसा हुआ। और गीला। | दादी... पोते को देखने आई थी। || Purana. Ghisa hua. Aur geela. Dadi... pote ko dekhne aayi thi.
+h5 | hira | low, to us || आज भी, शाम की आख़िरी नाव में, बारह लोग होते हैं। | ग्यारह को... आप गिन सकते हैं। || Aaj bhi, shaam ki aakhiri naav mein, barah log hote hain. Gyarah ko... aap gin sakte hain.

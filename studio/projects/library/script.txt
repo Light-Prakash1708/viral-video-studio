@@ -1,0 +1,57 @@
+# RAAT KI LIBRARY (Hindi). id | speaker | how it is said || Devanagari for the voice || Hinglish caption
+# rule of the film: whatever is read aloud here comes true. 40 names in the register, he is 41, the listener is 42
+## 0 COLD OPEN 3:07 AM
+a1 | ravi | whisper || इस लाइब्रेरी का, एक ही नियम है। || Is library ka, ek hi niyam hai.
+a2 | budh | soft, polite || यहाँ जो ज़ोर से पढ़ोगे... वो सच हो जाएगा। || Yahan jo zor se padhoge... woh sach ho jaayega.
+a3 | ravi | trembling || और मैंने... पूरा पन्ना पढ़ दिया था। || Aur maine... poora panna padh diya tha.
+## 1 THE LOCKED DOOR
+b1 | ravi | easy, friendly || मैं रविकांत। आसनसोल से। मुझे वो जगहें पसंद हैं, जहाँ कोई नहीं जाता। || Main Ravikant. Asansol se. Mujhe woh jagahein pasand hain, jahan koi nahi jaata.
+b2 | ravi | || उत्तराखंड का एक छोटा सा गाँव। नक्शे पर देखने लायक़ सिर्फ़ एक चीज़ थी। एक लाइब्रेरी। || Uttarakhand ka ek chhota sa gaon. Nakshe par dekhne layak sirf ek cheez thi. Ek library.
+b3 | ravi | || और दिन में... उस पर ताला था। || Aur din mein... us par taala tha.
+b4 | budh | behind him, sudden and calm || दिन में यहाँ कोई नहीं पढ़ता। || Din mein yahan koi nahi padhta.
+b5 | ravi | startled || आप... आप कब आए? || Aap... aap kab aaye?
+b6 | budh | smiling || लाइब्रेरी मेरी है। रात को खुलती है। | आ जाना। || Library meri hai. Raat ko khulti hai. Aa jaana.
+b7 | ravi | uneasy || वो चले गए। पर उनके इत्र की महक... वहीं खड़ी रही। || Woh chale gaye. Par unke itr ki mehak... wahin khadi rahi.
+## 2 THE REGISTER
+c1 | ravi | hushed || रात ग्यारह बजे। पूरा गाँव अँधेरे में था। बस, वहाँ रोशनी थी। || Raat gyarah baje. Poora gaon andhere mein tha. Bas, wahan roshni thi.
+c2 | budh | || रजिस्टर में नाम लिख दो। || Register mein naam likh do.
+c3 | ravi | slowing down || मैंने क़लम उठाई। और रुक गया। | आख़िरी लाइन में मेरा नाम... पहले से लिखा था। मेरी ही लिखावट में। || Maine kalam uthaayi. Aur ruk gaya. Aakhiri line mein mera naam... pehle se likha tha. Meri hi likhawat mein.
+c4 | budh | gentle || जो आने वाले होते हैं... उनका नाम आ जाता है। || Jo aane wale hote hain... unka naam aa jaata hai.
+c5 | budh | || क्या पढ़ना पसंद है? || Kya padhna pasand hai?
+c6 | ravi | showing off || डरावनी कहानियाँ। | पर मुझे डर नहीं लगता। || Daraavni kahaniyan. Par mujhe darr nahi lagta.
+c7 | budh | a soft laugh || अच्छा? || Achha?
+## 3 THE FIFTH BOOK
+d1 | ravi | || उसने एक अलमारी खोली। पूरी लाइब्रेरी में, सिर्फ़ उसी पर ताला था। || Usne ek almaari kholi. Poori library mein, sirf usi par taala tha.
+d2 | budh | reciting a rule || एक नियम है। यहाँ जो ज़ोर से पढ़ोगे... वो सच हो जाएगा। || Ek niyam hai. Yahan jo zor se padhoge... woh sach ho jaayega.
+d3 | ravi | || मैं हँस दिया। और ज़ोर से पढ़ने लगा। || Main hans diya. Aur zor se padhne laga.
+d4 | ravi | reading aloud, playful || रात के तीन बजे, दरवाज़े पर... तीन दस्तक हुईं। || "Raat ke teen baje, darwaze par... teen dastak huin."
+d5 | budh | after the knocks || रुक क्यों गए? | पढ़ो। || Ruk kyun gaye? Padho.
+d6 | ravi | reading, slower, afraid || उसने मुड़कर देखा। | कुर्सी... ख़ाली थी। || "Usne mudkar dekha. Kursi... khaali thi."
+d7 | budh | from the dark, reading || और बाहर... वो सब खड़े थे, जिनके नाम रजिस्टर में थे। || "Aur baahar... woh sab khade the, jinke naam register mein the."
+## 4 FORTY READERS
+e1 | ravi | breath gone || मैंने खिड़की से देखा। | बर्फ़ में... चालीस लोग खड़े थे। और सबके हाथ में... एक किताब थी। || Maine khidki se dekha. Barf mein... chaalis log khade the. Aur sabke haath mein... ek kitaab thi.
+e2 | ravi | panic || दरवाज़ा! | दरवाज़ा क्यों नहीं खुल रहा! || Darwaza! Darwaza kyun nahi khul raha!
+e3 | budh | reading faster || वो एक एक करके... अंदर आने लगे। || "Woh ek ek karke... andar aane lage."
+e4 | ravi | realising || वो अँधेरे में पढ़ रहा था। और जो वो पढ़ रहा था... वो हो रहा था। || Woh andhere mein padh raha tha. Aur jo woh padh raha tha... woh ho raha tha.
+## 5 THE OTHER BOOK
+f1 | ravi | a thought || तब मुझे समझ आया। | नियम उसका नहीं था। नियम... लाइब्रेरी का था। || Tab mujhe samajh aaya. Niyam uska nahi tha. Niyam... library ka tha.
+f2 | ravi | hope || जो ज़ोर से पढ़ोगे, वो सच हो जाएगा। | तो मैंने ढूँढी... वो एक किताब। || Jo zor se padhoge, woh sach ho jaayega. Toh maine dhoondhi... woh ek kitaab.
+f3 | ravi | quiet || लाल कपड़े में लिपटी हुई। सुंदरकांड। || Laal kapde mein lipti hui. Sundarkand.
+f4 | ravi | reading, voice shaking || जामवंत के बचन सुहाए। सुनि हनुमंत हृदय अति भाए। || "Jaamvant ke bachan suhaaye. Suni Hanumant hriday ati bhaaye."
+f5 | budh | furious || बंद करो! || Band karo!
+f6 | ravi | reading, stronger || तब लगि मोहि परिखेहु तुम्ह भाई। सहि दुख कंद मूल फल खाई। || "Tab lagi mohi parikhehu tumh bhaai. Sahi dukh kand mool phal khaai."
+f7 | ravi | wonder || और एक एक करके, चालीसों ने... अपनी किताबें बंद कर दीं। || Aur ek ek karke, chaalison ne... apni kitaabein band kar deen.
+f8 | ravi | release || फिर मंदिर की पहली घंटी बजी। || Phir mandir ki pehli ghanti baji.
+## 6 MORNING
+g1 | chai | casual || बुद्धिराजा जी? | उन्हें मरे तो बारह साल हो गए। || Buddhiraja ji? Unhe mare toh barah saal ho gaye.
+g2 | ravi | || पर... मैं रात को उनसे मिला। || Par... main raat ko unse mila.
+g3 | chai | lower || दिन में लोग वहाँ किताबें पढ़ते थे। रात को वो... कुछ और पढ़ता था। || Din mein log wahan kitaabein padhte the. Raat ko woh... kuch aur padhta tha.
+g4 | chai | afraid || उस रजिस्टर में चालीस नाम हैं, बेटा। | चालीसों... लापता। || Us register mein chaalis naam hain, beta. Chaalison... laapata.
+g5 | ravi | whisper || इकतालीसवाँ... मेरा था। || Iktaalisvaan... mera tha.
+## 7 DUE TONIGHT
+h1 | ravi | || मैं घर लौट आया। दो हफ़्ते... सब ठीक रहा। || Main ghar laut aaya. Do hafte... sab theek raha.
+h2 | ravi | whisper || फिर कल रात, मेरे कमरे में... इत्र की महक आई। || Phir kal raat, mere kamre mein... itr ki mehak aayi.
+h3 | ravi | || बैग से एक कार्ड गिरा। लाइब्रेरी कार्ड। उस पर लिखा था... || Bag se ek card gira. Library card. Us par likha tha...
+h4 | budh | very close || किताब लौटाने की तारीख़... | आज रात। || Kitaab lautaane ki taareekh... aaj raat.
+h5 | ravi | || और मेज़ पर वो किताब खुली थी। आख़िरी पन्ने पर, बस एक लाइन थी। || Aur mez par woh kitaab khuli thi. Aakhiri panne par, bas ek line thi.
+h6 | ravi | reading, slowly || जिसने ये कहानी सुनी... | उसका नाम भी लिख दिया गया है। || "Jisne ye kahani suni... uska naam bhi likh diya gaya hai."

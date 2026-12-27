@@ -14,7 +14,9 @@ for a in sys.argv[3:]:
     for b in m.get_matching_blocks():
         for k in range(b.size): tm[b.b+k]=hw[b.a+k][1:]
     pos=0; E={}
-    for i in I: k=len(norm(T[i])); g=[tm[j] for j in range(pos,pos+k) if j in tm]; E[i]=(g[0][0],g[-1][1],len(g)/k); pos+=k
+    for i in I: k=len(norm(T[i])); g=[tm[j] for j in range(pos,pos+k) if j in tm]; E[i]=(g[0][0],g[-1][1],len(g)/k) if g else None; pos+=k
+    for q,i in enumerate(I):     # a line nobody recognised: it lies between its neighbours
+        if E[i] is None: pv=next((E[I[z]][1] for z in range(q-1,-1,-1) if E[I[z]]),0.); nx=next((E[I[z]][0] for z in range(q+1,len(I)) if E[I[z]]),len(x)/S); E[i]=(pv+.35,max(pv+.6,nx-.35),0.); print(i,'placed between neighbours')
     h=int(.02*S); env=np.array([np.sqrt((x[j:j+h]**2).mean()) for j in range(0,len(x),h)]); c=[0.]
     for p,q in zip(I,I[1:]):
         a0,b0=E[p][1]-.15,E[q][0]+.1; j0,j1=int(a0/.02),max(int(a0/.02)+3,int(b0/.02)); sm=np.convolve(env,np.ones(9)/9,'same'); v=sm[j0:j1]; th=max(v.min()*1.6,1e-4); best=(0,0); run=0

@@ -1,7 +1,7 @@
 # prep.py names... : raw painting -> film asset. people/objects: 2x ink upscale + cut-out; backgrounds: upscale to 2208 wide + a soft copy for focus pulls
 import sys,os,json,time,numpy as np,torch,torch.nn as nn
 from PIL import Image,ImageFilter
-torch.set_num_threads(2); A=os.environ.get('AS','/root/growkaz-stickman-studio/projects/khunia/assets/'); os.makedirs(A,exist_ok=True); GLASS={'cab_front':[(.5,.45),(.35,.4),(.65,.4)],'cab_side':[(.5,.4),(.35,.35),(.7,.35)]}; BG={'road1','road2','road3','side1','side2','cab_back','cab_front','cab_side','road','bg_road','stone','crossing','bridge','rain12','morning','top','gorge_down'}
+torch.set_num_threads(2); A=os.environ.get('AS','/root/growkaz-stickman-studio/projects/khunia/assets/'); os.makedirs(A,exist_ok=True); GLASS={'cab_front':[(.5,.45),(.35,.4),(.65,.4)],'cab_side':[(.5,.4),(.35,.35),(.7,.35)]}; BG={'s_track','s_van','s_station','s_platform','s_tiger','s_local','s_red','s_grass','s_room','n_under','l_house','l_hall','l_window','road1','road2','road3','side1','side2','cab_back','cab_front','cab_side','road','bg_road','stone','crossing','bridge','rain12','morning','top','gorge_down'}
 class SR(nn.Module):
     def __init__(s,nf=64,nc=16,up=4):
         super().__init__(); b=[nn.Conv2d(3,nf,3,1,1),nn.PReLU(nf)]

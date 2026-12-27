@@ -18,3 +18,6 @@ Ideas to make it ours and more frightening:
 - HUD: pages left, candle left, time to the first temple bell.
 - Handle with care: the Sundar Kand is read with respect, short and accurate; no real tantric instructions; the sacrifices are only hinted at.
 - Last picture: weeks later at home, his bag smells of attar. A library card falls out, stamped: due tonight.
+
+## Script and cast, 27 Dec 2026
+"RAAT KI LIBRARY": whatever is read aloud there comes true. 40 names in the register, he is the 41st, the listener the 42nd. Script in projects/library/script.txt. Voices (ElevenLabs): Ravi = Vikram, Terrified (GFpI5CFNgnH2IgRGpkge); Buddhiraja = Nazir Qureshi (iLpGCYkFnnGoa4bBSlqm); shopkeeper = Danish Khan, Expressive Old (xZp4zaaBzoWhWxxrcAij). Two chaupais from the opening of the Sundar Kand (Tulsidas), read with respect, no music joke, nothing tantric shown.

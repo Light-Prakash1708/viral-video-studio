@@ -21,3 +21,6 @@ Treatment
 - Voices (ElevenLabs): Hiralal, Shyamlal (old), Motilal (old, dry), Janki, Chhotu, teacher or labourer line. She never speaks: only a breath.
 - Sound: oars, water on wood, mist, three knocks, coins, a lullaby hummed far away (one phrase, returns at the end).
 - Why it works: fear first, then it turns into a mother paying her fare so her son need not break his rule.
+
+## Script and cast, 27 Dec 2026
+"EK SIKKA ZYADA". Voices (ElevenLabs): Hiralal = Tanmay (13FBRwlZKUF9pFF81CeF); Baba = Danish Khan, Dramatic (r3CPEby3BZ6hrPxHG8h2); Motilal = Sanjay (PboFIQ6kckfADmG3UQYF); Master ji = Kapil Raghav (eoAeRjxrTsfkXy3dYz4H); Janki = Preeti (chukYvUyqh3PKCrehYWY); Chhotu = Mini (nUX4UWK0Tf1qh5zvFZWR). 6:25. The dead woman is painted; when he says "Amma, bas baithi raho" she turns flat and warm.
