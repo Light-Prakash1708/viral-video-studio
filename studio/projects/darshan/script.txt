@@ -2,52 +2,52 @@ a1 | .70 | grief, hushed, slow || A boy sits by a river, and watches his mother 
 a2 | .60 | tender || He is seven. He is wearing her shawl. | And he has been thinking the same thing since morning. If only I had run faster, to bring the healer.
 a3 | .80 | small, a child's question || Then, he asks one question. | Where did she go?
 a4 | .60 | quiet || He asks the priest. He asks his uncle. He asks the river. | Nobody answers.
-a5 | .70 | resolve || So the boy stands up. And he starts to walk.
-b1 | .60 | wonder, opening up || What he doesn't know, is that people have been arguing about his question for three thousand years. | In Sanskrit, that argument is called दर्शन. It means, to see.
-b2 | .50 | warm, storyteller || It begins with four books. The Vedas. Hymns. Songs. Rituals. And spells.
+a5 | 3.4 | gathering courage || So the boy stands up. And he starts to walk.
+b1 | .60 | wonder, opening up || What he doesn't know, is that people have been arguing about his question for three thousand years. | In Sanskrit, every answer is called a Darshan. A way of seeing.
+b2 | .50 | warm storyteller || It begins with the four Vedas. Hymns. Songs. Rituals. And spells.
 b3 | .90 | awe || And the oldest one has a hymn about how the world began. You would expect an answer. But this is how it ends. | He, who made it all, surely knows. | Or perhaps, he does not.
-b4 | .60 | light, amused || After that, everybody argued. Some teachers trusted the Vedas. They were called आस्तिक. Some did not. They were called नास्तिक. | So let us cheat a little. Let us give the boy three thousand years. And let him meet them all.
-c1 | .50 | brisk, curious || First, he finds men arguing around a lamp. They are न्याय. The school of logic. | And they don't comfort him. They point at a hill.
+b4 | .60 | light, amused || After that, everybody argued. Some teachers trusted the Vedas. They were called astika. Some did not. They were called nastika. | So let us cheat a little. Let us give the boy three thousand years. And let him meet them all.
+c1 | .50 | brisk, curious || First, he finds men arguing around a lamp. They are Nyaya. The school of logic. | And they don't comfort him. They point at a hill.
 c2 | .50 | clever, building || Can you see fire? No. Can you see smoke? Yes. And in your kitchen, was there ever smoke, without fire? | Then, there is fire on that hill. You know it. Without seeing it.
 c3 | .90 | quiet turn || Before you ask what is true, they tell him, ask how you know. | The boy looks at the smoke. He already knew about smoke.
-d1 | .50 | morning warmth || In a dark little hut, an old man is picking crumbs of grain from the floor. They call him कणाद. The one who eats atoms. His school is वैशेषिक.
+d1 | .50 | morning warmth || In a dark little hut, an old man is picking crumbs of grain from the floor. They call him Kanada. The one who eats atoms. His school is Vaisheshika.
 d2 | .60 | wonder || He points at the dust, floating in the light. Even that speck, his school would say, is made of six atoms. And atoms never die. They only come apart. And come together again.
 d3 | .90 | dry, then sad || So she isn't gone. She has been rearranged. | It was a beautiful answer. And it did not help at all.
-e1 | .50 | festival night || At a festival, he meets सांख्य. Watch the stage, they tell him. There are only two things in this world. The one who dances. | And the one who watches.
+e1 | .50 | festival night || At a festival, he meets Samkhya. Watch the stage, they tell him. There are only two things in this world. The one who dances. | And the one who watches.
 e2 | .60 | intimate || Your body is the dance. Your thoughts are the dance. Even your tears, are the dance. | You suffer, because you think you are the dancer. But you are the one watching.
 e3 | .90 | farewell || And when the dancer knows she has been seen, she bows. And she leaves the stage.
-f1 | .50 | calm, a small smile || योग agrees with all of that. It only has one complaint. You cannot see to the bottom of a lake, while you are still throwing stones at it.
-f2 | .60 | chant, reverent || योगश्चित्तवृत्तिनिरोधः | Yoga is the stilling of the mind.
+f1 | .50 | calm, a small smile || Yoga agrees with all of that. It only has one complaint. You cannot see to the bottom of a lake, while you are still throwing stones at it.
+f2 | .60 | chant, reverent || Yogash chitta vritti nirodhah. | Yoga is the stilling of the mind.
 f3 | .50 | playful || It takes eight steps. The stretching you see on Instagram? | That's only step three.
 f4 | 1.1 | breathless, tender || So the boy breathes. And for one breath, the water is perfectly still. | And he sees her. | No. It is his own face. | But it has her eyes.
-g1 | .50 | strict, precise || मीमांसा does not ask how you feel. It asks, did you do it correctly? The right word. The right spoon. The right hour. | It sounds cold.
+g1 | .50 | strict, precise || Mimamsa does not ask how you feel. It asks, did you do it correctly? The right word. The right spoon. The right hour. | It sounds cold.
 g2 | .90 | soft || Until you lose someone. And you do not know what to do with your hands.
-h1 | .50 | night, fatherly || वेदान्त. The end of the Vedas. In an old story, a father tells his son, put this salt in the water. | In the morning he says, now give it back.
+h1 | .50 | night, fatherly || Vedanta. The end of the Vedas. In an old story, a father tells his son, put this salt in the water. | In the morning he says, now give it back.
 h2 | .60 | gentle || He can't. So, taste it. From the top. From the middle. From the bottom. | Salt. Salt. Salt.
-h3 | .80 | revelation || You can't see it. But it is everywhere. | तत् त्वम् असि | That, is what you are.
-h4 | .50 | vast || But what does that mean? One sentence. Three teachers. Three wars of words. | शंकर says, there is only the ocean. You were never a separate wave.
-h5 | .60 | stirring || रामानुज says, the wave is real. And the ocean is holding it. They say his teacher gave him a secret prayer, and warned him, tell anyone, and you will go to hell. | So he climbed the temple tower. And he told everyone.
-h6 | .80 | firm, then tender || And मध्व says, no. You are not the ocean. You never will be. | That is why you are able to love it.
-i1 | .50 | bursting into laughter || Then somebody starts laughing. | Meet the चार्वाक. No soul. No heaven. No next life. If you can't see it, don't try to sell it.
+h3 | .80 | revelation || You can't see it. But it is everywhere. | Tat tvam asi. | That, is what you are.
+h4 | .50 | vast || But what does that mean? One sentence. Three teachers. Three different worlds. | Shankara says, there is only the ocean. You were never a separate wave.
+h5 | .60 | stirring || Ramanuja says, the wave is real. And the ocean is holding it. They say his teacher gave him a secret prayer, and warned him, tell anyone, and you will go to hell. | So he climbed the temple tower. And he told everyone.
+h6 | .80 | firm, then tender || And Madhva says, no. You are not the ocean. You never will be. | That is why you are able to love it.
+i1 | .50 | bursting into laughter || Then somebody starts laughing. | Meet the Charvakas. No soul. No heaven. No next life. If you can't see it, don't try to sell it.
 i2 | .50 | merry || While you live, live happily. Borrow money, and eat butter! Once the body is ash, how will it ever come back?
 i3 | 1.1 | laughter dies, very quiet || Then the man sees the boy's face. And he stops laughing. | If she really went to another world, he says, why did she not come back? Restless, for love of you?
-i4 | .90 | bare, honest || That line is real. It survives only because their enemies wrote it down. It is the cruellest answer in this story. | And he gave the boy something sweet. And sat with him, until he finished it.
+i4 | .90 | bare, honest || That line is real. It survives only because their enemies wrote it down. It is the cruellest answer in this story. | And then he gives the boy something sweet. And sits with him, until he finishes it.
 j1 | .50 | soft footsteps || The Jains walk softly. They sweep the road before every step. Because everything alive has a soul. And everything you do sticks to yours, like dust on wet skin.
-j2 | .60 | amused wisdom || And the truth? Think of blind men, holding an elephant. It's a rope. It's a wall. It's a tree. They call it अनेकान्तवाद. | Everyone you met was right. | A little.
+j2 | .60 | amused wisdom || And the truth? Think of blind men, holding an elephant. It's a rope. It's a wall. It's a tree. They call it Anekantavada. | Everyone you met was right. | A little.
 k1 | .60 | hush || Then he meets a man who once had a palace. And walked out of it, one night, because of this same question.
 k2 | .60 | aching || A young mother comes to the Buddha, carrying her child. The child is dead. Give me medicine, she says. | Bring me a mustard seed, he tells her. From a house where nobody has ever died.
-k3 | .70 | heavy, step by step || So the boy walks with her. Door, after door, after door. | Every house had mustard. | No house had that.
-k4 | 1.3 | breaking, very tender || By evening, she understood. And so did he. | She had lost a child. He had lost his mother. | They walked home together.
+k3 | 1.6 | heavy, step by step || So the boy walks with her. Door, after door, after door. | Every house had mustard. | No house had that.
+k4 | 1.5 | breaking, very tender || By evening, she understood. And so did he. | She had lost a child. He had lost his mother. | They walked home together.
 k5 | .80 | gentle light || And what goes on, after us? Years later, a monk explained it with two lamps. Light one from the other. Did the flame travel? No. | Did it go out? | No.
-l1 | .60 | wind, fate || An आजीविक throws a ball of thread down a hill. It rolls until the thread ends. Not one step less. Not one step more. Nothing you did, could have made it longer.
-l2 | 1.1 | release, tears || And the boy, who is not a boy any more, puts down something he has carried since he was seven. | I could not have run faster.
-m1 | .60 | near silence || And the last one says nothing at all. Is there another world? I don't say yes. I don't say no. People laughed at him. They called him a slippery eel.
+l1 | .9 | wind, fate || The Ajivikas believe in fate. One of them throws a ball of thread down a hill. It rolls until the thread ends. Not one step less. Not one step more. Nothing you did, could have made it longer.
+l2 | 1.9 | release, tears || And the boy, who is not a boy any more, puts down something he has carried since he was seven. | I could not have run faster.
+m1 | .60 | near silence || And the last one, the Ajnana teacher, says nothing at all. Is there another world? I don't say yes. I don't say no. People laughed at him. They called him a slippery eel.
 m2 | 1.0 | company || But he was the only one, who did not pretend to know. | He just sat down beside him. And he stayed.
-n1 | .60 | dawn, centuries pass || Centuries go by. One morning, गुरु नानक walks into a river. Three days later, he walks out, and says, there is no Hindu. There is no Muslim.
-n2 | .60 | radiant || इक ओंकार | One light. In everyone.
-n3 | .90 | warm, smiling || And he does not offer an argument. | He offers lunch. | Everybody on the same floor. Everybody, the same bread. Nobody asks the old man what he believes. They just fill his plate.
+n1 | .60 | dawn, centuries pass || Centuries go by. One morning, Guru Nanak walks into a river. Three days later, he walks out, and says, there is no Hindu. There is no Muslim.
+n2 | .60 | radiant || Ik Onkar. | There is only One. And its light is in everyone.
+n3 | .90 | warm, smiling || And his people do not offer an argument. | They offer lunch. | Everybody on the same floor. Everybody, the same bread. Nobody asks the old man what he believes. They just fill his plate.
 o1 | .60 | gathering, all the voices || So, where did she go? Into smoke. Into atoms. Into the one who watches. Into the ocean. Into God. Into the next life. Into nothing at all. | Three thousand years. And they never agreed.
 o2 | .80 | realization || But look at what every one of them did. | They stopped. They sat down. And they took a child's question, seriously.
 p1 | .70 | full circle || He is very old now. And he is back at the same river. | There is a little girl on the steps. Watching the smoke.
-p2 | .90 | tiny || She looks up. | Where did she go?
+p2 | 1.8 | tiny || She looks up. | Where did she go?
 p3 | 1.2 | infinitely gentle || He knows a hundred answers. | He takes off his mother's shawl, and puts it around her. | I don't know, he says. | Come. Let's go and ask.
