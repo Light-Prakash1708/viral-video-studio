@@ -66,3 +66,6 @@ Hindi voices worth trying (library): Rajib = Tanmay, Warm Hindi Storyteller, Ben
 The user connected a different account: Starter plan, 40,000 credits, none used at that point, commercial licence included. Connector in the session: Elevenlabs_MCP.
 Casting, Hindi: Tuli = Mini, Lively Cute Little Girl (nUX4UWK0Tf1qh5zvFZWR); Dadi = Dulari Didi, Gentle Old Aunty (wSMP2ehaozb5I36yi8vg); Papa = Danish Khan, Scared, Anxious Man (CpNnySMkmwruhz4pkGpo); Mummy and the voice outside = Preeti Chauhan (chukYvUyqh3PKCrehYWY); Bunty = Samar, Panicked (5IKNsLpXGXEnLrxjPMuO); Rajib = Niraj, Sad & Emotional Man (LKh2SS22eUxVeYANqDkq) against Tanmay, Bengali accent (13FBRwlZKUF9pFF81CeF); shawl = Grandpa Danish, Cozy Thriller (iBRcUZbbi4hxPMzDCm71); agency = Yash M (hC0z6DOwpu8grDLQlXgI).
 Method: one long take per character, every line with its own acting tags, [long pause] between lines, then split by listening back (Whisper).
+
+## Status, 27 Dec 2026, 19:50 UTC
+Hindi voices recorded (2,436 credits): takes in projects/khunia/el, cuts.json, one file per line in vo/. drama.py lays out the timeline (build/lines.json drives the animation) and mixes score, effects and treated voices. Audio draft (6:14) sent to the user for a reaction to the cast. Next: painted night backgrounds in the style of the user's picture, in-car set, chalk ghosts, HUD, Hinglish captions.

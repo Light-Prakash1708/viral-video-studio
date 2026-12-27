@@ -15,7 +15,7 @@ def voice(i,w,x):
     if i=='f2': return conv(lp(hp(x,180),1500),1.4,.5,2200)*1.25                                     # behind the glass
     if i=='f5': return np.concatenate([x+lp(x,260)*.8+hp(x,4800)*.3,np.zeros(100)])*1.05            # not behind the glass any more
     if w=='agency': return np.tanh(hp(lp(x,3200),420)*4)*.42
-    if i in('i5','i6'): return conv(x,2.6,.42,3000)
+    if i in('i5','i6'): return conv(x,1.8,.17,3600)
     if i=='k1': return conv(x,.5,.22,3800)
     if i[0]=='j': return conv(x,.7,.12,5200)
     return conv(x,.42,.26,3400)                                                                          # inside the car
