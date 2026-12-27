@@ -12,5 +12,5 @@ while True:
 print(o)
 P
 (ffmpeg -hide_banner -i $F -map 0:a -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | grep -E "I:|LRA:|Peak:" | tr -s ' ' | tr '\n' ' '; echo) &
-(ffmpeg -hide_banner -v info -i $F -map 0:v -vf "scale=320:-1,blackdetect=d=0.6:pix_th=0.06,freezedetect=n=0.0006:d=2.5" -f null - 2>&1 | grep -E "black_start|freeze_(start|duration)|rror" | cut -c1-140 | head -20) &
+(ffmpeg -hide_banner -v info -i $F -map 0:v -vf "scale=320:-1,blackdetect=d=0.6:pix_th=0.06,freezedetect=n=0.0006:d=2.5" -f null - 2>&1 | grep -E "black_start|freeze_(start|duration)|rror" | tr "\r" "\n" | grep -oE "(black_start|freeze_start|freeze_duration)[:=] ?[0-9.]+" | head -20) &
 wait; N=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $F); for k in 0 1 2 3; do (ffmpeg -y -v error -ss $(python3 -c "print($N*$k/4)") -t $(python3 -c "print($N/4)") -i $F -vf "fps=1/6,scale=300:-1,tile=8x3:padding=3" -frames:v 1 ${2%.jpg}_$k.jpg) & done; wait; montage ${2%.jpg}_?.jpg -tile 1x -geometry +0+0 $2
