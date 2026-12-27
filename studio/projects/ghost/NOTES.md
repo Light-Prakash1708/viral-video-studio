@@ -94,3 +94,11 @@ STYLE RULE (27 Dec 2026): the living are flat and smoothly rigged (wedding-film 
 What it adds: a disclaimer (fictional, no superstition promoted, 13+); close inserts of hands, feet and hems; a grey dead hand gripping a living wrist; the family standing in a row staring; a lone still figure far away in an empty yard; eyes as dark pits behind the veil; warm sepia flashbacks; lantern light; a tender ending (a hug, hands held).
 What we take: c3 cuts to her bare feet, which do not touch the road; a dead hand closes on Tuli's wrist at the window; sepia for the twelve-years-ago scene; the couple's hands at the end; the disclaimer goes in the YouTube text and as one small line on the title card, so the hook is not delayed.
 User (27 Dec 2026): "Handle everything on your own , music sound voice effectes text subtitles and animation double check on everything for improvement , drop me the final video of all four". No approval stops for: Khunia Mode, Indian Philosophy, The Dead Man's Signal, the library film. Computer may be off; keep working.
+
+## 27 Dec 2026, evening: what the user asked for while the films were rendering
+- Khunia intro (0:00 to 0:30): keep the ORIGINAL horror tone with the horror children ("Initial intro was better with some horror tone and horror children").
+- After the title the children outside are normal, "with slow dread and suspense": they keep pace with the car, only their heads turn, grey only at the very end.
+- Duplicate mother, driver, extra man: "weird and suspenseful and dreadful without using jumpscare". Ordinary first, wrongness grows slowly. No stings, slams or face zooms for them.
+- The other ghost films follow the same idea: nothing shown fully at the start, dread before reveal.
+- Broken bridge and the car in it: redrawn (engine/khunia/pul.js).
+- "If the limit hit, continue working on all four videos whenever limit resets on your own": an hourly check-in on the session does this; delete it when all four are delivered.
