@@ -1,0 +1,45 @@
+a1 | .45 | x || Nobody clicked a strange link. | Nobody shared an OTP. | And still, ninety-two and a half crore rupees walked out of a bank.
+a2 | .40 | x || No masks. No guns. No getaway car. | Just one thousand, one hundred and thirteen quiet transfers.
+a3 | .40 | x || The victims? India's cricket board. A small company in Pune. | And a fund meant to build roads for villages.
+a4 | .45 | x || And here's the part that should bother you. | It wasn't an alarm that caught it. It was a customer, with an email.
+a5 | .80 | x || This is the Bank of Maharashtra heist. How it worked, where the money ran, | and why your OTP was never the lock you thought it was.
+b1 | .40 | x || Rewind. November nineteenth, twenty twenty-six. | India's top cyber officials call a meeting. The Reserve Bank is there. So are banks and lenders.
+b2 | .40 | x || They share a list of suspicious internet addresses. | Think of it as a list of burglars' number plates. Watch out for these.
+b3 | .75 | x || Remember that list. | Because twenty-five days later, the Indian Express reports, some of those same addresses turn up in this heist.
+c1 | .40 | x || To understand the trick, you have to understand the lock. | The bank has a portal called MahaPay. It's where companies and government departments pay thousands of people at once.
+c2 | .40 | x || That's a lot of power. So it uses an old banking rule. | Two people. Two keys. It's called maker checker.
+c3 | .35 | x || The maker prepares the payment. Who gets paid, and how much. | But the maker can't send it.
+c4 | .40 | x || The checker looks it over, says yes, and confirms with an OTP. | Only then does the money move. Steal one key, and you're still stuck outside.
+c5 | .80 | x || It's a good lock. | So the thieves didn't pick it. Police say they changed who owned the keys.
+d1 | .40 | x || December fourteenth. A Monday. | Somewhere inside the system, somebody is already in.
+d2 | .40 | x || How did they get in? Nobody has confirmed that yet. | Police believe the way in was the MahaPay server.
+d3 | .40 | x || But look at what happened next. Police say they tampered with the roles. | That's the list that tells the computer, this person is a maker, that person is a checker.
+d4 | .45 | x || Imagine a wedding with a very strict guest list. | You don't fight the guard. You just write your own name on the list. | The guard smiles, and opens the gate.
+d5 | .40 | x || In the records, investigators reportedly found one odd user ID. Five letters. T, M, P, O, S. | It was doing a job that should have taken two people.
+d6 | .40 | x || And the OTPs? The real account holders reportedly never got one. | Pune's police chief said the OTP system itself was compromised.
+d7 | .85 | x || So to the computer, everything looked perfect. Right maker. Right checker. Right code. | It was only missing one thing. The truth.
+e1 | .40 | x || Monday. Tuesday. The transfers keep going. | One thousand, one hundred and thirteen of them, to accounts in fifty-seven banks.
+e2 | .40 | x || But don't banks check their books every night? They do. | And the books matched.
+e3 | .45 | x || One bank says four and a half lakh went out. Another says four and a half lakh came in. The maths is perfect. | But the maths never asks, did the customer want this?
+e4 | .45 | x || Then comes Thursday, December seventeenth. A company in Pune looks at its account, and sees a payment of four and a half lakh. | A payment it never made. | It sends the bank an email.
+e5 | .40 | x || One email. The bank's team starts to pull the thread. | And the whole sweater comes apart.
+e6 | .85 | x || About eighty-eight crore, from the village roads fund. Three point nine two crore, from the cricket board. | Total, ninety-two point five four crore.
+f1 | .40 | x || Now the race begins. Because stolen money has one rule. | Never sit still.
+f2 | .40 | x || The first layer is fifty-seven banks. Within days, police are chasing a second. A hundred and fifty-six banks. | In places, investigators suspect eighteen layers.
+f3 | .40 | x || These are mule accounts. Real accounts, with real people's names, | rented out for a small commission.
+f4 | .40 | x || One of them, police say, belonged to an auto-rickshaw driver in Pune. | Two and a half lakh landed in it, and was taken straight out.
+f5 | .40 | x || And then, the money turned into paper. | Police say about fifty-one crore was pulled out as cash. Mostly with cheques and withdrawal slips, in more than a dozen states.
+f6 | .85 | x || Picture that. A robbery done entirely by computer, | and it ended with people standing in a queue at the bank.
+g1 | .45 | x || So, who did it? | The honest answer is, we don't know yet.
+g2 | .45 | x || Some addresses pointed to China and Hong Kong. Others led to the Wi-Fi of a government institution in Bihar. | But an address only shows where a signal passed through. Not where the hacker sits.
+g3 | .80 | x || Police have frozen around twenty crore, and arrested people for allegedly moving the money. | But whoever broke the lock is still a blank face on the board.
+h1 | .40 | x || And this wasn't a one-off. | In October, India's cyber agency warned that attackers were using AI to hit lenders, through their own payment systems.
+h2 | .40 | x || In November, it gave them a name. Crafty Falcon. | There's no public proof that Crafty Falcon did this one. But the method should sound familiar.
+h3 | .40 | x || Don't fool a human. | Fool the software.
+h4 | .45 | x || It's an old idea. In twenty eighteen, hackers took ninety-four crore from another Pune bank, Cosmos. | In twenty sixteen, fake orders went out in the name of Bangladesh's central bank, for nearly a billion dollars. | One misspelled order helped stop most of it.
+h5 | .85 | x || Every time, it's the same move. Don't break into the vault. | Become someone the vault trusts.
+i1 | .40 | x || So did the victims lose their money? No. The bank paid it back. The roads fund and the cricket board both say they're whole. | The hole is now in the bank.
+i2 | .40 | x || And if it ever happens to you? Remember this. | If the bank's own system failed, the Reserve Bank's rules say you lose nothing. Zero.
+i3 | .45 | x || If the leak was somewhere else, you're still covered, but only if you're quick. From January twenty twenty-seven, you get five days to report it. | So read your bank alerts. And in India, call one, nine, three, zero.
+i4 | .45 | x || Because the most powerful security system in this whole story wasn't an AI. It wasn't a firewall. | It was somebody in an office in Pune, who looked at one line, and said, wait.
+i5 | .60 | x || We didn't send that.

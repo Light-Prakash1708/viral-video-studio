@@ -1,0 +1,13 @@
+// "Nobody Shared an OTP": the Bank of Maharashtra heist. Paper-noir documentary.
+import { registerShot } from '/engine/core.js';
+import * as K from '/engine/poster/kit.js'; import * as Z from './h.js';
+import { thumb } from './thumb.js'; import { S1 } from './s1.js'; import { S2 } from './s2.js'; import { S3 } from './s3.js';
+const { E, W, H, C, clamp, rng } = Z, ALL = [...S1, ...S2, ...S3]; let B, b, S; const TR = .42;
+const setup = info => { B = info.shot.beats; b = Object.fromEntries(B.map(x => [x.id, x])); const A = E.words.map(w => ({ ...w, c: Z.cl(w.word) }));
+  const at = (id, s, n = 0) => { const Q = b[id]; if (!Q) { console.log('ERROR beat', id); return 0; } const L = A.filter(x => x.c.startsWith(s) && x.start >= Q.start - .4 && x.start < Q.end + .05); if (!L.length) { console.log('ERROR word', id, s); return Q.start; } return (L[n] ?? L[L.length - 1]).start; };
+  const find = id => b[id] ? id : b[id + '_1'] ? id + '_1' : (console.log('ERROR scene', id), B[0].id);
+  S = ALL.map(([id, fn, ch]) => ({ id, fn, ch, t0: b[find(id)].start - (id === 'a1' ? 0 : .22) })); S.forEach((s, i) => { s.t1 = S[i + 1]?.t0 ?? info.shot.end; s.at = at; s.b = id => b[find(id)].start; s.e = id => b[find(id)].end; s.dur = s.t1 - s.t0; }); };
+const paint = (g, t, s) => { g.save(); s.fn(g, t, s); g.restore(); };
+// torn-paper wipe between scenes
+function tear(g, k, i, fn) { const r = rng(i * 13 + 5), dir = i % 2 ? 1 : -1, X = dir > 0 ? K.lerp(-160, W + 160, k) : K.lerp(W + 160, -160, k), P = []; for (let j = 0; j <= 26; j++) P.push([X + (r() - .5) * 70 + (j - 13) * 7, H * j / 26]); const edge = dir > 0 ? [[-300, H + 20], [-300, -20]] : [[W + 300, H + 20], [W + 300, -20]]; const mk = o => { const p = new Path2D(); P.forEach(([x, y], j) => j ? p.lineTo(x + o, y) : p.moveTo(x + o, y - 20)); p.lineTo(P[26][0] + o, H + 20); edge.forEach(q => p.lineTo(...q)); p.closePath(); return p; }; g.save(); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40 * E.PX; g.fillStyle = '#fff8e6'; g.fill(mk(dir * 26)); g.restore(); g.save(); g.clip(mk(0)); fn(); g.restore(); }
+registerShot('film', { draw(g, t0, info) { if (E.cfg.cover) { thumb(g, E.cfg.cover); return; } if (!S) setup(info); const t = t0; let i = S.length - 1; while (i > 0 && t < S[i].t0) i--; const s = S[i], u = (t - s.t0) / TR; if (i > 0 && u < 1) { paint(g, t, S[i - 1]); tear(g, K.ease.inOut(clamp(u)), i, () => paint(g, t, s)); } else paint(g, t, s); if (s.ch || S[i - 1]?.ch) { const q = s.ch ? s : S[i - 1]; Z.chapter(g, t, q.t0 + .55, ...q.ch); } K.finish(g, t, { vig: .18 }); const end = info.shot.end; if (t > end - .9) { g.fillStyle = `rgba(6,8,22,${clamp((t - end + .9) / .8)})`; g.fillRect(0, 0, W, H); } } });
