@@ -26,7 +26,7 @@ registerShot('film', { kind: '3d',
     if (t < in1 || t > out1 + .36) { st.mode = 'bl'; return; }
     if (t < in1 + .5) { st.mode = 'mix'; st.w = prog(t, in1, in1 + .5); } else if (t >= out1) { st.mode = 'mix'; st.inv = true; st.w = prog(t, out1, out1 + .36); } else st.mode = 'bp';
     const s0 = at('m8_2', 'paint'), ea = at('m8_2', 'eating'), w = t - in1, cam = B.camera; st.s0 = s0; st.ea = ea;
-    const X = t < ea - .5 ? -5.3 + .62 * w : -5.3 + .62 * (ea - .5 - in1) + (t - ea + .5) ** 2 * 3.1; st.X = X; bp.train.position.set(X, .02 + .02 * sin(t * 30) * (t > ea - .5), 0);
+    const X = t < ea - .5 ? -5.3 + .62 * w : -5.3 + .62 * (ea - .5 - in1) + Math.min(4.3, (t - ea + .5) ** 2 * 2.1); st.X = X; bp.train.position.set(X, .02 + .02 * sin(t * 30) * (t > ea - .5), 0);
     cam.position.set(7.9 - w * .22, 6.0 - w * .10, 14.4 - w * .12); cam.lookAt(-1.25 + w * .05, 1.75, 0); if (cam.fov !== 47) { cam.fov = 47; } cam.setViewOffset(1080, 1920, 0, -225, 1080, 1920); cam.updateMatrixWorld();
     bp.st.forEach((h, i) => h.userData.b.forEach((m, j) => { const k = back(t, s0 - .12 + i * .13 + j * .035, s0 + .2 + i * .13 + j * .035), x = h.position.x + (j - 1) * .66, ek = prog(X + 1.1, x - .2, x + .75); m.visible = k > .01 && ek < 1; m.scale.set(1, 1, Math.max(.01, k * (1 - .6 * ek))); m.position.y = -.25 + 1.9 * sin(ek * PI / 2); m.rotation.z = 1.0 * ek; }));
     st.eaten3 = bp.st.filter(h => X + 1.1 > h.position.x).length; st.eaten = bp.st.filter(h => X + 1.1 > h.position.x + .7).length;
@@ -66,7 +66,7 @@ registerShot('film', { kind: '3d',
       if (id === 'm4_2') { const a = at('m4_2', 'same'); T('60 mph', 800, 452, a - .05, { size: 62, bg: '#5b2a86', col: '#fff' }); T('60 mph', 285, 800, a + .15, { size: 62, bg: '#ffc400' }); }
       if (id === 'm5_2') { const a = at('m5_2', 'ten') - .25; g.save(); g.globalAlpha = prog(t, a, a + .6); g.font = '700 74px Fredoka'; g.textAlign = 'center'; g.fillStyle = '#fff3dc'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 24; g.fillText('about 10 people. Every day.', 540, 330); g.restore(); }
       if (id === 'm7_1') T('behaviour scientists', 540, 420, at('m7_1', 'team') - .1, { size: 66, bg: '#fffaf0' });
-      if (id === 'm9_1') ['one', 'two', 'three'].forEach((w, i) => { const a = at('m9_1', w); if (t > a - .04 && t < a + .52) cw('CHOMP!', [300, 770, 520][i], [560, 470, 420][i], a - .02, { size: 118 + i * 16, col: '#ffd23f', r: [-.12, .1, -.05][i], out: a + .5 }); });
+      if (id === 'm9_1') ['one', 'two', 'three'].forEach((w, i) => { const a = at('m9_1', w); if (t > a - .04 && t < a + .52) cw('CHOMP!', [330, 740, 540][i], [330, 300, 320][i], a - .02, { size: 124 + i * 14, col: '#ffd23f', r: [-.12, .1, -.05][i], out: a + .5 }); });
       if (id === 'm10_1') { const l = at('m10_1', 'long'), h = at('m10_1', 'short'); if (t < h - .5) cw('hooooooonk', 540, 300, l - .1, { size: 92, col: '#cfd6ea', out: h - .55 }); [h, h + .34].forEach((a, i) => { if (t > a - .02 && t < a + .9) cw('HONK!', i ? 730 : 350, i ? 430 : 300, a, { size: 150, col: '#ffd23f', r: i ? .1 : -.1, out: a + .85 }); }); }
       if (id === 'm13_2') { const a = Math.max(at('m13_2', 'late', 1) + .35, end - 1.15); T('Never cross the tracks.', 540, 270, a, { size: 62, bg: '#ffc400' }); }
       if (id === 'm1' && t < .3) { } }
