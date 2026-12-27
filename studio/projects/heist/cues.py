@@ -43,7 +43,7 @@ def cues(W,beats,end):
     # f
     cut('f1'); [a('footstep',S('f1')+i*.205,-21) for i in range(int((X('f1')-S('f1'))/.205))]; hl(at('f1_2','never')+.1); cut('f2'); [a('pop',at('f2_1','fiftyseven')-.1+i*.05,-22) for i in range(7)]; [a('pop',at('f2_1','hundred')-.1+i*.04,-22) for i in range(10)]; e=at('f2_2','eighteen'); a('whoosh',e-.6,-18); f('low',e+.1,-19)
     cut('f3'); f('hooves',S('f3')+.1,-17); f('hooves',S('f3')+2.5,-19); a('stamp',at('f3_2','rented')-.08,-17); f('clink',at('f3_2','commission'),-16)
-    cut('f4'); f('auto',at('f4_1','autorickshaw')-1.2,-19); f('horn2',at('f4_1','autorickshaw')+.05,-21); f('kaching',at('f4_2','two')-.02,-13); a('swish',at('f4_2','taken')-.02,-14); f('uhoh',at('f4_2','taken')+.25,-19)
+    cut('f4'); f('auto',S('f4')-.05,-19); f('horn2',at('f4_1','autorickshaw')+.05,-21); f('kaching',at('f4_2','two')-.02,-13); a('swish',at('f4_2','taken')-.02,-14); f('uhoh',at('f4_2','taken')+.25,-19)
     cut('f5'); [a('stamp',S('f5')+.4+i*.24,-25) for i in range(16)]; f('press',S('f5')+.4,-26); v=at('f5_2','fiftyone'); f('kaching',v-.02,-13); f('paper2',at('f5_2','cheques')-.2,-17); f('paper2',at('f5_2','cheques')+.5,-18)
     cut('f6'); f('typing',at('f6_1','computer')-.6,-18); a('whoosh',S('f6_2')-.3,-20); a('murmur',S('f6_2'),-28); f('ok',at('f6_2','queue')+.35,-21)
     # g
@@ -51,7 +51,7 @@ def cues(W,beats,end):
     cut('g3'); f('ice',at('g3_1','frozen')-.12,-12); f('keys',at('g3_1','arrested')-.05,-18); a('whoosh',S('g3_2')-.2,-21); f('heart',at('g3_2','blank')-.3,-14); f('heart',at('g3_2','blank')+.8,-15)
     # h
     a('thunder',S('h1')-.1,-19); a('rain',S('h1'),-29); a('impact',at('h1_1','oneoff')-.2,-19); hl(at('h1_2','ai')-.1,-20); hl(at('h1_2','payment')-.3,-21,'marker_m'); a('glitch',at('h1_2','ai'),-22)
-    cut('h2'); n=at('h2_1','crafty'); f('wings',n-.7,-14); f('falcon',n+.05,-18); f('stampbig',at('h2_2','public')-.3,-12); f('wings',at('h2_2','method'),-20)
+    cut('h2'); n=at('h2_1','crafty'); f('wings',S('h2')+.1,-15); f('falcon',n+.05,-18); f('stampbig',at('h2_2','public')-.3,-12); f('wings',at('h2_2','method'),-20)
     cut('h3'); x(at('h3_1','human')+.1,-12); a('swish',S('h3_2')-.08,-14); f('ok',at('h3_2','software'),-14)
     cut('h4'); f('kaching',at('h4_1','ninetyfour'),-17); a('whoosh',S('h4_2')-.35,-20); f('kaching',at('h4_2','nearly')-.1,-17); a('whoosh',S('h4_3')-.35,-20); f('pencil',S('h4_3')+.6,-15); hl(S('h4_3')+.3); f('stampbig',at('h4_3','stop')-.02,-11)
     cut('h5'); f('clink',at('h5_1','dont')+.2,-19); f('happy',at('h5_2','become')+.1,-20); f('lock',at('h5_2','trusts')-.1,-14); f('vault',at('h5_2','trusts'),-13)

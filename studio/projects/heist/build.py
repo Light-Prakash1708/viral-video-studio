@@ -11,5 +11,5 @@ try:
     import importlib.util; sp=importlib.util.spec_from_file_location('cues',P+'/cues.py'); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m); sfx=m.cues(W,beats,end)
 except FileNotFoundError: pass
 json.dump({'duration':end,'sfx':sfx,'shots':[{'id':'film','start':0,'end':end,'line':'','bars':0,'vignette':False,'beats':beats}]},open(P+'/story/shots.json','w'),indent=1)
-json.dump(dict(title='heist',aspect='16:9',resolution='1080p',fps=24,style='theory',captions=False,bars='none',fadeIn=0,fadeOut=0,music=dict(enabled=True,gainDb=-15,duckDb=-7,file='input/music.wav'),sfx=dict(enabled=True,gainDb=-4,duckDb=-2,fitVoice=True,underDb=-10,freeDb=-3),loudness=-14,voiceover='input/vo.wav',duration=end),open(P+'/config.json','w'),indent=1)
+json.dump(dict(title='heist',aspect='16:9',resolution='1080p',fps=24,style='theory',captions=False,bars='none',fadeIn=0,fadeOut=0,music=dict(enabled=True,gainDb=-10.5,duckDb=-7,file='input/music.wav'),sfx=dict(enabled=True,gainDb=-4,duckDb=-2,fitVoice=True,underDb=-10,freeDb=-3),loudness=-14,voiceover='input/vo.wav',duration=end),open(P+'/config.json','w'),indent=1)
 print('end',end,' '.join(f"{b['id']}:{b['start']:.2f}-{b['end']:.2f}" for b in beats))
