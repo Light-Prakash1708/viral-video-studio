@@ -1,0 +1,27 @@
+a1 | .55 | x || This is Punch. A baby monkey, in a zoo near Tokyo. | And that, is not his mother.
+a2 | .60 | x || It's a stuffed orangutan. From IKEA.
+a3 | .55 | x || In February, the whole world fell in love with him. We saw an orphan. We saw bullies. We saw a tiny broken heart, hugging the only family it had.
+a4 | .80 | x || But what if Punch became the most famous monkey on Earth, because almost all of us got him wrong? | And what if that's how nearly everything gets famous?
+b1 | .45 | x || Here is what we know. Punch was born in July, twenty twenty-five. His mother didn't care for him, so the keepers raised him by hand.
+b2 | .50 | x || A newborn macaque has to hold on to something. In the wild, it's his mother's fur. Holding on is how he stays alive. | So they gave him rolled-up towels. They gave him toys. And he chose the orangutan.
+b3 | .55 | x || Then, he met the troop. He walked up. He got pushed away. And he ran back to the toy.
+b4 | .40 | x || Now, watch that again. As a human. | A villain. A victim. A mother with no heart. And somewhere in the background, our own school playground.
+b5 | .55 | x || People begged the zoo to rescue him. So the zoo had to put out a statement. Punch is not being bullied. | This is how a young monkey learns the rules.
+b6 | .80 | x || Same video. Two completely different films. | One was playing in the zoo. The other one, was playing in us.
+c1 | .45 | x || And it doesn't even need a monkey. In nineteen forty-four, two psychologists made a little cartoon. A big triangle. A small triangle. A circle. And a box.
+c2 | .55 | x || Then they asked people, what did you see? | A bully. A couple in love. A daring escape. Only one person said, I saw some shapes.
+c3 | .80 | x || Your brain cannot watch something move, without looking for a story. | And when it can't find one, it lends it yours.
+d1 | .50 | x || So here's the uncomfortable secret of being popular. If you're perfectly clear, people see what you mean. | If you're a little blurry, people see what they need.
+d2 | .75 | x || A fact is a window. You look through it, and you see the world. And you may not like the view. | But a mystery is a mirror. And everybody likes a mirror.
+d3 | .50 | x || Look around. The film star you adore? You've only met the characters. The rest, you wrote yourself. | The politician? One speech. And two neighbours go home with two opposite promises.
+d4 | .50 | x || In nineteen forty-eight, a professor gave his students a personality test. Then he secretly handed every single one of them the same result. | On average, they scored it four point three out of five, for accuracy.
+d5 | .45 | x || Take meditation. Once, it was a hermit leaving the world behind. Now it's ten minutes on an app, before a meeting. | Same word. Everybody nods. Nobody checks.
+d6 | .75 | x || And that jaggery in your tea, because it's healthy? | It's mostly sugar. In traditional clothes.
+e1 | .60 | x || So the things that spread, aren't the things we understand best. | They're the things we can climb inside.
+e2 | .55 | x || Which sounds a little depressing. Until you go back, to Punch.
+e3 | .60 | x || Because in March, while the internet was still crying for him, something very quiet happened on that hill. Another monkey sat down next to him. And began to groom his fur. | In monkey, that means, you're with us.
+e4 | .95 | x || No music. No hashtag. We almost missed it. | He never needed to be our story. He was busy, living his.
+f1 | .90 | x || On the eleventh of December, twenty twenty-six, Punch died. He was sixteen months old. | And the keepers laid the orangutan beside him.
+f2 | .75 | x || And I know. You just felt something. So did I. | That feeling is real. It's just, ours.
+f3 | .70 | x || So keep it. But the next time your heart decides, in three seconds, who is the villain, and who is the orphan, ask it one small question. | Am I looking through a window?
+f4 | .60 | x || Or am I looking, in a mirror?

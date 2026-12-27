@@ -39,7 +39,7 @@ def cues(W,beats,end):
     f('thund',at('g1_1','rain')-.5,-13); f('rain',at('g1_1','rain')-.7,-25)
     f('fall',at('g2','door')-.2,-20); steps(S('g3_1')+.1,6,-22,.24); f('umb',at('g3_1','umbrella')-.15,-13); f('low',at('g3_2','floor')-.1,-20); f('heart',at('g4_2','living')-.1,-21)
     f('boom',at('g5_2','isnt')-.1,-24); ck(S('g6_1')+.05,-16,'chalk2'); f('crowdrun',at('g6_1','runs')-.7,-21); cut('g6_2'); a('murmur',at('g6_2','half')-.2,-29); ck(at('g6_2','flaw')+.3,-18); a('stamp',at('g6_2','broken')-.02,-13); f('boom',at('g6_2','broken')-.02,-17)
-    cut('g7'); [ck(at('g7_1',k)-.05,-17,'chalk3') for k in('build','open','make','fix')]; ck(at('g7_2','todo')-.05,-17,'chalk3')
+    cut('g7'); [ck(at('g7_1',k,int(k=='fix'))-.05,-17,'chalk3') for k in('build','open','make','fix')]; ck(at('g7_2','todo')-.05,-17,'chalk3')
     # morning
     f('birds',S('h1_1')-.4,-22); steps(S('h1_2')-.4,5,-26,.3); ck(S('h2_1')+.15,-16,'chalk3'); f('bloom',at('h2_1','waits')-.1,-24); f('mat',at('h2_2','wipes')-.05,-13); f('mat',at('h2_2','feet')-.05,-15)
     a('murmur',S('h3_1'),-30); ck(at('h3_1','garden')-.3,-19,'chalk3'); ck(at('h3_1','bed')-.3,-19,'chalk3'); ck(at('h3_2','window')-.3,-18,'chalk3'); ck(S('h4_1')+.2,-19,'chalkl'); f('bloom',at('h4_1','kitchen')+.1,-20); ck(at('h4_2','balcony')-.6,-17,'chalk3'); f('bloom',at('h4_2','back')-.1,-15)

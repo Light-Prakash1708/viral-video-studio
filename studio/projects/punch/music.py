@@ -1,0 +1,24 @@
+# score edit: Kevin MacLeod recordings (CC BY 4.0, incompetech.com); tender, then curious, then quiet
+import subprocess,json,re,sys,numpy as np; sys.path.insert(0,'audio')
+from dsp import SR,write_wav
+P='projects/punch'; M='/root/media/musicdl/'; J=json.load(open(P+'/story/shots.json')); D=J['duration']; B={b['id']:b for b in J['shots'][0]['beats']}; W=json.load(open(P+'/timeline/words.json'))['words']
+R={}
+def rd(f):
+    if f not in R: R[f]=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',M+f+'.mp3','-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).copy()
+    return R[f]
+c=lambda s:re.sub('[^a-z0-9]','',s.lower()); fid=lambda b:b if b in B else b+'_1'; st=lambda b:B[fid(b)]['start']-.16
+def at(b,s,n=0): L=[w['start'] for w in W if c(w['word']).startswith(s) and B[fid(b)]['start']-.4<=w['start']<B[fid(b)]['end']+.05]; return L[n] if L else (print('MUS?',b,s),st(b))[1]
+def snap(x,t,w=.35):
+    m=x.mean(1); h=128; i0=max(0,int((t-w)*SR)); e=np.array([np.abs(m[i:i+h]).mean() for i in range(i0,int((t+w)*SR),h)]); k=int(np.argmax(np.diff(np.log(e+1e-3)))); return max(0,(i0+(k+1)*h)/SR-.012)
+O=np.zeros((int(D*SR)+SR,2),np.float32)
+def put(f,src,a,b,lv=1.,fi=.03,fo=.8):   # every segment is loudness-matched, so moods change but the level never jumps
+    x=rd(f); s=snap(x,src) if src>.5 else src; n=int((b-a+fo*.5)*SR); y=x[int(s*SR):int(s*SR)+n].copy()
+    if len(y)<n: print('SHORT',f,round((n-len(y))/SR,1))
+    n=len(y); q=y[np.abs(y).max(1)>.002]; r=np.sqrt((q**2).mean()); y*=.12*lv/r; t=np.arange(n)/SR; y*=(np.clip(t/fi,0,1)*np.clip((n/SR-t)/fo,0,1))[:,None]; i=max(0,int(a*SR)); m=min(n,len(O)-i); O[i:i+m]+=y[:m]
+put('Heartwarming',0,0,st('a2')+.1,1.,.3,.6); put('Sneaky Snitch',0,at('a2','ikea')-.15,st('a3'),.75,.02,.3); put('Touching Moments Two - Higher',0,st('a3'),at('a4_1','wrong')-.1,1.05,.1,.2); put('Investigations',0,at('a4_1','wrong')+1.1,st('b1')-.1,.85,.05,.5)
+put('Carefree',0,st('b1'),st('b2'),.75,.05,.4); put('Heartwarming',32,st('b2'),st('b3'),.95,.1,.4); put('Sneaky Snitch',16,st('b3'),st('b4')-.05,.8,.02,.3); put('Disquiet',0,st('b4'),st('b5'),1.,.05,.5); put('Marty Gots a Plan',1,st('b5'),st('b6'),.8,.03,.5); put('Touching Moments Four - Melody',0,st('b6'),st('c1')-.1,1.,.2,.8)
+put('Fluffing a Duck',0,st('c1'),st('c2'),.75,.02,.3); put('Sneaky Snitch',0,st('c2'),at('c2_2','only')-.05,.85,.02,.1); put('Investigations',36,st('c3'),st('d1')-.1,.9,.1,.8)
+put('Marty Gots a Plan',32,st('d1'),st('d2'),.85,.03,.4); put('Touching Moments Two - Higher',30,st('d2'),st('d3'),1.,.2,.5); put('Carefree',32,st('d3'),st('d4'),.8,.03,.4); put('Investigations',62,st('d4'),st('d5'),.85,.03,.4); put('Wholesome',0,st('d5'),st('d6'),.85,.1,.4); put('Fluffing a Duck',24,st('d6'),st('e1')-.1,.8,.02,.5)
+put('Promising Relationship',0,st('e1'),st('e2'),1.,.1,.6); put('Eternal Hope',0,st('e2'),st('f1')-.4,1.05,.4,1.4)
+put('At Rest',0,st('f1')+.2,st('f2'),1.05,.6,.8); put('Touching Moments Four - Melody',0,st('f2'),st('f3'),1.05,.2,.6); put('Disquiet',32,st('f3'),st('f4'),.8,.1,.5); put('Heartwarming',0,st('f4')+.1,D,1.,.2,2.6)
+O=O[:int(D*SR)]; O=O/np.abs(O).max()*.8; write_wav(P+'/input/music.wav',O); print('music',round(D,1))
