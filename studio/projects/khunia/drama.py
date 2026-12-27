@@ -50,7 +50,7 @@ mus('sb/Unraveling',40,s['h8']-.4,s['i4']-.6,1.0,1.6,.8); mus('sb/sb_hiraeth',2,
 # ------- places
 amb('engine',0,s['h6']+.3,-17); amb('crickets',0,s['f1'],-30); amb('drone',0,s['b1']-1,-19); amb('drone',s['c1']-2,s['h6'],-20); amb('wind',s['f1']-1.5,s['h6'],-21); amb('river',s['h6']+2.0,s['j1']-2,-21); amb('wind',s['h6']+1.4,s['j1']-3,-24); amb('birds',s['j1']-3.5,s['k1']-2.5,-25); amb('engine',s['k1']-3.2,END,-19); amb('crickets',s['k1']-3.2,END,-28)
 # ------- moments
-fx('heartbeat',.6,-15); fx('whisper',1.2,-22,-.4); fx('suck',s['a4']-2.7,-15); fx('stab',s['a4']-.1,-15); fx('heartbeat',s['a6']-1.0,-14); fx('sting',title-.05,-7); fx('boom',title,-9); fx('whisper',title+1.4,-19,.5); fx('clock',title+2.2,-24)
+fx('heartbeat',.6,-15); fx('whisper',1.2,-22,-.4); fx('suck',s['a4']-2.7,-15); fx('low',s['a4']-.1,-19); fx('heartbeat',s['a6']-1.0,-14); fx('sting',title-.05,-7); fx('boom',title,-9); fx('whisper',title+1.4,-19,.5); fx('clock',title+2.2,-24)
 fx('static',e['b3']+.05,-20); fx('low',s['b5']-.3,-19); fx('low',s['b6']-.3,-19); fx('low',s['b7']-.3,-17); fx('ghanti',e['b7']+.25,-22); fx('whisper',s['b11']-.2,-23,.5); fx('bell',e['b11']+.4,-20)
 fx('static',s['c1']-3.4,-19); fx('suck',s['c1']-2.6,-17); fx('low',s['c1']-.2,-17); fx('rev',s['c2']-.4,-21); fx('suck',e['c3']-.1,-14,-.5); fx('heartbeat',e['c3']+2.3,-15); fx('bowed',s['c4']-.8,-22); fx('stab',e['c4']+.05,-20)
 fx('clock',s['d1']-2.8,-20); fx('low',s['d1']-1.0,-18); fx('tick',s['d3']+1.0,-12); fx('tick',s['d3']+3.6,-12); fx('riser',s['d4']-3.7,-15); fx('sting',s['d4']-.25,-12); fx('heartfast',s['d4']-.1,-18); fx('rev',e['d5']+.1,-19)
@@ -61,6 +61,9 @@ fx('rail',s['h1']-3.4,-20,-.5); fx('creak',s['h1']-1.6,-19); fx('rail',s['h3']-1
 fx('low',e['i4']+.6,-17); fx('suck',s['i5']-2.5,-16); fx('boom',e['i5']+.15,-13); fx('creak',s['i6']-2.2,-18); fx('step',s['i6']-1.2,-17); fx('step',s['i6']-.6,-18); fx('shawl',e['i6']+.3,-19); fx('green',e['i6']+1.2,-15); fx('rail',e['i6']+1.6,-20); fx('rev',e['i6']+2.2,-20)
 fx('ring',s['j1']-2.5,-15); fx('low',e['j3']+.4,-17); fx('bowed',s['j4']-.6,-22); fx('stab',e['j4']+.25,-18); fx('green',e['j5']+.1,-20); fx('static',s['k1']-3.0,-19); fx('whisper',s['k1']-2.0,-21); fx('sting',e['k1']+.3,-6); fx('boom',e['k1']+.35,-8)
 fx('low',s['c3']+1.45,-17); fx('suck',s['c3']+.6,-21); fx('cloth',e['f8']+.45,-15); fx('low',e['f8']+.1,-18); fx('step',s['j5']-1.0,-26)
+# the broken bridge: stones, the fall, the river closing over the car
+fx('stonerun',s['h6']+2.2,-15,.35); fx('stone0',s['h6']+3.1,-14,.4); fx('stone1',s['h7']-1.2,-17,.2); fx('creak',s['h7']-1.0,-20,.5); fx('stonerun',s['h7']+1.6,-17); fx('stone2',s['h7']+2.4,-20); fx('stone0',s['h7']+3.0,-23)
+fx('rev',e['i5']-1.9,-15); fx('screech',e['i5']-1.25,-19); fx('splashbig',e['i5']+.12,-11); amb('water',e['i5']+.3,s['i6']-.9,-17); fx('low',e['i5']+1.3,-14); fx('whisper',e['i5']+1.4,-19)
 # ------- mix: score and effects step back whenever somebody speaks
 m=np.abs(V).max(1); k=int(.02*S); env=np.sqrt(np.convolve(m**2,np.ones(k)/k,'same'))[::480]; g=np.ones(len(env)); y=0.
 for i,v in enumerate(env): z=min(1,v/.03); y=y+(z-y)*(.4 if z>y else .035); g[i]=y
