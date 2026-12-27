@@ -1,0 +1,6 @@
+// cover: the twenty-rupee house
+import * as Z from './h.js'; import { P3, stage } from './a.js';
+const { E, W, H, R, K, L, Cam3, ARJ, MEE, chalk, ct, glow, vig, person, T, sin, chalkStick, pw } = Z;
+export const thumb = (g) => { const t = 3.2, cam = new Cam3({ x: .95, y: 4.7, z: -4.2, pitch: .46, f: 1080 }); R.roof(g, cam, 'rain', t, { moon: 0 }); g.fillStyle = 'rgba(6,8,34,.34)'; g.fillRect(0, 0, W, H); const f = c => R.house(c, cam, t, { k: 1 }); R.bloom(g, f, 1.5); R.bloom(g, f, .9); chalk(g, f); chalk(g, f); { const q = cam.p([1.6, 0, 1.6]); glow(g, q[0], q[1], 640, '#ffd9a0', .5); } vig(g, .5);
+  R.light('dusk'); L.amb = [1.04, 1.02, 1]; g.save(); g.translate(1270, 1010); g.scale(4.1, 4.1); person(g, t, ARJ, { nolan: 1, f: .3, look: [.9, .2], m: 'smile', e: 'soft', wor: .8 }); g.restore(); L.s = -1; g.save(); g.translate(1560, 1024); g.scale(4.1, 4.1); person(g, t, MEE, { f: -.3, look: [-.8, .1], m: 'smile', e: 'soft', wor: .6, hands: [[-26, -118], null], hold: [chalkStick, 0] }); g.restore(); L.s = 1;
+  g.save(); g.textAlign = 'left'; const big = (s, x, y, size, col) => { g.font = `700 ${size}px Kalam`; g.lineJoin = 'round'; g.strokeStyle = '#0d0a22'; g.lineWidth = size * .2; g.strokeText(s, x, y); g.fillStyle = col; g.fillText(s, x, y); }; big('₹20', 60, 330, 350, '#ffd84a'); big('HOUSE', 66, 520, 196, '#ffffff'); g.restore(); };

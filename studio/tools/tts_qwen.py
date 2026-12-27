@@ -18,12 +18,15 @@ for i,(k,t) in enumerate(L):
     if m is None: m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",device_map="cpu",dtype=getattr(torch,os.environ.get('DT','float32')))
     s=t
     for a,b in SAY.items(): s=s.replace(a,b)
-    torch.manual_seed(100+i+31*A.get('take',{}).get(k,0)); T=time.time(); n=int(os.environ.get('N','3')); ws,sr=m.generate_custom_voice(text=[s]*n,speaker=[SPK]*n,language=["English"]*n,instruct=[ins]*n)
-    best=None
-    for j,w in enumerate(ws):
-        w=np.asarray(w,np.float32); e=np.abs(w); ix=np.where(e>.012)[0]; w=w[max(0,ix[0]-int(.04*sr)):min(len(w),ix[-1]+int(.12*sr))]; sf.write(f+'.t.wav',w,sr)
-        seg,_=W.transcribe(f+'.t.wav',language='en',word_timestamps=True); q=[x for g in seg for x in g.words]; hyp=fix(' '.join(x.word for x in q)); r=difflib.SequenceMatcher(None,nz(t).split(),nz(hyp).split()).ratio(); c=float(np.mean([x.probability for x in q])) if q else 0
-        wps=len(t.split())/(len(w)/sr); tgt=A.get('pace',2.9); gaps=max([0]+[b.start-a.end for a,b in zip(q,q[1:])]); sc=r+.3*c-.12*abs(wps-tgt)-max(0,gaps-.75)*.5; sf.write(f'{P}/vo/{k}.take{j}.wav',w,sr)
-        if best is None or sc>best[0]: best=(sc,j,w,hyp,round(r,2),round(c,2),round(wps,2),round(gaps,2))
+    best=None; base_j=0
+    for att in range(int(os.environ.get('RETRY','1'))):
+        torch.manual_seed(100+i+977*att+31*A.get('take',{}).get(k,0)); T=time.time(); n=int(os.environ.get('N','3')); ws,sr=m.generate_custom_voice(text=[s]*n,speaker=[SPK]*n,language=["English"]*n,instruct=[ins]*n)
+        for j,w in enumerate(ws,base_j):
+            w=np.asarray(w,np.float32); e=np.abs(w); ix=np.where(e>.012)[0]; w=w[max(0,ix[0]-int(.04*sr)):min(len(w),ix[-1]+int(.12*sr))]; sf.write(f+'.t.wav',w,sr)
+            seg,_=W.transcribe(f+'.t.wav',language='en',word_timestamps=True); q=[x for g in seg for x in g.words]; hyp=fix(' '.join(x.word for x in q)); r=difflib.SequenceMatcher(None,nz(t).split(),nz(hyp).split()).ratio(); c=float(np.mean([x.probability for x in q])) if q else 0
+            wps=len(t.split())/(len(w)/sr); tgt=A.get('pace',2.9); gaps=max([0]+[b.start-a.end for a,b in zip(q,q[1:])]); sc=r+.3*c-.12*abs(wps-tgt)-max(0,gaps-.75)*.5; sf.write(f'{P}/vo/{k}.take{j}.wav',w,sr)
+            if best is None or sc>best[0]: best=(sc,j,w,hyp,round(r,2),round(c,2),round(wps,2),round(gaps,2))
+        base_j+=n
+        if best[4]>=.96 and best[7]<=1.05 and abs(best[6]-A.get('pace',2.9))<=.75: break
     sf.write(f,best[2],sr); json.dump(dict(h=h,score=best[4],conf=best[5],dur=round(len(best[2])/sr,2),wps=best[6],hyp=best[3],take=best[1]),open(f+'.json','w')); os.remove(f+'.t.wav'); print(k,'take',best[1],'dur',round(len(best[2])/sr,2),'match',best[4],'conf',best[5],'wps',best[6],'gap',best[7],round(time.time()-T),'s',flush=True)
 print('DONE',flush=True)

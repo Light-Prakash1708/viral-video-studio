@@ -1,0 +1,52 @@
+a1 | .60 | x || On the roof of a rented building, a couple is building a house. | Two bedrooms. One kitchen. A balcony, for her plants.
+a2 | .55 | x || It cost them twenty rupees. | Because it's made of chalk.
+a3 | .45 | x || This is Meera. This is Arjun. | And every night, after work, they come up here, and walk through a home that doesn't exist.
+a4 | .70 | x || He always wipes his feet at the door. | There is no door.
+a5 | .90 | x || This is the story of that house, and why it keeps getting smaller. | And what happens to a generation, when home becomes something you can only draw.
+b1 | .40 | x || Nobody ever handed Meera and Arjun a rulebook. But they both knew the rules. | Study hard. Get a job. Save. Buy a house.
+b2 | .40 | x || Their parents sang it to them like a lullaby. Psychologists have a name for it. A money script. | A belief about money so old, you don't remember learning it.
+b3 | .40 | x || So they followed it. Together, they earn one lakh rupees a month. After the rent, the food, and the money they send home, | they save twenty thousand. Every single month.
+b4 | .40 | x || And in the summer of twenty twenty-three, they find it. A thousand square feet. Two bedrooms. Sixty lakh rupees. | The down payment is twelve lakh.
+b5 | .85 | x || Meera does the maths on the back of a wedding card. | We can do this, she says.
+c1 | .40 | x || Two years later, they have saved four lakh, eighty thousand rupees. | They have never been so proud of a number.
+c2 | .45 | x || So they go back to see the flat. | And the flat has moved.
+c3 | .40 | x || Not down the road. Up. In two years, average prices in India's seven biggest cities jumped by about fifty percent. | The same flat is now ninety lakh.
+c4 | .45 | x || Think about that. Thirty lakh, in twenty-four months. The house was earning one lakh, twenty-five thousand a month. | More than the two of them put together. | And the house never once had to catch the train to work.
+c5 | .40 | x || And the down payment? It isn't twelve lakh anymore. It's eighteen. | They saved almost five. The door moved by six.
+c6 | .55 | x || They ran for two years. | And they ended up further away than when they started.
+c7 | .90 | x || That night, on the roof, Meera picks up a wet cloth. | And wipes away the balcony.
+d1 | .40 | x || What Meera can't see, is that there are roofs like this all over the country. | In Mumbai, the loan on an average home would now eat seventy percent of a household's income. Around Delhi, sixty-nine. Five years ago, it was forty-two.
+d2 | .40 | x || And the smaller homes are disappearing. In twenty nineteen, four in every ten new homes in the big cities were affordable ones. | By twenty twenty-five, it was barely one in ten. Land got costly, so builders built for the people who could pay.
+d3 | .45 | x || Ask people who rent in India if they'll ever be able to buy a home, and one in two says, never. | In America, the typical first-time buyer is now forty years old. And about six in ten of Gen Z think they'll never be one.
+d4 | .85 | x || A whole generation, standing on the roof, | holding a piece of chalk.
+e1 | .45 | x || And there's one cost that never shows up in the price. | What it does to your head.
+e2 | .40 | x || In Tamil Nadu, researchers tested the same sugarcane farmers twice. Before the harvest, when money was tight. And after, when it wasn't. | Same farmers. But before the harvest, they did worse on thinking tests.
+e3 | .50 | x || They weren't less clever. Their minds were full. | Scarcity turns your mind into a tunnel. You see today, very clearly. And tomorrow goes dark.
+e4 | .45 | x || So one evening, Arjun buys a four hundred rupee coffee. Then another. Careless? | Look at it from inside the tunnel. When the door is eighteen lakh away, skipping a coffee doesn't feel like saving. It just feels like losing twice.
+e5 | .45 | x || Then he downloads a trading app. Because if slow and steady can't reach the door, maybe one lucky jump can. | In nine days, he loses what took them three months to save.
+e6 | .45 | x || And then, the phone. A friend from college, holding up a set of keys. New home. Blessed. | The photo doesn't mention his father paid for it.
+e7 | .45 | x || Researchers in America found the same pattern. When renters give up on ever owning a home, they spend more, they try less at work, and they take bigger risks. | Not because they're lazy. Because hope was the thing holding the plan together.
+e8 | .50 | x || People have started calling it financial nihilism. | But look closely, and it isn't an attitude. It's grief. For a future you were promised, and quietly stopped expecting.
+e9 | .60 | x || They fight that night. About the app. About the coffee. | It was never about the coffee.
+e10 | 1.10 | x || Meera wipes away the second bedroom. | She doesn't say who that room was for.
+f1 | .45 | x || From up here, you can see the other side of the road. The tin roofs. The blue tarpaulin. | The people who build the towers, and can't afford one room inside them.
+f2 | .50 | x || An auto driver named Shah Alam told Al Jazeera, he had lived in Delhi for forty years, worked hard his entire life, and could never afford a better house. | He said he'd seen his home burn down. Eight times.
+f3 | .50 | x || One study put India's urban housing shortage at twenty-nine million homes. Nearly all of it, among the people who earn the least. | And at the last census, eleven million homes in our cities stood empty. Often because an owner would rather lock a flat, than trust the rules enough to rent it.
+f4 | .70 | x || Homes without people. | And people without homes. | Sometimes, on the same street.
+f5 | .85 | x || To be fair, India has built. More than one crore homes, under the government's housing scheme. Ask any family holding one of those keys what it means. | But the line is still longer than the keys.
+f6 | .60 | x || And even if you win the race, look out of the window. In Gurugram, one penthouse sold for a hundred and ninety crore rupees. | And every winter, it stands in the same smog as everybody else.
+f7 | .45 | x || The writer Manu Joseph joked that the good thing about Gurgaon's winter smog, is that you can't see Gurgaon. | Because a house ends at the front door. But a home doesn't. It's the footpath outside. The park. The air.
+g1 | .45 | x || Then comes July. And the rain. | And the chalk house does what chalk does.
+g2 | .55 | x || First the kitchen goes. Then the walls. Then the door, where he always wiped his feet.
+g3 | .60 | x || Arjun runs up the stairs with an umbrella. | He doesn't hold it over himself. He holds it over the floor.
+g4 | .55 | x || And Meera starts to laugh. Then to cry. Then both. | And they stand there, soaked, in the exact spot where their living room used to be.
+g5 | .55 | x || And for the first time, she says it out loud. | It isn't us. Is it?
+g6 | .50 | x || No. It isn't. You can't save your way to a house that runs faster than you. | When one couple can't afford a home, that's a budget problem. When half a generation can't, that's not a character flaw. That's a broken design.
+g7 | .95 | x || And broken designs can be fixed. Build more small homes. Open the locked ones. Make renting safe enough to be a life, and not a waiting room. Fix the street outside the gate. | None of that is a dream. It's a to-do list.
+h1 | .50 | x || The next morning, the roof is clean. | And there's a little girl from the second floor, with a box of chalk.
+h2 | .60 | x || She draws a door. Then she looks up at Arjun. And waits. | So he wipes his feet.
+h3 | .45 | x || By evening, the whole building is up there. An old couple draws a garden. The watchman draws a bed that's finally long enough. | Somebody draws a window, just to look out of it.
+h4 | .60 | x || Meera draws last. Two bedrooms. One kitchen. | And this time, she puts the balcony back.
+h5 | .65 | x || Because a house is walls. | But a home, is whoever you'd hold the umbrella for.
+h6 | .70 | x || India was never short of dreams. | It's short of doors.
+h7 | .80 | x || So until somebody builds them, | pass the chalk.
