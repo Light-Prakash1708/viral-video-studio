@@ -1,0 +1,69 @@
+# THE DEAD MAN'S SIGNAL (English). id | speaker | how it is said || line
+# old = Banerjee at seventy, telling it on a platform at night; young = Banerjee at twenty-four; bahadur; orderly; shawl; new = the new guard; master = station master
+## 0
+a1 | old | low, inviting || Imagine a train. The last one of the night. Now imagine that it is leaving without you.
+a2 | young | shouting, running || Stop! Stop the train!
+a3 | old | quiet || You are alone. The forest is full of bears, and bandits. And something that has been walking behind you for ten minutes.
+a4 | old | precise || A train cannot move until the guard shows a green lamp. I was the guard. The lamp was in my hand. It was not lit.
+a5 | old | slowly || So I looked up at the last cabin. | And somebody was standing there. | Waving. Green.
+## 1
+b1 | old | amused at himself || Six hours earlier, I was a very modern young man. I had come from Calcutta with two shirts, one umbrella, and no superstitions.
+b2 | old | dry || The station was a tin roof, a bell, and a forest that did not want us there.
+b3 | old | fond || Our guard was Bahadur. Thirty years on the line. He spoke perhaps ten words a day. And he always kept one cigarette behind his ear. He never lit it.
+b4 | young | curious || Why don't you smoke it?
+b5 | bahadur | calm || After duty, Sahib.
+b6 | old | || And every night, before he lifted his lamp, he said the same thing.
+b7 | bahadur | like a prayer || The train does not move, until I say so.
+## 2
+c1 | old | darker || That week, the fever came for him. The third time.
+c2 | orderly | out of breath || Master Babu! Bahadur is gone.
+c3 | old | gentle || We covered him with a white sheet. He would go home on the morning train.
+c4 | old | flat || But the eight o'clock goods does not wait for anyone. So I took his rifle. I took his lamp. And I took his seat.
+c5 | old | a small regret || I did not take the cigarette. It was still behind his ear. I remember thinking, somebody should have lit it.
+## 3
+d1 | old | hushed || Do you know what a forest sounds like, from the last cabin of a slow train? | It breathes.
+d2 | old | drowsy || I counted the wheels to stay awake. I got to four hundred.
+d3 | old | after a long silence || It was the silence that woke me. | The train had stopped.
+## 4
+e1 | old | reasoning || Bandits, I thought. But nobody was shouting. A bear? Nothing was growling. The engine, then. The old monster had choked again.
+e2 | old | || So I did the one thing Bahadur had told me never to do. | I climbed down.
+e3 | old | counting with the steps || Forty wagons to the engine. One. Two. Three.
+e4 | old | charmed || There were fireflies in the trees. Thousands of them. On, and off. On, and off. All together.
+e5 | old | very quiet || Except two. | Two of them did not blink.
+e6 | old | || I walked faster. | So did they.
+e7 | old | || I stopped. | They stopped.
+e8 | old | tightening || I was at the twentieth wagon. The exact middle. As far as you can be from anybody. And the whistle blew.
+## 5
+f1 | young | panic || No. No, no, no. Stop!
+f2 | old | fast || I ran. And behind me, the grass was running too.
+f3 | old | || The last cabin came level. And a hand came out of the dark, and took my wrist.
+f4 | old | wonder || It was cold. Not cold like a winter hand. Cold like a key.
+f5 | old | || It pulled me up as if I were a child. | And on the rails, exactly where I had been, a tiger stepped out, and looked at me, and sat down.
+f6 | old | || I turned to thank the man. He had his back to me. He was hanging the lamp on its hook, the way he always did.
+f7 | bahadur | very close, dry || The train does not move, until I say so.
+f8 | old | || Then there was only the lamp. Swinging. | And it was still warm.
+## 6
+g1 | old | || They told me I had had a shock. And when I got back, he was lying there, under his sheet, exactly as we had left him.
+g2 | old | || Except that his boots were wet. | And there was grass on them.
+g3 | old | almost a smile || And the cigarette was gone.
+## 7
+h1 | old | || Forty years passed. I became an inspector. I stopped telling the story. And then one winter I missed my train, and took the last one out of Howrah. On Bhoot Chaturdashi. The darkest night of the year.
+h2 | old | || By Singur, there were only two of us. Me. And a man wrapped to the eyes in a shawl.
+h3 | old | wry || I talk when I am frightened. So I talked. Cold night, I said. | Nothing.
+h4 | old | || I offered him a cigarette. He took it. He did not light it. | I should have noticed that.
+h5 | old | || I asked him, aren't you afraid, travelling alone tonight? They say the dead come home.
+h6 | shawl | a slow chuckle || Afraid? Of ghosts? | No, Sahib.
+h7 | old | chilled || Nobody had called me Sahib in forty years.
+h8 | shawl | very close || I am on duty.
+h9 | old | || And the shawl folded down onto the seat. Like a tent, when you take away the pole. | There was nobody in it.
+## 8
+i1 | old | || The train stopped. I leaned out of the window. Far down the line, in the middle of the track, there was a lamp. Swinging. | Red.
+i2 | old | || The rail ahead was broken. Clean through. There were nineteen people on that train. | All nineteen went home.
+## 9
+j1 | old | present, warm || So. You are the new guard. I have only one rule for you.
+j2 | old | || If you are ever on the last train, and you feel somebody standing behind you, do not be afraid. | Make a little room for him.
+j3 | old | || And if he waves. | Wave back.
+j4 | master | calling from far away || Who are you talking to?
+j5 | new | || The old inspector, sir. Banerjee Sahib.
+j6 | master | long pause || Son. There is nobody on that bench.
+# last picture: the empty bench, two cigarettes side by side, both lit. far down the line, a green lamp.
