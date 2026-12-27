@@ -1,0 +1,22 @@
+{
+ "base": "Charismatic motivational speaker being brutally honest with a friend, close to the microphone, strong rhythm, dry humour, punchy emphasis on key words.",
+ "pace": 2.8,
+ "say": {
+  "a.m.": "A M"
+ },
+ "r1": "Fake cheerful, sarcastic, then flat and dry on 'and last year'.",
+ "r2": "Fast, teasing comic list, dry relish on 'personally murder'.",
+ "r3": "Deadpan joke, dry.",
+ "r4": "Drops the joke. Quieter, serious, honest.",
+ "r5": "Imitates an excuse casually, then tired resignation.",
+ "r6": "Firm 'No.' Then low, honest and slow. Heavy.",
+ "r7": "Fresh energy, decisive, leaning in.",
+ "r8": "Confident and crisp, small smile on 'embarrassing'.",
+ "r9": "Practical and funny, contrast the smoothie person with the sick person.",
+ "r10": "Reassuring, then very firm on 'never miss two'.",
+ "r11": "Rising intensity, inspiring, conviction building to the last words.",
+ "r12": "Direct challenge, then a playful warning.",
+ "take": {
+  "r2": 1
+ }
+}

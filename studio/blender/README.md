@@ -9,6 +9,11 @@ Used by `studio/projects/speedcam2`: Blender renders the world, three.js draws t
 
 Files: `lib.py` shapes and materials, `town.py` street, school, traffic light and speed camera, `cast.py` eleven characters with expressions and poses, `realcar.py` cars and drivers, `film.py` every scene timed to the voice.
 
+## Mumbai yellow-paint Short and the promise reel
+- `mtown.py` (tracks, talking train, chawls, platform), `cast_m.py` (Raj and friends), `film_m.py` (every beat timed to the voice), `runm.py OUT PCT SPP SHARD SHARDS STEP THREADS` renders and resumes. Then `render.mjs --project projects/mumbai` adds Theory Mode, labels and captions.
+- `party.py` renders the foil-balloon opening of `projects/promise`; the rest of that reel is kinetic type in `scenes/shots/film.js`.
+- Narration: `tools/tts_qwen.py PROJECT SPEAKER` (Qwen3-TTS, Apache-2.0, runs locally) with per-line acting notes in `acting.json`; `tools/tempo.py` adjusts pace.
+
 ## Car model credits (CC BY 4.0, credit required in the video description)
 - "Dodge Challenger 1970" by temp0.crazy: https://sketchfab.com/3d-models/915d29c2e6af4ef8a48a93337835f3c8
 - "Beetle/Fusca (Version 1)" by soujagah: https://sketchfab.com/3d-models/cb6e82e73386448fb3b4e2dd25255a5e

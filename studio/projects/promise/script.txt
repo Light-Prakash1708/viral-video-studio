@@ -1,0 +1,12 @@
+r1 | .3 | x || Next year is going to be your year. | Just like this year was. And last year.
+r2 | .22 | x || You'll buy the planner. The giant water bottle. | And set a five a.m. alarm, that you will personally murder.
+r3 | .35 | x || By March, the gym still has your money. | It just doesn't have you.
+r4 | .3 | x || But here's the part that actually hurts. | Every goal you drop, you trust yourself a little less.
+r5 | .25 | x || The first time, you say, it was a bad year. | The fifth time, you say, I'm just being realistic.
+r6 | .4 | x || No. You're not realistic. | You're tired of breaking promises to yourself.
+r7 | .3 | x || So this year, no list. Just three things.
+r8 | .28 | x || One. Make one promise. | So small, it's embarrassing.
+r9 | .28 | x || Two. Plan for your worst day. | Not the you with a smoothie. The you with a cold, and forty unread emails.
+r10 | .3 | x || Three. You're going to miss a day. Everyone does. | Just never miss two.
+r11 | .35 | x || Because you don't need a new year. You need proof. | Proof that when you say it, you do it.
+r12 | .3 | x || So, what's the one promise? | And don't say, starting Monday.

@@ -1,0 +1,13 @@
+m1 | .22 | x || This train is lying to Raj.
+m2 | .3 | x || It's doing sixty miles an hour. | To Raj, it looks like it's out for a walk.
+m3 | .25 | x || And no, Raj isn't stupid. Well, not only stupid. | Your brain does this too.
+m4 | .3 | x || Big things look slower than they really are. | Same speed, but your brain swears the taxi is winning.
+m5 | .4 | x || In Mumbai, that little glitch was deadly. | Around ten people a day, died crossing the tracks.
+m6 | .28 | x || They tried warning signs. Raj was too late to read them. | They tried fines. Raj paid, and was even later.
+m7 | .3 | x || So one team tried something so cheap, it sounds like a joke. | Yellow paint.
+m8 | .22 | x || See, on plain track, your eyes have nothing to measure. | But paint some stripes, and the train starts eating them.
+m9 | .3 | x || One. Two. Three. | And Raj's brain finally goes, oh. Oh no.
+m10 | .28 | x || They swapped one long, boring horn, for two short, rude ones. | And put up a poster, of the exact face you'd make.
+m11 | .4 | x || At one station, deaths fell from forty in a year, to ten.
+m12 | .28 | x || No giant wall. No robots. | Just a bucket of paint, that's better at maths than Raj.
+m13 | .2 | x || Raj takes the bridge now. | He's still late. But he's alive to be late.

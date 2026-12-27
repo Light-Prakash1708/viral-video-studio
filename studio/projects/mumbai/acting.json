@@ -1,0 +1,20 @@
+{
+ "base": "Witty storyteller telling a friend a wild true story, a smile in his voice, quick natural conversational rhythm, deadpan comic timing, lively pitch.",
+ "pace": 2.9,
+ "say": {
+  "Raj": "Rahj"
+ },
+ "m1": "Hushed, conspiratorial, like sharing a secret.",
+ "m2": "Excited on the first sentence, then amused and mocking on the second.",
+ "m3": "Defensive, then dry and cheeky on 'not only stupid'.",
+ "m4": "Curious and playful, a little race-commentator energy at the end.",
+ "m5": "Serious now. Slow, quiet, respectful, no smile at all.",
+ "m6": "Deadpan, fast, comic list, dry punchline on 'even later'.",
+ "m7": "Building curiosity, then a proud, simple reveal on 'Yellow paint'.",
+ "m8": "Clear, bright and explaining, then gleeful on 'eating them'.",
+ "m9": "Count with rising excitement, then a slow, dawning, horrified realisation on 'oh. Oh no.'",
+ "m10": "Cheeky and amused, dry emphasis on 'rude'.",
+ "m11": "Calm, sincere and quietly amazed, slow.",
+ "m12": "Dismissive list, then a teasing punchline about Raj.",
+ "m13": "Warm and fond, a gentle smile, soft landing on the last sentence."
+}

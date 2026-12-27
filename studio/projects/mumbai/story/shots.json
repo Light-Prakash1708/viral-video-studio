@@ -1,0 +1,891 @@
+{
+ "duration": 69.71,
+ "sfx": [
+  {
+   "name": "sfx/amb.wav",
+   "t": 0,
+   "gain": -27
+  },
+  {
+   "name": "sfx/train_far.wav",
+   "t": 0,
+   "gain": -13
+  },
+  {
+   "name": "sfx/whistle.wav",
+   "t": 0.02,
+   "gain": -13
+  },
+  {
+   "name": "footstep",
+   "t": 0.18,
+   "gain": -20
+  },
+  {
+   "name": "footstep",
+   "t": 0.59,
+   "gain": -20
+  },
+  {
+   "name": "footstep",
+   "t": 1.0,
+   "gain": -20
+  },
+  {
+   "name": "footstep",
+   "t": 1.41,
+   "gain": -20
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 0.81,
+   "gain": -17
+  },
+  {
+   "name": "pop",
+   "t": 0.83,
+   "gain": -16
+  },
+  {
+   "name": "whoosh",
+   "t": 2.031,
+   "gain": -13
+  },
+  {
+   "name": "sfx/train_run.wav",
+   "t": 2.151,
+   "gain": -8
+  },
+  {
+   "name": "ding",
+   "t": 2.591,
+   "gain": -19
+  },
+  {
+   "name": "sfx/whistle2.wav",
+   "t": 4.181,
+   "gain": -11
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 4.251,
+   "gain": -10
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 4.851,
+   "gain": -10
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 5.451,
+   "gain": -10
+  },
+  {
+   "name": "sfx/slurp.wav",
+   "t": 4.431,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 6.43,
+   "gain": -17
+  },
+  {
+   "name": "sfx/pour.wav",
+   "t": 9.07,
+   "gain": -9
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 9.85,
+   "gain": -18
+  },
+  {
+   "name": "sfx/uhoh.wav",
+   "t": 9.68,
+   "gain": -15
+  },
+  {
+   "name": "whoosh",
+   "t": 9.91,
+   "gain": -18
+  },
+  {
+   "name": "pop",
+   "t": 10.13,
+   "gain": -15
+  },
+  {
+   "name": "whoosh",
+   "t": 11.437,
+   "gain": -14
+  },
+  {
+   "name": "sfx/train_run.wav",
+   "t": 11.557,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "t": 11.977,
+   "gain": -16
+  },
+  {
+   "name": "sfx/train_run.wav",
+   "t": 13.817,
+   "gain": -15
+  },
+  {
+   "name": "tick",
+   "t": 13.937,
+   "gain": -14
+  },
+  {
+   "name": "tick",
+   "t": 14.137,
+   "gain": -14
+  },
+  {
+   "name": "cheer",
+   "t": 15.457,
+   "gain": -17
+  },
+  {
+   "name": "sfx/sleepy.wav",
+   "t": 16.297,
+   "gain": -19
+  },
+  {
+   "name": "sfx/train_pass.wav",
+   "t": 17.284,
+   "gain": -13
+  },
+  {
+   "name": "sfx/train_far.wav",
+   "t": 17.784,
+   "gain": -13
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.204,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.334,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.464,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.594,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.724,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.854,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 20.984,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 21.114,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 21.244,
+   "gain": -25
+  },
+  {
+   "name": "sfx/diya.wav",
+   "t": 21.374,
+   "gain": -25
+  },
+  {
+   "name": "sfx/crickets.wav",
+   "t": 20.384,
+   "gain": -24
+  },
+  {
+   "name": "sfx/heart.wav",
+   "t": 22.439,
+   "gain": -17
+  },
+  {
+   "name": "whoosh",
+   "t": 23.439,
+   "gain": -15
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 23.639,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 23.839,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 24.039,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 24.239,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 24.439,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 24.639,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 24.839,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 25.039,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 25.239,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 25.439,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 25.639,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 25.839,
+   "gain": -13
+  },
+  {
+   "name": "boing",
+   "t": 25.519,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 26.159,
+   "gain": -15
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 26.429,
+   "gain": -17
+  },
+  {
+   "name": "swish",
+   "t": 26.929,
+   "gain": -13
+  },
+  {
+   "name": "paper",
+   "t": 27.479,
+   "gain": -9
+  },
+  {
+   "name": "coins",
+   "t": 28.859,
+   "gain": -13
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 29.299,
+   "gain": -16
+  },
+  {
+   "name": "sfx/skid.wav",
+   "t": 30.179,
+   "gain": -15
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 30.269,
+   "gain": -14
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 30.409,
+   "gain": -14
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 30.549,
+   "gain": -14
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 30.689,
+   "gain": -14
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 30.829,
+   "gain": -14
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 31.022,
+   "gain": -18
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 31.172,
+   "gain": -18
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 31.322,
+   "gain": -18
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 34.062,
+   "gain": -14
+  },
+  {
+   "name": "riser",
+   "t": 34.112,
+   "gain": -22
+  },
+  {
+   "name": "sfx/bucket.wav",
+   "t": 34.732,
+   "gain": -6
+  },
+  {
+   "name": "splash",
+   "t": 34.752,
+   "gain": -9
+  },
+  {
+   "name": "shimmer",
+   "t": 34.932,
+   "gain": -17
+  },
+  {
+   "name": "sfx/theory.wav",
+   "t": 35.497,
+   "gain": -6
+  },
+  {
+   "name": "blip",
+   "t": 37.817,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "t": 38.977,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 39.107,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 39.237,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 39.367,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 39.497,
+   "gain": -13
+  },
+  {
+   "name": "ding",
+   "t": 39.557,
+   "gain": -17
+  },
+  {
+   "name": "sfx/train_run.wav",
+   "t": 40.377,
+   "gain": -15
+  },
+  {
+   "name": "sfx/chomp.wav",
+   "t": 40.927,
+   "gain": -13
+  },
+  {
+   "name": "sfx/chomp.wav",
+   "t": 41.167,
+   "gain": -13
+  },
+  {
+   "name": "sfx/chomp.wav",
+   "t": 41.407,
+   "gain": -13
+  },
+  {
+   "name": "sfx/train_run.wav",
+   "t": 41.59,
+   "gain": -13
+  },
+  {
+   "name": "sfx/chomp.wav",
+   "t": 41.91,
+   "gain": -5
+  },
+  {
+   "name": "sfx/chomp.wav",
+   "t": 42.43,
+   "gain": -5
+  },
+  {
+   "name": "sfx/chomp.wav",
+   "t": 43.45,
+   "gain": -5
+  },
+  {
+   "name": "sfx/gulp.wav",
+   "t": 43.77,
+   "gain": -9
+  },
+  {
+   "name": "sfx/squeak.wav",
+   "t": 44.31,
+   "gain": -19
+  },
+  {
+   "name": "sfx/heart.wav",
+   "t": 45.83,
+   "gain": -12
+  },
+  {
+   "name": "sfx/heart.wav",
+   "t": 46.04,
+   "gain": -10
+  },
+  {
+   "name": "riser",
+   "t": 45.55,
+   "gain": -17
+  },
+  {
+   "name": "sfx/train_pass.wav",
+   "t": 46.19,
+   "gain": -5
+  },
+  {
+   "name": "whoosh",
+   "t": 46.63,
+   "gain": -9
+  },
+  {
+   "name": "sfx/horn_short.wav",
+   "t": 46.67,
+   "gain": -13
+  },
+  {
+   "name": "sfx/horn_long.wav",
+   "t": 48.419,
+   "gain": -11
+  },
+  {
+   "name": "sfx/horn_short.wav",
+   "t": 50.469,
+   "gain": -6
+  },
+  {
+   "name": "sfx/horn_short.wav",
+   "t": 50.809,
+   "gain": -5
+  },
+  {
+   "name": "boing",
+   "t": 50.489,
+   "gain": -17
+  },
+  {
+   "name": "boing",
+   "t": 50.829,
+   "gain": -16
+  },
+  {
+   "name": "swish",
+   "t": 51.179,
+   "gain": -16
+  },
+  {
+   "name": "gasp",
+   "t": 53.369,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 53.389,
+   "gain": -15
+  },
+  {
+   "name": "shimmer",
+   "t": 54.828,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 57.708,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 57.783,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 57.858,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 57.933,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 58.008,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 58.083,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 58.158,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 58.233,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 58.308,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 58.383,
+   "gain": -17
+  },
+  {
+   "name": "ding",
+   "t": 58.508,
+   "gain": -12
+  },
+  {
+   "name": "shimmer",
+   "t": 58.608,
+   "gain": -16
+  },
+  {
+   "name": "sfx/wallthud.wav",
+   "t": 59.502,
+   "gain": -6
+  },
+  {
+   "name": "swish",
+   "t": 59.882,
+   "gain": -14
+  },
+  {
+   "name": "sfx/curious.wav",
+   "t": 60.182,
+   "gain": -13
+  },
+  {
+   "name": "sfx/sleepy.wav",
+   "t": 60.672,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 61.102,
+   "gain": -16
+  },
+  {
+   "name": "sfx/bucket.wav",
+   "t": 61.232,
+   "gain": -19
+  },
+  {
+   "name": "buzz",
+   "t": 62.552,
+   "gain": -17
+  },
+  {
+   "name": "swish",
+   "t": 62.552,
+   "gain": -14
+  },
+  {
+   "name": "ding",
+   "t": 62.882,
+   "gain": -14
+  },
+  {
+   "name": "whoosh",
+   "t": 64.179,
+   "gain": -17
+  },
+  {
+   "name": "footstep",
+   "t": 64.379,
+   "gain": -16
+  },
+  {
+   "name": "footstep",
+   "t": 64.789,
+   "gain": -16
+  },
+  {
+   "name": "footstep",
+   "t": 65.199,
+   "gain": -16
+  },
+  {
+   "name": "footstep",
+   "t": 65.609,
+   "gain": -16
+  },
+  {
+   "name": "sfx/train_run.wav",
+   "t": 64.279,
+   "gain": -15
+  },
+  {
+   "name": "sfx/happy.wav",
+   "t": 64.979,
+   "gain": -18
+  },
+  {
+   "name": "sfx/train_pass.wav",
+   "t": 66.099,
+   "gain": -13
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 66.199,
+   "gain": -14
+  },
+  {
+   "name": "sfx/tap.wav",
+   "t": 66.379,
+   "gain": -14
+  },
+  {
+   "name": "sfx/slurp.wav",
+   "t": 67.709,
+   "gain": -10
+  },
+  {
+   "name": "ding",
+   "t": 68.429,
+   "gain": -17
+  },
+  {
+   "name": "shimmer",
+   "t": 68.81,
+   "gain": -17
+  }
+ ],
+ "shots": [
+  {
+   "id": "film",
+   "start": 0,
+   "end": 69.71,
+   "line": "",
+   "bars": 0,
+   "vignette": false,
+   "beats": [
+    {
+     "id": "m1",
+     "start": 0,
+     "end": 2.151,
+     "line": "This train is lying to Raj."
+    },
+    {
+     "id": "m2_1",
+     "start": 2.151,
+     "end": 4.131,
+     "line": "It's doing sixty miles an hour."
+    },
+    {
+     "id": "m2_2",
+     "start": 4.131,
+     "end": 6.51,
+     "line": "To Raj, it looks like it's out for a walk."
+    },
+    {
+     "id": "m3_1",
+     "start": 6.51,
+     "end": 10.01,
+     "line": "And no, Raj isn't stupid. Well, not only stupid."
+    },
+    {
+     "id": "m3_2",
+     "start": 10.01,
+     "end": 11.557,
+     "line": "Your brain does this too."
+    },
+    {
+     "id": "m4_1",
+     "start": 11.557,
+     "end": 13.817,
+     "line": "Big things look slower than they really are."
+    },
+    {
+     "id": "m4_2",
+     "start": 13.817,
+     "end": 17.384,
+     "line": "Same speed, but your brain swears the taxi is winning."
+    },
+    {
+     "id": "m5_1",
+     "start": 17.384,
+     "end": 20.384,
+     "line": "In Mumbai, that little glitch was deadly."
+    },
+    {
+     "id": "m5_2",
+     "start": 20.384,
+     "end": 23.539,
+     "line": "Around ten people a day, died crossing the tracks."
+    },
+    {
+     "id": "m6_1",
+     "start": 23.539,
+     "end": 27.159,
+     "line": "They tried warning signs. Raj was too late to read them."
+    },
+    {
+     "id": "m6_2",
+     "start": 27.159,
+     "end": 30.972,
+     "line": "They tried fines. Raj paid, and was even later."
+    },
+    {
+     "id": "m7_1",
+     "start": 30.972,
+     "end": 34.612,
+     "line": "So one team tried something so cheap, it sounds like a joke."
+    },
+    {
+     "id": "m7_2",
+     "start": 34.612,
+     "end": 35.637,
+     "line": "Yellow paint."
+    },
+    {
+     "id": "m8_1",
+     "start": 35.637,
+     "end": 38.837,
+     "line": "See, on plain track, your eyes have nothing to measure."
+    },
+    {
+     "id": "m8_2",
+     "start": 38.837,
+     "end": 41.69,
+     "line": "But paint some stripes, and the train starts eating them."
+    },
+    {
+     "id": "m9_1",
+     "start": 41.69,
+     "end": 43.65,
+     "line": "One. Two. Three."
+    },
+    {
+     "id": "m9_2",
+     "start": 43.65,
+     "end": 47.589,
+     "line": "And Raj's brain finally goes, oh. Oh no."
+    },
+    {
+     "id": "m10_1",
+     "start": 47.589,
+     "end": 51.229,
+     "line": "They swapped one long, boring horn, for two short, rude ones."
+    },
+    {
+     "id": "m10_2",
+     "start": 51.229,
+     "end": 54.728,
+     "line": "And put up a poster, of the exact face you'd make."
+    },
+    {
+     "id": "m11",
+     "start": 54.728,
+     "end": 59.202,
+     "line": "At one station, deaths fell from forty in a year, to ten."
+    },
+    {
+     "id": "m12_1",
+     "start": 59.202,
+     "end": 61.182,
+     "line": "No giant wall. No robots."
+    },
+    {
+     "id": "m12_2",
+     "start": 61.182,
+     "end": 64.279,
+     "line": "Just a bucket of paint, that's better at maths than Raj."
+    },
+    {
+     "id": "m13_1",
+     "start": 64.279,
+     "end": 66.199,
+     "line": "Raj takes the bridge now."
+    },
+    {
+     "id": "m13_2",
+     "start": 66.199,
+     "end": 69.71,
+     "line": "He's still late. But he's alive to be late."
+    }
+   ]
+  }
+ ]
+}

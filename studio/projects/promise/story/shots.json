@@ -1,0 +1,775 @@
+{
+ "duration": 63.56,
+ "sfx": [
+  {
+   "name": "whoosh",
+   "t": 0,
+   "gain": -12
+  },
+  {
+   "name": "cheer",
+   "t": 0,
+   "gain": -16
+  },
+  {
+   "name": "sfx/bpop.wav",
+   "t": 0.02,
+   "gain": -14
+  },
+  {
+   "name": "sfx/foil.wav",
+   "t": 0.05,
+   "gain": -15
+  },
+  {
+   "name": "sfx/horn.wav",
+   "t": 1.11,
+   "gain": -12
+  },
+  {
+   "name": "sfx/bpop.wav",
+   "t": 1.13,
+   "gain": -13
+  },
+  {
+   "name": "cheer",
+   "t": 1.13,
+   "gain": -13
+  },
+  {
+   "name": "shimmer",
+   "t": 1.23,
+   "gain": -18
+  },
+  {
+   "name": "sfx/bpop.wav",
+   "t": 2.37,
+   "gain": -6
+  },
+  {
+   "name": "gasp",
+   "t": 2.42,
+   "gain": -17
+  },
+  {
+   "name": "swish",
+   "t": 2.47,
+   "gain": -15
+  },
+  {
+   "name": "sfx/foil.wav",
+   "t": 2.79,
+   "gain": -11
+  },
+  {
+   "name": "sfx/pfft.wav",
+   "t": 3.97,
+   "gain": -8
+  },
+  {
+   "name": "swish",
+   "t": 4.21,
+   "gain": -15
+  },
+  {
+   "name": "sfx/foil.wav",
+   "t": 4.51,
+   "gain": -11
+  },
+  {
+   "name": "sfx/sadhorn.wav",
+   "t": 4.66,
+   "gain": -11
+  },
+  {
+   "name": "tick",
+   "t": 5.875,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 5.925,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 5.975,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 6.025,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 6.075,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 6.125,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 6.175,
+   "gain": -17
+  },
+  {
+   "name": "whoosh",
+   "t": 7.075,
+   "gain": -14
+  },
+  {
+   "name": "splash",
+   "t": 7.595,
+   "gain": -13
+  },
+  {
+   "name": "impact",
+   "t": 9.125,
+   "gain": -15
+  },
+  {
+   "name": "buzz",
+   "t": 9.675,
+   "gain": -19
+  },
+  {
+   "name": "buzz",
+   "t": 10.035,
+   "gain": -19
+  },
+  {
+   "name": "buzz",
+   "t": 10.395,
+   "gain": -19
+  },
+  {
+   "name": "buzz",
+   "t": 10.755,
+   "gain": -19
+  },
+  {
+   "name": "buzz",
+   "t": 11.115,
+   "gain": -19
+  },
+  {
+   "name": "glass",
+   "t": 11.445,
+   "gain": -9
+  },
+  {
+   "name": "impact",
+   "t": 11.445,
+   "gain": -10
+  },
+  {
+   "name": "whoosh",
+   "t": 12.031,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 12.131,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 12.241,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 12.351,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 12.461,
+   "gain": -17
+  },
+  {
+   "name": "impact",
+   "t": 13.001,
+   "gain": -11
+  },
+  {
+   "name": "coins",
+   "t": 14.041,
+   "gain": -15
+  },
+  {
+   "name": "coins",
+   "t": 14.381,
+   "gain": -15
+  },
+  {
+   "name": "coins",
+   "t": 14.721,
+   "gain": -15
+  },
+  {
+   "name": "footstep",
+   "t": 16.201,
+   "gain": -14
+  },
+  {
+   "name": "footstep",
+   "t": 16.431,
+   "gain": -14
+  },
+  {
+   "name": "footstep",
+   "t": 16.661,
+   "gain": -14
+  },
+  {
+   "name": "footstep",
+   "t": 16.891,
+   "gain": -14
+  },
+  {
+   "name": "footstep",
+   "t": 17.121,
+   "gain": -14
+  },
+  {
+   "name": "heartbeat",
+   "t": 18.063,
+   "gain": -10
+  },
+  {
+   "name": "swish",
+   "t": 19.673,
+   "gain": -18
+  },
+  {
+   "name": "impact",
+   "t": 20.013,
+   "gain": -12
+  },
+  {
+   "name": "buzz",
+   "t": 20.073,
+   "gain": -24
+  },
+  {
+   "name": "swish",
+   "t": 20.093,
+   "gain": -18
+  },
+  {
+   "name": "impact",
+   "t": 20.433,
+   "gain": -13
+  },
+  {
+   "name": "buzz",
+   "t": 20.493,
+   "gain": -24
+  },
+  {
+   "name": "swish",
+   "t": 20.513,
+   "gain": -18
+  },
+  {
+   "name": "impact",
+   "t": 20.853,
+   "gain": -14
+  },
+  {
+   "name": "buzz",
+   "t": 20.913,
+   "gain": -24
+  },
+  {
+   "name": "swish",
+   "t": 20.933,
+   "gain": -18
+  },
+  {
+   "name": "impact",
+   "t": 21.273,
+   "gain": -15
+  },
+  {
+   "name": "buzz",
+   "t": 21.333,
+   "gain": -24
+  },
+  {
+   "name": "swish",
+   "t": 22.108,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 23.548,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 25.168,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 25.258,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 25.348,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 25.438,
+   "gain": -14
+  },
+  {
+   "name": "swish",
+   "t": 25.528,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "t": 26.948,
+   "gain": -16
+  },
+  {
+   "name": "boom",
+   "t": 28.581,
+   "gain": -11
+  },
+  {
+   "name": "swish",
+   "t": 30.221,
+   "gain": -13
+  },
+  {
+   "name": "heartbeat",
+   "t": 31.081,
+   "gain": -14
+  },
+  {
+   "name": "wood",
+   "t": 32.221,
+   "gain": -8
+  },
+  {
+   "name": "glass",
+   "t": 32.241,
+   "gain": -16
+  },
+  {
+   "name": "paper",
+   "t": 35.072,
+   "gain": -7
+  },
+  {
+   "name": "paper",
+   "t": 35.252,
+   "gain": -8
+  },
+  {
+   "name": "whoosh",
+   "t": 35.472,
+   "gain": -14
+  },
+  {
+   "name": "boom",
+   "t": 36.142,
+   "gain": -14
+  },
+  {
+   "name": "ding",
+   "t": 36.242,
+   "gain": -17
+  },
+  {
+   "name": "impact",
+   "t": 37.294,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 38.564,
+   "gain": -15
+  },
+  {
+   "name": "boing",
+   "t": 39.184,
+   "gain": -15
+  },
+  {
+   "name": "pop",
+   "t": 39.384,
+   "gain": -16
+  },
+  {
+   "name": "impact",
+   "t": 40.445,
+   "gain": -13
+  },
+  {
+   "name": "whoosh",
+   "t": 43.225,
+   "gain": -16
+  },
+  {
+   "name": "ding",
+   "t": 43.925,
+   "gain": -18
+  },
+  {
+   "name": "swish",
+   "t": 44.525,
+   "gain": -14
+  },
+  {
+   "name": "blip",
+   "t": 45.805,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 45.89,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 45.975,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.06,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.145,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.23,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.315,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.4,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.485,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.57,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.655,
+   "gain": -17
+  },
+  {
+   "name": "blip",
+   "t": 46.74,
+   "gain": -17
+  },
+  {
+   "name": "impact",
+   "t": 47.742,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "t": 48.202,
+   "gain": -16
+  },
+  {
+   "name": "pop",
+   "t": 48.322,
+   "gain": -16
+  },
+  {
+   "name": "pop",
+   "t": 48.442,
+   "gain": -16
+  },
+  {
+   "name": "buzz",
+   "t": 48.802,
+   "gain": -18
+  },
+  {
+   "name": "boom",
+   "t": 51.052,
+   "gain": -15
+  },
+  {
+   "name": "ding",
+   "t": 51.642,
+   "gain": -12
+  },
+  {
+   "name": "shimmer",
+   "t": 51.682,
+   "gain": -17
+  },
+  {
+   "name": "riser",
+   "t": 54.565,
+   "gain": -17
+  },
+  {
+   "name": "shimmer",
+   "t": 54.845,
+   "gain": -12
+  },
+  {
+   "name": "boom",
+   "t": 55.075,
+   "gain": -13
+  },
+  {
+   "name": "ding",
+   "t": 57.815,
+   "gain": -13
+  },
+  {
+   "name": "tick",
+   "t": 61.254,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.329,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.404,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.479,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.554,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.629,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.704,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.779,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.854,
+   "gain": -17
+  },
+  {
+   "name": "tick",
+   "t": 61.929,
+   "gain": -17
+  },
+  {
+   "name": "buzz",
+   "t": 62.124,
+   "gain": -13
+  },
+  {
+   "name": "swish",
+   "t": 62.144,
+   "gain": -14
+  },
+  {
+   "name": "shimmer",
+   "t": 62.804,
+   "gain": -15
+  },
+  {
+   "name": "ding",
+   "t": 62.854,
+   "gain": -17
+  }
+ ],
+ "shots": [
+  {
+   "id": "film",
+   "start": 0,
+   "end": 63.56,
+   "line": "",
+   "bars": 0,
+   "vignette": false,
+   "beats": [
+    {
+     "id": "r1_1",
+     "start": 0,
+     "end": 2.25,
+     "line": "Next year is going to be your year."
+    },
+    {
+     "id": "r1_2",
+     "start": 2.25,
+     "end": 5.355,
+     "line": "Just like this year was. And last year."
+    },
+    {
+     "id": "r2_1",
+     "start": 5.355,
+     "end": 8.535,
+     "line": "You'll buy the planner. The giant water bottle."
+    },
+    {
+     "id": "r2_2",
+     "start": 8.535,
+     "end": 12.081,
+     "line": "And set a five a.m. alarm, that you will personally murder."
+    },
+    {
+     "id": "r3_1",
+     "start": 12.081,
+     "end": 14.581,
+     "line": "By March, the gym still has your money."
+    },
+    {
+     "id": "r3_2",
+     "start": 14.581,
+     "end": 16.453,
+     "line": "It just doesn't have you."
+    },
+    {
+     "id": "r4_1",
+     "start": 16.453,
+     "end": 19.213,
+     "line": "But here's the part that actually hurts."
+    },
+    {
+     "id": "r4_2",
+     "start": 19.213,
+     "end": 22.088,
+     "line": "Every goal you drop, you trust yourself a little less."
+    },
+    {
+     "id": "r5_1",
+     "start": 22.088,
+     "end": 25.168,
+     "line": "The first time, you say, it was a bad year."
+    },
+    {
+     "id": "r5_2",
+     "start": 25.168,
+     "end": 28.481,
+     "line": "The fifth time, you say, I'm just being realistic."
+    },
+    {
+     "id": "r6_1",
+     "start": 28.481,
+     "end": 30.841,
+     "line": "No. You're not realistic."
+    },
+    {
+     "id": "r6_2",
+     "start": 30.841,
+     "end": 33.712,
+     "line": "You're tired of breaking promises to yourself."
+    },
+    {
+     "id": "r7",
+     "start": 33.712,
+     "end": 37.174,
+     "line": "So this year, no list. Just three things."
+    },
+    {
+     "id": "r8_1",
+     "start": 37.174,
+     "end": 38.594,
+     "line": "One. Make one promise."
+    },
+    {
+     "id": "r8_2",
+     "start": 38.594,
+     "end": 40.325,
+     "line": "So small, it's embarrassing."
+    },
+    {
+     "id": "r9_1",
+     "start": 40.325,
+     "end": 43.305,
+     "line": "Two. Plan for your worst day."
+    },
+    {
+     "id": "r9_2",
+     "start": 43.305,
+     "end": 47.622,
+     "line": "Not the you with a smoothie. The you with a cold, and forty unread emails."
+    },
+    {
+     "id": "r10_1",
+     "start": 47.622,
+     "end": 50.942,
+     "line": "Three. You're going to miss a day. Everyone does."
+    },
+    {
+     "id": "r10_2",
+     "start": 50.942,
+     "end": 52.175,
+     "line": "Just never miss two."
+    },
+    {
+     "id": "r11_1",
+     "start": 52.175,
+     "end": 55.675,
+     "line": "Because you don't need a new year. You need proof."
+    },
+    {
+     "id": "r11_2",
+     "start": 55.675,
+     "end": 58.224,
+     "line": "Proof that when you say it, you do it."
+    },
+    {
+     "id": "r12_1",
+     "start": 58.224,
+     "end": 60.324,
+     "line": "So, what's the one promise?"
+    },
+    {
+     "id": "r12_2",
+     "start": 60.324,
+     "end": 63.56,
+     "line": "And don't say, starting Monday."
+    }
+   ]
+  }
+ ]
+}
