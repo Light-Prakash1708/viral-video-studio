@@ -35,4 +35,10 @@ for f in sorted(glob.glob(SRC+'/*.png')):
         if .015<share<.7:
             has=True; k=4; s=cv2.resize(big,(TW//k,TH//k),interpolation=cv2.INTER_AREA); h=(cv2.dilate(cv2.resize(m,(TW//k,TH//k)),np.ones((7,7)))>.04).astype(np.uint8); q=cv2.inpaint((s*255).astype(np.uint8),h,9,cv2.INPAINT_TELEA).astype(np.float32)/255; q=cv2.resize(cv2.GaussianBlur(q,(0,0),1.6),(TW,TH),interpolation=cv2.INTER_CUBIC); w=cv2.GaussianBlur(cv2.dilate(m,np.ones((9,9))),(0,0),3)[...,None]; far=big*(1-w)+q*w
             Image.fromarray(np.dstack([(big*255+.5).astype(np.uint8),(m*255+.5).astype(np.uint8)]),'RGBA').save(O+n+'_near.webp',quality=93,method=3)
-    Image.fromarray((np.clip(far,0,1)*255+.5).astype(np.uint8)).save(O+n+'_far.webp',quality=93,method=3); man[n]=dict(near=has,sig=sig,v=int(time.time())); json.dump(man,open(A+'plates.json','w')); print(n,'near' if has else 'flat','%.2f'%(share if cut is not None else 0),'%.0f s'%(time.time()-t),flush=True)
+    Image.fromarray((np.clip(far,0,1)*255+.5).astype(np.uint8)).save(O+n+'_far.webp',quality=93,method=3); 
+    # painted flames: small, bright, warm spots. the film makes each of them flicker
+    hs=cv2.cvtColor(cv2.resize((big*255).astype(np.uint8),(1104,631),interpolation=cv2.INTER_AREA),cv2.COLOR_RGB2HSV); fm=((hs[...,0]>9)&(hs[...,0]<34)&(hs[...,1]>70)&(hs[...,2]>238)).astype(np.uint8); cnt,_,st,ce=cv2.connectedComponentsWithStats(cv2.morphologyEx(fm,cv2.MORPH_CLOSE,np.ones((3,3)))); L=[(int(st[i,4]),round(ce[i][0]/1104,4),round(ce[i][1]/631,4),round(float(st[i,3])/631,4)) for i in range(1,cnt) if 8<=st[i,4]<=900 and st[i,3]<60 and st[i,2]<46 and st[i,3]>=.7*st[i,2]]; 
+    def ring(l): # a flame lights what is around it: the ring must be warm, not leaves or sky
+        x,y=int(l[1]*1104),int(l[2]*631); q=max(9,int(l[3]*631*1.1)); w=hs[max(0,y-q):y+q,max(0,x-q):x+q].reshape(-1,3); w=w[w[:,2]<225]; return len(w)>30 and np.mean((w[:,0]>3)&(w[:,0]<24)&(w[:,1]>95))>.52
+    L=[l[1:] for l in sorted(L,reverse=True) if ring(l)][:26]
+    man[n]=dict(near=has,sig=sig,lamps=L,v=int(time.time())); json.dump(man,open(A+'plates.json','w')); print(n,'near' if has else 'flat','%.2f'%(share if cut is not None else 0),'%.0f s'%(time.time()-t),flush=True)

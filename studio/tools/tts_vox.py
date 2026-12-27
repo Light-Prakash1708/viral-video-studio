@@ -15,7 +15,7 @@ for l in open(P+'/script.txt'):
 m=None
 for i,note,t in L:
     if only and i not in only: continue
-    txt=say(t); h=hashlib.md5((txt+note+str(seed)+base).encode()).hexdigest()[:10]; f=f'{P}/vo/{i}{take}.wav'
+    txt=say(t); h=hashlib.md5((txt+note+str(seed)+base).encode()).hexdigest()[:10]; f=f'{P}/vo_raw/{i}{take}.wav'
     if os.path.exists(f+'.json') and json.load(open(f+'.json')).get('h')==h and not take: continue
     if m is None: m=load(); sr=m.tts_model.sample_rate
     t0=time.time(); torch.manual_seed(seed); w=m.generate(text=f'({base}, {note})'+txt,reference_wav_path=REF,cfg_value=2.0,inference_timesteps=10); w=np.asarray(w,np.float32); sf.write(f,w,sr); json.dump(dict(h=h,dur=len(w)/sr,text=txt,seed=seed),open(f+'.json','w'),ensure_ascii=False); print('take',i+take,'%.1f s in %.0f'%(len(w)/sr,time.time()-t0),flush=True)
