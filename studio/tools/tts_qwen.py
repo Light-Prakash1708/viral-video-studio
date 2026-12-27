@@ -15,10 +15,10 @@ for i,(k,t) in enumerate(L):
     if only and k not in only: continue
     ins=base+' '+A.get(k,''); h=hashlib.md5((t+ins+SPK+str(A.get('take',{}).get(k,0))).encode()).hexdigest()[:10]; f=f'{P}/vo/{k}.wav'
     if os.path.exists(f+'.json') and json.load(open(f+'.json'))['h']==h: continue
-    if m is None: m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",device_map="cpu",dtype=torch.float32)
+    if m is None: m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",device_map="cpu",dtype=getattr(torch,os.environ.get('DT','float32')))
     s=t
     for a,b in SAY.items(): s=s.replace(a,b)
-    torch.manual_seed(100+i+31*A.get('take',{}).get(k,0)); T=time.time(); n=3; ws,sr=m.generate_custom_voice(text=[s]*n,speaker=[SPK]*n,language=["English"]*n,instruct=[ins]*n)
+    torch.manual_seed(100+i+31*A.get('take',{}).get(k,0)); T=time.time(); n=int(os.environ.get('N','3')); ws,sr=m.generate_custom_voice(text=[s]*n,speaker=[SPK]*n,language=["English"]*n,instruct=[ins]*n)
     best=None
     for j,w in enumerate(ws):
         w=np.asarray(w,np.float32); e=np.abs(w); ix=np.where(e>.012)[0]; w=w[max(0,ix[0]-int(.04*sr)):min(len(w),ix[-1]+int(.12*sr))]; sf.write(f+'.t.wav',w,sr)

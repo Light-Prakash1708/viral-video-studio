@@ -1,0 +1,22 @@
+{
+ "base": "Witty storyteller telling a friend a wild true story, a smile in his voice, quick natural conversational rhythm, deadpan comic timing, lively pitch.",
+ "pace": 2.9,
+ "say": {
+  "Gaston": "Gas-tonn"
+ },
+ "h1": "Warm, mischievous introduction, like presenting a film star. Tiny dry pause before 'Just the tail'.",
+ "h2": "Smooth tour guide, confident and flowing with no long pauses. Dry amusement on the last line.",
+ "h3": "Deadpan. Comic timing. Let 'Through the toilets' land drily.",
+ "h4": "Turn serious for the first sentence. Then brisk. Deadpan understatement on 'barely notice'.",
+ "h5": "Playful, mock-impressed on 'brilliant'. Then like a cheerful official making an offer.",
+ "h6": "Rising excitement, a triumphant little cheer on 'Champagne!'.",
+ "h7": "Slow down, suspicious and quiet, each short sentence a small reveal. Amused on 'With no tail'.",
+ "h8": "Clever and conspiratorial, explaining a trick to a friend, delighted on 'brand new tail'.",
+ "h9": "Light, sly, very amused.",
+ "h10": "Building up like a museum guide unveiling a treasure, then flat deadpan: 'A rat farm.'",
+ "h11": "Thoughtful and clear, the lesson of the story. Calm, a little pause before 'So it got tails'.",
+ "h12": "Matter of fact, then warm and smug, relaxed on 'No regrets'.",
+ "take": {
+  "h2": 3
+ }
+}

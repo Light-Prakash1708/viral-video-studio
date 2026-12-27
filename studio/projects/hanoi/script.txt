@@ -1,0 +1,12 @@
+h1 | .20 | x || This is Gaston. He's worth one cent. | Well, not all of him. Just the tail.
+h2 | .28 | x || Hanoi, 1902. The French build a shiny new sewer. | No cats. No rent. Free food. The rats think it's a hotel.
+h3 | .35 | x || Then the guests start checking out. Through the toilets.
+h4 | .30 | x || And rats can carry plague. So the city hires rat catchers. | One day, they report over twenty thousand kills. The rats barely notice.
+h5 | .28 | x || So the officials have a brilliant idea. | Bring us a tail, and we'll pay you one cent.
+h6 | .25 | x || Tails pour in. Thousands of them. Champagne!
+h7 | .40 | x || Until someone sees a rat. A happy rat. | With no tail.
+h8 | .30 | x || See, a dead rat pays once. | But a live rat makes more rats. And every baby comes with a brand new tail.
+h9 | .28 | x || So people snip the tail, | and send him home to the wife.
+h10 | .28 | x || Others smuggle rats in. | And just outside town, inspectors find the masterpiece. | A rat farm.
+h11 | .35 | x || The city thought it was paying for fewer rats. | It was paying for tails. So it got tails.
+h12 | .30 | x || The bounty was cancelled. And Gaston? | Retired. No tail. No regrets.
