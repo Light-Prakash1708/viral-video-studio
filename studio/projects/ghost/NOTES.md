@@ -48,3 +48,11 @@ Cast: Banerjee, young station master from Calcutta, talks too much when he is af
 8. Years later, the last train out of Howrah on the darkest night of the year. One other passenger, wrapped to the eyes in a shawl. Banerjee, frightened, talks. Aren't you afraid of ghosts? He offers a cigarette. The man puts it behind his ear.
 9. "Me? No, sir. I am on duty." The shawl folds down onto an empty seat. The train jolts to a stop: a broken rail ahead. Far down the line a small lamp is swinging. Red.
 10. Banerjee, old now, tells every new guard the same thing: never leave on the last train without looking back. If somebody waves, wave back.
+
+## Sound (user, 27 Dec 2026): "use lots of musics and background sound that are horror and spooky in the video for scaring effects"
+Applies to both films. Never an empty background: at least two layers under every scene, voices always clear on top.
+- Beds: sub drone, bowed metal, breathing wind, forest at night, engine or rail rhythm, distant temple bell, detuned lullaby.
+- Tension: heartbeat that speeds up, ticking HUD clock, risers, reversed whispers, scraping strings, breath close to the ear, footsteps that stop half a second after ours.
+- Scares: a sudden silence first, then one sharp sting. No more than one big scare a minute, so each one still works.
+- Voices of the dead: dry, very close, no echo, a little slower than life; the living have room sound.
+- Free music to try. Scott Buckley (CC BY 4.0): Incantation, The Old Ones, Decoherence, Shadows and Dust, Nightfall, A Dragon's Lullaby, Signal to Noise. Kevin MacLeod (CC BY 4.0): search genre horror / feel eerie, unnerving, suspenseful in ~/media/musicdl/p.json.
