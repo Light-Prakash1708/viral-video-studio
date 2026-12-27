@@ -25,7 +25,9 @@
     "@fontsource/noto-sans-devanagari": "^5.3.0",
     "@fontsource/nunito": "5.1.0",
     "@fontsource/playfair-display": "5.1.0",
+    "@fontsource/rozha-one": "^6.0.0",
     "@fontsource/rye": "^6.0.0",
+    "@fontsource/special-elite": "^6.0.0",
     "playwright": "1.56.0",
     "three": "0.169.0"
   }

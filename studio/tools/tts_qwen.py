@@ -27,6 +27,6 @@ for i,(k,t) in enumerate(L):
             wps=len(t.split())/(len(w)/sr); tgt=A.get('pace',2.9); gaps=max([0]+[b.start-a.end for a,b in zip(q,q[1:])]); sc=r+.3*c-.12*abs(wps-tgt)-max(0,gaps-.75)*.5; sf.write(f'{P}/vo/{k}.take{j}.wav',w,sr)
             if best is None or sc>best[0]: best=(sc,j,w,hyp,round(r,2),round(c,2),round(wps,2),round(gaps,2))
         base_j+=n
-        if best[4]>=.96 and best[7]<=1.05 and abs(best[6]-A.get('pace',2.9))<=.75: break
+        if best[4]>=.9 and best[7]<=1.05 and abs(best[6]-A.get('pace',2.9))<=.75: break
     sf.write(f,best[2],sr); json.dump(dict(h=h,score=best[4],conf=best[5],dur=round(len(best[2])/sr,2),wps=best[6],hyp=best[3],take=best[1]),open(f+'.json','w')); os.remove(f+'.t.wav'); print(k,'take',best[1],'dur',round(len(best[2])/sr,2),'match',best[4],'conf',best[5],'wps',best[6],'gap',best[7],round(time.time()-T),'s',flush=True)
 print('DONE',flush=True)

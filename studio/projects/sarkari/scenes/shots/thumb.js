@@ -1,0 +1,4 @@
+// cover: come after lunch
+import * as Z from './k.js'; import { back, lunch } from './a.js';
+const { person, pane, tone, CLK, glow, vig, W, H, E } = Z;
+export const thumb = g => { const t = 2.4; tone('noon'); pane(g, t, { side: 'out', clk: 13, sec: 4, z: 1.42, px: 330, py: -70, lab: 0 }, g => { back(g); g.save(); g.translate(960, 1330); g.scale(5.4, 5.4); person(g, t, CLK, { f: -.2, look: [-1, .1], m: 'flat', e: 'sleepy', br: 1, hands: [[-24, -96], [24, -96]] }); g.restore(); }); vig(g, .5, '#1a0a08'); g.save(); g.textAlign = 'left'; const big = (s, x, y, size, col) => { g.font = `400 ${size}px "Rozha One"`; g.lineJoin = 'round'; g.strokeStyle = '#1a0a14'; g.lineWidth = size * .2; g.strokeText(s, x, y); g.fillStyle = col; g.fillText(s, x, y); }; big('COME', 60, 330, 250, '#ffffff'); big('AFTER', 60, 580, 250, '#ffffff'); big('LUNCH', 60, 860, 290, '#ffd84a'); g.restore(); };

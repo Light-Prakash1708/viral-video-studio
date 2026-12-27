@@ -1,0 +1,33 @@
+a1 | .45 | x || It's twelve fifty-nine in the afternoon. And Vikas is finally next.
+a2 | .40 | x || Three hours in this queue, for one signature. He has the form. He has the photocopies. | He even has photocopies of the photocopies.
+a3 | .55 | x || The clock strikes one. | The clerk looks at the clock. He looks at Vikas. And he says the three most powerful words in the country.
+a4 | .80 | x || Come after lunch.
+a5 | .55 | x || That day, Vikas swears he will never set foot in a government office again. | The next morning, he buys the books, to work in one.
+a6 | .75 | x || And he's not alone. We all hate visiting this office. And yet, in one big survey, three out of five young Indians said a government job is the job they want most. | Why?
+b1 | .45 | x || This year, a single exam for clerk-level jobs had two thousand, five hundred and thirty-six vacancies. | And more than fifteen lakh applications.
+b2 | .55 | x || That is six hundred and twenty people, outside one door, for one chair. | And knowing our luck, the door says, lunch.
+b3 | .70 | x || Go bigger. Over eight years, twenty-two crore applications went in for central government jobs. About seven lakh people were hired. | Three, for every thousand applications.
+c1 | .55 | x || So why do they keep standing there? Because this isn't a queue for a job. | It's a queue for the end of worry.
+c2 | .40 | x || Try this. I give you one thousand rupees, right now. Or, we flip a coin. Heads, you get two thousand four hundred. Tails, you get nothing.
+c3 | .50 | x || On paper, the coin is worth more. But most people take the thousand. | Because certainty feels richer than probability.
+c4 | .70 | x || Now make that choice when your father's shop has shut down twice. When one hospital bill can finish everything you've saved. | Suddenly, it isn't a career. It's a roof.
+c5 | .50 | x || Decades of salary. A pension at the end. And no boss who can call you on Friday, and finish you by Monday.
+c6 | .75 | x || Even the marriage market knows it. Same boy. Same nose. Same terrible jokes. But add one line to the biodata, government job, | and suddenly, nobody asks about the nose.
+d1 | .55 | x || But this lottery ticket has a price. You don't pay it in rupees. | You pay it in years.
+d2 | .60 | x || Twenty-two. Twenty-three. Twenty-four. Same chair. Same wall, full of dates and formulas. | His friends post offices, airports, weddings. He posts nothing.
+d3 | .60 | x || And then one morning, the paper leaks. One investigation counted forty-one leaks in recruitment exams, in five years. More than one crore applicants, caught in the middle.
+d4 | .95 | x || His mother still brings him tea at two in the morning. She never asks about the result. | That's how he knows, she's counting too.
+e1 | .45 | x || And what is he dreaming of? This. | An office where one file travels from table to table, collecting signatures like blessings.
+e2 | .40 | x || One missing photocopy, and you go home. One spelling mistake, and you have to prove that you exist.
+e3 | .45 | x || Everything is online now, of course. The website crashes. The O T P arrives like a delayed train. And the last step says, please visit the office, with a printout.
+e4 | .75 | x || And nobody is ever responsible. Because responsibility has been cut into such tiny pieces, that it belongs to everyone. | And so, to no one.
+f1 | .45 | x || Then, on his fifth try, his name is on the list. | His mother cries. His father buys sweets for people he doesn't even like. And Vikas, gets a chair.
+f2 | .50 | x || In the first week, he clears every file. In the first month, he stays late. | In the first year, somebody pats his shoulder and says, relax. The file isn't going anywhere.
+f3 | .80 | x || And slowly, the queue stops being people. | It becomes a noise.
+g1 | .55 | x || Until one day, at twelve fifty-nine, there's a boy at the window. Three hours in line. Photocopies, of the photocopies.
+g2 | .70 | x || The clock strikes one. | Vikas looks at the clock. He looks at the boy.
+g3 | .60 | x || And here is what nobody says out loud. Nobody ever dreamed of the files. Nobody ever dreamed of the office. | They dreamed of the other side of the counter.
+g4 | .60 | x || The side where nobody can make you wait. And nobody can take your roof away.
+g5 | .85 | x || We don't love government jobs. We love certainty. And when a country can only give it to a few, | everyone else has to stand in line for it.
+g6 | .90 | x || Vikas puts his hand on the shutter. | The boy hasn't moved.
+g7 | .60 | x || So, tell me. | Does he say it?
