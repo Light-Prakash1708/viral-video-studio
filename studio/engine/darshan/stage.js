@@ -4,7 +4,7 @@ export * from '/engine/chalk/kit.js'; export * from './people.js'; export { lit 
 const { E, W, H, clamp, lerp, ease, rng, mk, ell, pol, box, smooth, L, pf, ln, tube, T, al, mix, glow, grad, io, PI, sin, cos, max, min, abs, hyp } = K;
 for (const [f, w, st, u] of [['Tiro', '400', 'normal', 'tiro-devanagari-sanskrit/files/tiro-devanagari-sanskrit-devanagari-400-normal'], ['Corm', '600', 'normal', 'cormorant-garamond/files/cormorant-garamond-latin-600-normal'], ['Corm', '600', 'italic', 'cormorant-garamond/files/cormorant-garamond-latin-600-italic'], ['Marc', '400', 'normal', 'marcellus/files/marcellus-latin-400-normal']]) { const ff = new FontFace(f, `url(/node_modules/@fontsource/${u}.woff2)`, { weight: w, style: st }); await ff.load(); document.fonts.add(ff); }
 // ---------- paintings
-const IM = {}; const man = await fetch('/projects/darshan/assets/plates.json').then(r => r.json()).catch(() => ({}));
+const IM = {}; const man = E.cfg?.title && E.cfg.title !== 'darshan' ? {} : await fetch('/projects/darshan/assets/plates.json').then(r => r.json()).catch(() => ({}));
 await Promise.all(Object.entries(man).flatMap(([n, o]) => ['far', ...(o.near ? ['near'] : [])].map(async l => { const im = new Image(); im.src = `/projects/darshan/assets/plates/${n}_${l}.webp?${o.v || 0}`; try { await im.decode(); (IM[n] ||= {})[l] = await createImageBitmap(im); } catch (e) { console.log('ERROR plate', n, l); } })));
 export const has = n => !!IM[n];
 const kd = d => lerp(.5, 1.3, d);
