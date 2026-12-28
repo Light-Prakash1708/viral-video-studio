@@ -1,6 +1,6 @@
 """lines3d.py PROJECT [--est] : place every line of the script in time, with word times, into build/lines.json"""
 import json,re,os,sys,difflib,numpy as np
-P='projects/'+[a for a in sys.argv[1:] if a[0]!='-'][0]; SR=48000; EST='--est' in sys.argv; T=0.9; BEF='--before' in sys.argv; TAIL=float(next((a[7:] for a in sys.argv if a.startswith('--tail=')),1.2)); out=[]; cache={}
+P='projects/'+[a for a in sys.argv[1:] if a[0]!='-'][0]; SR=48000; EST='--est' in sys.argv; T=float(next((a[7:] for a in sys.argv if a.startswith('--head=')),0.9)); BEF='--before' in sys.argv; TAIL=float(next((a[7:] for a in sys.argv if a.startswith('--tail=')),1.2)); out=[]; cache={}
 CF=P+'/build/align.json'; cache=json.load(open(CF)) if os.path.exists(CF) else {}
 import glob
 for f_ in glob.glob(P+'/build/align_*.json'): cache.update(json.load(open(f_)))

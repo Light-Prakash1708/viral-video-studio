@@ -1,5 +1,5 @@
 // Coverage: where the film leaves the wide shot and goes to a face
-import * as G from '/engine/lens/gl.js'; import { cover } from '/engine/katha/perform.js'; const { s, e, w, we } = G;
+import * as G from '/engine/lens/gl.js'; import { cover } from '/engine/katha/perform.js'; const { s, e, w, we } = G; globalThis.PERF.nosnap = 1;
 // the roof
 cover(w('a3', 'keeps') - .3, w('a3', 'keeps') + 2.0, 'nani', { size: 'mcu', side: -.4, lead: .12 });
 cover(w('a4', 'now') - .3, w('a4', 'now') + 1.5, 'nani', { size: 'cu', side: .4, lead: .1 });

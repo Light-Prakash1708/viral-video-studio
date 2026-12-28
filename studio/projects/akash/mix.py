@@ -41,10 +41,19 @@ amb('wind',s('d2')-.4,s('d3')-.4,-25); amb('wind',s('d3')-.4,s('d9')-.5,-19); am
 amb('birds',s('f2')-.4,w('f2','so',1)-.4,-25); amb('fire',w('f2','so',1)-.4,s('f3')-.4,-22); amb('wind',s('f3')-.4,s('f4')-.5,-22); amb('fire',s('f4')-.5,s('f5')-.4,-19); amb('wind',s('f4')-.5,s('f5')-.4,-27)
 amb('river',s('g1')-.9,s('g4')-1.0,-26); amb('birds',s('g1')-.6,s('g4')-1.0,-22); amb('engine',s('g4')-1.0,END+.6,-26); amb('birds',s('g4')-.4,END,-32)
 # ================= MOMENTS. the ghat
-fx('ghanti',.35,-15,.4); fx('bell2',.9,-20,.3); fx('ghanti',3.4,-22,-.5); fx('conch',.15,-27,.6); fx('swell',w('a1','haridwar')-.7,-21); fx('shimmer',w('a1','haridwar')+.1,-22); fx('drip',w('a1','little')-.3,-19,-.4); fx('drip',w('a1','floated'),-20,.4)
-fx('low',s('a2')-.3,-20); fx('drip',w('a2','now')+.1,-16); fx('glow' if 'glow' in X_['SF'] else 'chime',w('a2','now')-.3,-24); fx('chimel',w('a2','pot')-.1,-25,.2)
+def pick(*n): return next((x for x in n if x in MADE or x in X_['SF']),n[-1])
+O2,O3=1.75,4.15
+[(fx('ignite',.1+i*.2,-19+i*.7,-.7+.2*i),fx(ST[i%4],.16+i*.2,-22+i*.6,-.7+.2*i)) for i in range(7)]; fx('conch',.05,-15,.2); fx('swell',.55,-15)
+fx('druml',O2,-7); fx('dhol',O2,-11); [fx('ghanti',O2+i*.29,-14+(i%2)*1.2,(-.7,.7)[i%2]) for i in range(8)]; [fx('ding',O2+.14+i*.29,-21,(.5,-.5)[i%2]) for i in range(8) if 'ding' in X_['SF']]; [fx(pick('dhol','drum'),O2+.58*i+.58,-13) for i in range(3)]; [fx('whooshs',O2+i*.73,-17,(-.5,.5)[i%2]) for i in range(3)]; fx(pick('murmur'),O2-.2,-24)
+rl=O3+.55; fx('shimmer',O3,-19); fx('drip',rl-.02,-8,.1); fx(pick('splash','drip'),rl,-21,.1); [fx('drip',rl+.34*i+.3,-19-2*i,.1) for i in range(3)]; fx('chimel',rl+.05,-15,.1); [fx('ghanti',O3+.2+i*.55,-26-i,-.5) for i in range(3)]; fx('pad2',O3+.1,-15)
+a0=s('a1')-.35; fx('whooshl',a0-.25,-11); fx('swell',a0-.7,-14); fx('wings',a0+.5,-19,.5); fx('shimmer',w('a1','haridwar')+.05,-16); fx('bell2',w('a1','haridwar'),-13); fx('druml',w('a1','haridwar')-.02,-11); [fx('drip',a0+.7+i*.5,-20,(-.7,.6,-.3,.5)[i%4]) for i in range(5)]
+a1b=w('a1','the',1)-.35; [fx('step',a1b+.1+i*.3,-19-.5*i,-.1+.06*i) for i in range(11)]; [fx('anklet',a1b+.25+i*.6,-25-.5*i,.3) for i in range(5)]; fx('coo',a1b+1.2,-26,-.6)
+fx('low',s('a2')-.3,-17); fx('windfall',s('a2')-.4,-19); fx('drip',s('a2')+.5,-20,-.5)
+mb=w('a2','she')-.4; fx('swell',mb-.7,-18); fx('shimmer',mb,-17); fx('pad2',mb-.1,-11); fx('wings',mb+.3,-19,-.5); [fx(pick('dust','puff'),mb+1.0+i*.45,-18-i,.2) for i in range(3)]; [fx('drip',mb+1.2+i*.31,-17-(i%3),.1) for i in range(6)]
+mc=w('a2','now')-.35; fx('suckb',mc-.9,-19); fx(pick('bowl','bell2'),w('a2','empty')-.45,-13); fx('star2',w('a2','empty')-.3,-11); fx('low',mc,-18); md=w('a2','and')-.3; fx('shawl',md+.6,-20,-.2); fx('breath',md+1.5,-22)
 fx('swell',w('a7','look')-1.1,-13); fx('whooshl',w('a7','look')-.35,-15); fx('pad2',w('a7','look')+.3,-14); dots(w('a7','look')+.4,8,.23,-22)
-[born(w('a8','oldest')-.3+i*.35+1.2,-20) for i in range(0,6,2)]; [fx('chime',w('a8','light')-.1+i*.33,-29+(i%3),(-.7,.6,-.2,.5)[i%4]) for i in range(12)]; fx('pad',w('a8','light')-.3,-18)
+bk=s('a8')-.5; fx('whooshl',bk+.1,-12); fx('bloom',bk+1.0,-14); fx('pad2',bk+.4,-13); t1=w('a8','oldest')-.3; dt=(w('a8','some')-.7-t1)/4; [(fx(pick('pageflip','paper2','shawl'),t1+i*dt+.05,-12,.3-.15*i),fx(ST[i],t1+i*dt+.6,-17,.4)) for i in range(4)]
+cb=w('a8','some')-.4; fx('whooshl',cb+.1,-10,-.6); fx('whooshl',cb+.9,-11,0); fx('whooshl',cb+1.7,-12,.6); fx('shimmer',cb+.2,-16); [fx('chime',cb+.15+i*.17,-24,-.8+.13*i) for i in range(12)]; [born(s('a9')+.7+i*.22,-19) for i in range(0,4,2)]
 fx('rise',TT-2.4,-17); fx('druml',TT+.25,-5); fx('dhol',TT+.25,-11); fx('bell2',TT+.3,-14); fx('shimmer',TT+.4,-17); fx('pad2',TT+.1,-11)
 # Garuda
 fx('chime',s('b1')-.4,-24); fx('star2',s('b2')-.1,-15,.2); dots(s('b2')+.3,7,.2,-22); born(w('b2','garuda')+.1,-10); fx('falcon',w('b2','garuda')+.75,-17,-.2); [fx('wingb',w('b2','garuda')+.9+i*.62,-15-i) for i in range(3)]; fx('star3',w('b2','seventeen')-.3,-19)
@@ -92,6 +101,13 @@ fx('pad2',s('f5')-.4,-9); fx('bell2',s('f5')-.1,-12); fx('shimmer',w('f5','gave'
 fx('swell',s('g1')-1.0,-14); fx('conch',s('g1')-.5,-20,.5); fx('ghanti',s('g1')+.4,-19,.4); [fx('chime',s('g1')-.2+i*.32,-24-.25*i,(-.6,.5,-.2,.7)[i%4]) for i in range(16)]; fx('wings',s('g1')+1.2,-17,-.4); fx('coo',s('g2')+.9,-23,.5); fx('bloom',w('g3','bright')-.3,-13); fx('pad2',w('g3','only')-.2,-12)
 fx('kaching' if 0 else 'horn2',s('g4')-.8,-30,.6); fx('ticks',s('g4')-.4,-30); fx('bell',s('g4')-.7,-17,.6); [fx('creak',s('g4')+1.5+i*3.7,-27,(-.5,.5)[i%2]) for i in range(5)]; fx('tap',w('g4','pot')-.2,-19,-.2); fx('chime',w('g6','story')-.15,-18); fx('shimmer',w('g6','long')-.3,-18); fx('pad2',w('g6','long')-.3,-12)
 PH=s('g7'); fx('chime',PH-.03,-12,.3); fx('shimmer',PH+.02,-18,.3); fx('swell',e('g7')+.3,-13); fx('shimmer',e('g7')+1.2,-15); [fx('chime',e('g7')+1.4+i*.22,-26,(-.7,.1,.7)[i%3]) for i in range(12)]; fx('druml',e('g7')+1.5,-9); fx('dhol',e('g7')+1.5,-12); fx('bell2',e('g7')+1.55,-13); fx('dha',e('g7')+2.3,-13,-.3); fx('dha',e('g7')+2.52,-13,.3); fx('druml',e('g7')+2.75,-10); fx('conch',e('g7')+2.8,-24)
+# ---------------- the shots cut in between
+ex=w('c1','everybody')-.25; fx('whooshs',ex-.12,-13); fx('low',ex,-15); [fx('star',ex+.22+i*.16,-13,-.2+.2*i) for i in range(3)]
+ex=w('c7','count')-.25; fx('whooshs',ex-.1,-18); [fx('tick' if 'tick' in X_['SF'] else 'chime',ex+.15+i*.32,-22) for i in range(3)]
+ex=w('d1','think')-.3; fx('swell',ex-.7,-16); fx('pad2',ex,-9); fx('shimmer',ex,-17); amb('birds',ex,ex+2.4,-22); [fx('step',ex+.1+i*.37,-18,(-.3,.3)[i%2]) for i in range(6)]; [fx('anklet',ex+.1+i*.37,-23,-.2) for i in range(6)]; fx('suckb',ex+1.3,-18)
+ex=s('d3')-.42; [fx('step',ex+.1+i*.36,-14-(i%2),(-.3,.1)[i%2]) for i in range(5)]; [fx('pat',ex+.1+i*.17,-19,.3) for i in range(10)]
+ex=w('e1','now')-.35; fx('whooshs',ex-.1,-18); ex=w('e2','tiny')-.3; fx('whooshs',ex-.12,-14); fx('low',ex,-17); fx('star4',ex+.32,-11,.2)
+ex=w('g6','long')-.35; fx('swell',ex-.6,-17); amb('crickets',ex,e('g6')+.4,-22); fx('pad',ex+.2,-13)
 def voice(q,x):
     k=q['who']
     if k=='sadhu': return conv(x+lp(x,210)*.34,1.1,.08,4000)

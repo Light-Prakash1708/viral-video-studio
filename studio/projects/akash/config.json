@@ -2,7 +2,7 @@
  "title": "akash",
  "aspect": "16:9",
  "resolution": "1080p",
- "fps": 24,
+ "fps": 48,
  "style": "theory",
  "captions": false,
  "bars": "none",
@@ -16,5 +16,5 @@
  },
  "loudness": -14,
  "voiceover": "build/mix.wav",
- "duration": 478.91
+ "duration": 484.21
 }
