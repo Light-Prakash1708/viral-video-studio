@@ -1,0 +1,80 @@
+{
+ "base": "Male storyteller, late twenties, warm and very close to the microphone, thoughtful and a little wry, like telling a friend something important late at night. Natural, unhurried, with real feeling underneath. Never preachy, never shouting, never a trailer voice.",
+ "pace": 2.65,
+ "who": {
+  "col": {
+   "spk": "uncle_fu",
+   "base": "An old sea captain in the fifteenth century, reading his own diary in a low, calm, satisfied voice. Cold and practical. Quiet. No emotion at all."
+  },
+  "hol": {
+   "spk": "vivian",
+   "base": "A bright, smooth, pre-recorded telephone voice. Perfectly polite and completely empty."
+  },
+  "agt": {
+   "spk": "serena",
+   "base": "A cheerful young call centre agent reading from a sales script with a big smile. Fast, friendly, bright."
+  },
+  "ask": {
+   "spk": "serena",
+   "base": "A calm woman in an office meeting, interrupting politely. Slightly nervous at first, then steady and clear. Sincere, quiet courage."
+  },
+  "ma2": {
+   "spk": "ryan",
+   "base": "A decent man in his forties in an office meeting. Plain, relaxed, firm and kind."
+  }
+ },
+ "say": {
+  "Noor": "Noor",
+  "lotto": "lotto"
+ },
+ "a1": "Quiet, simple, intimate. The very first words of a story.",
+ "a2": "Light, smiling, slightly too sweet.",
+ "a3": "Slow, curious, then ominous on 'the whole street turned around'.",
+ "a4": "Honest, tired, wry. Softer and slower at the end.",
+ "b1": "Calm, like opening an old book.",
+ "b2": "Wonder, tenderness.",
+ "b3": "Tender, then a small wince.",
+ "b4": "Warm, then a sudden stop. Very quiet on 'he writes this'.",
+ "b6": "Dry, flat.",
+ "b8": "Slow and hurt. A long breath. Then cold and simple: 'It's a plan.'",
+ "c1": "Uneasy.",
+ "c2": "Wry, knowing. Smile on 'It gets dressed first'.",
+ "c3": "Like a salesman listing pretty words, then drier and drier.",
+ "c4": "Clear, fair, unsettling.",
+ "d1": "Ordinary, conversational.",
+ "d3": "Funny, bored, resigned.",
+ "d5": "Serious, then dry disbelief.",
+ "d6": "Clear on the number. Amazed, slow on 'seventy-seven years'.",
+ "d7": "Fair, gentle, then quietly chilling on the last sentence.",
+ "e1": "Gentle, close, protective.",
+ "e2": "Soft, sad.",
+ "e3": "Quiet disbelief.",
+ "e4": "Very quiet. Each word separate. The most painful line in the film.",
+ "f1": "Warm, ancient, peaceful.",
+ "f2": "Flat. Cold.",
+ "f3": "Clear documentary telling, sympathetic.",
+ "f4": "Fair and reasonable, then leaning in, intense and quiet.",
+ "f5": "Dark, slow, simple.",
+ "f6": "Very soft, respectful, almost silent.",
+ "g1": "Light, disarming.",
+ "g2": "Warm for the grandmother, then suspicious.",
+ "g3": "Dry, deadpan, long pause between the two sentences.",
+ "g4": "Clear, factual, contained anger.",
+ "g5": "Leaning in, wry, direct to the listener.",
+ "g6": "Soft, heartbreaking on 'Enough for bread'.",
+ "g7": "Quiet and final.",
+ "h1": "Bright, rising, exhilarated.",
+ "h2": "Faster, sharper, spiralling.",
+ "h3": "Proud, then hollow.",
+ "h4": "Deflated, wry.",
+ "h5": "Cool, elegant, detached.",
+ "h6": "Slow, cutting, sad.",
+ "i1": "Gentle, curious, calm after the storm.",
+ "i2": "Tender, hopeful, slow.",
+ "i3": "Firm and warm. The heart of the film.",
+ "i4": "Smiling a little.",
+ "i7": "Warm, amused, moved.",
+ "j1": "Soft echo of the opening.",
+ "j2": "Kind but serious.",
+ "j3": "Slow and strong. Three separate thoughts. The last one very quiet and direct."
+}

@@ -30,7 +30,7 @@ const server = http.createServer((req, res) => {
 }).listen(0);
 const PORT = server.address().port;
 const gl = args.gl || (process.platform === 'linux' ? 'swiftshader' : 'auto');
-const LAUNCH = { ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}), args: ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader', '--disable-dev-shm-usage', ...(gl === 'swiftshader' ? ['--use-angle=swiftshader'] : []), ...(gl === 'gpu' ? ['--enable-gpu', '--use-angle=default'] : [])] };
+const LAUNCH = { ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}), args: [...(gl === 'cpu' ? [] : ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader']), '--disable-dev-shm-usage', ...(gl === 'swiftshader' ? ['--use-angle=swiftshader'] : []), ...(gl === 'cpu' ? ['--disable-gpu', '--disable-accelerated-2d-canvas', '--disable-gpu-compositing'] : []), ...(gl === 'gpu' ? ['--enable-gpu', '--use-angle=default'] : [])] };
 const FORMAT = args.format === 'jpeg' ? 'jpeg' : 'png';
 const CFG = JSON.parse(fs.readFileSync(path.join(PROJECT, 'config.json'), 'utf8'));
 const FPS = CFG.fps || 24;
@@ -46,9 +46,13 @@ async function openPlayer(browser, style) {
   const [w, h] = await page.evaluate('window.OUT'); await page.setViewportSize({ width: w, height: h });
   return page;
 }
-const shot = (page, f) => page.evaluate(i => window.renderFrame(i), f).then(() => page.screenshot({ type: FORMAT, ...(FORMAT === 'jpeg' ? { quality: 94 } : {}) }));
+// grab: the picture straight from the canvas (much faster than a page screenshot); only for films drawn on one canvas
+const grab = (page, f) => page.evaluate(async i => { await window.renderFrame(i); const c = document.getElementById('main'), b = await new Promise(r => c.toBlob(r, 'image/jpeg', .95)), u = new Uint8Array(await b.arrayBuffer()); let s = ''; for (let k = 0; k < u.length; k += 32768) s += String.fromCharCode.apply(null, u.subarray(k, k + 32768)); return btoa(s); }, f).then(s => Buffer.from(s, 'base64'));
+const shot = (page, f) => args.grab ? grab(page, f) : page.evaluate(i => window.renderFrame(i), f).then(() => page.screenshot({ type: FORMAT, ...(FORMAT === 'jpeg' ? { quality: 94 } : {}) }));
 const fmtT = s => `${Math.floor(s / 60)}m${String(Math.round(s % 60)).padStart(2, '0')}s`;
 
+// --prof t1,t2,... : how long one frame takes to draw at these moments
+async function profile() { const b = await chromium.launch(LAUNCH), pg = await openPlayer(b); for (const t of String(args.prof).split(',').map(Number)) { const r = await pg.evaluate(async t => { const c = document.getElementById('main'), g = c.getContext('2d'), o = []; for (let i = 0; i < 2; i++) { const a = performance.now(); await window.renderFrame(Math.round(t * 24) + i); const m = performance.now(); g.getImageData(5, 5, 1, 1); o.push(Math.round(m - a), Math.round(performance.now() - m)); } return o; }, t); const a = Date.now(); await shot(pg, Math.round(t * 24) + 2); console.log(t, 'draw,flush x2 ms:', r.join(' '), 'shot', Date.now() - a); } await b.close(); }
 async function renderVideo() {
   const b0 = await chromium.launch(LAUNCH); const p0 = await openPlayer(b0);
   const total = await p0.evaluate('window.TOTAL_FRAMES'), fps = FPS;
@@ -100,6 +104,6 @@ async function renderStills() {
   else { const per = 24; for (let i = 0; i < all.length; i += per) await contactSheet(browser, all.slice(i, i + per), path.join(dir, `sheet_${String(i / per + 1).padStart(2, '0')}.png`), 4, 440); }
   await browser.close(); console.log(`Wrote ${all.length} stills + contact sheet(s) to ${dir}`);
 }
-try { if (args.sheet || args.stills || args.styles) await renderStills(); else await renderVideo(); }
+try { if (args.prof) await profile(); else if (args.sheet || args.stills || args.styles) await renderStills(); else await renderVideo(); }
 catch (e) { console.error('RENDER FAILED:', e.message); process.exitCode = 1; }
 finally { server.close(); }

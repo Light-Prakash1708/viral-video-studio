@@ -5,6 +5,7 @@ import numpy as np, torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 P,SPK=sys.argv[1:3]; only=set(sys.argv[3:]); torch.set_num_threads(int(os.environ.get('TH','3')))
 A=json.load(open(P+'/acting.json')); base=A['base']; SAY=A.get('say',{})
+SPK0,base0=SPK,base; WHO={h.split('|')[0].strip():([x.strip() for x in h.split('|')]+['','',''])[2] for h,t in (l.split('||',1) for l in open(P+'/script.txt') if '||' in l)}
 L=[(h.split('|')[0].strip(),re.sub(r'\s*\|\s*',' ',t.strip())) for h,t in (l.split('||',1) for l in open(P+'/script.txt') if '||' in l)]
 from faster_whisper import WhisperModel
 W=WhisperModel('base.en',device='cpu',compute_type='int8',cpu_threads=3); m=None
@@ -13,6 +14,7 @@ NUM={'60':'sixty','10':'ten','40':'forty','5':'five','1':'one','2':'two','3':'th
 def fix(h): return re.sub(r'\d+',lambda q:NUM.get(q[0],q[0]),h)
 for i,(k,t) in enumerate(L):
     if only and k not in only: continue
+    who=WHO.get(k,''); wv=A.get('who',{}).get(who,{}); SPK=wv.get('spk',SPK0); base=wv.get('base',base0)      # other voices in the film
     ins=base+' '+A.get(k,''); h=hashlib.md5((t+ins+SPK+str(A.get('take',{}).get(k,0))).encode()).hexdigest()[:10]; f=f'{P}/vo/{k}.wav'
     if os.path.exists(f+'.json') and json.load(open(f+'.json'))['h']==h: continue
     if m is None: m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",device_map="cpu",dtype=getattr(torch,os.environ.get('DT','float32')))

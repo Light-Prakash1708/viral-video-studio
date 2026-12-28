@@ -1,0 +1,2 @@
+import { registerShot, E as EN } from '/engine/core.js'; import { show } from '/engine/lens/show.js'; import './s1_street.js'; import './s2_diary.js'; import './s3_costumes.js'; import './s4_call.js'; import './s5_salary.js'; import './s6_seed.js'; import './s7_fridge.js'; import './s8_fire.js'; import './s9_lantern.js'; import './s10_street.js';
+registerShot('film', { draw(g, t) { show(g, t); } });

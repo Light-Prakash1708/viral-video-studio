@@ -1,0 +1,57 @@
+# TO BE EDUCATED IS TO BE OUTRAGED. Columns: id, gap after, who, then the line. A single bar inside a line is a breath.
+a1 | .7 | nar || Five minutes ago, this was a nice street.
+a2 | .6 | nar || Friendly signs. Soft colours. Everybody, everywhere, wanting to help you.
+a3 | .9 | nar || Then a girl named Noor read one page of an old diary. | And the whole street turned around.
+a4 | 3.9 | nar || This is the problem with learning things. Nobody warns you. | The world just gets a little uglier than it was five minutes ago.
+b1 | .5 | nar || The diary belongs to Christopher Columbus. October, fourteen ninety-two.
+b2 | .5 | nar || He has just landed. And the people on the beach do something beautiful. They swim out to meet him. | They bring him parrots, and balls of cotton.
+b3 | .6 | nar || He shows them his sword. They have never seen one. | So they take it by the blade, and cut their hands.
+b4 | .5 | nar || And he writes it all down. How gentle they are. How generous. | And then, on the very same day, he writes this.
+b5 | .7 | col || They should be good servants.
+b6 | .4 | nar || Two days later, he has done the maths.
+b7 | .9 | col || With fifty men, they can all be subjugated, and made to do what is required of them.
+b8 | 1.2 | nar || Imagine being welcomed like that. And your first serious thought isn't thank you. | It's a plan.
+c1 | .5 | nar || Noor closed the book. But that sentence didn't stay in fourteen ninety-two.
+c2 | .5 | nar || Because exploitation never walks in and introduces itself. | It gets dressed first.
+c3 | .6 | nar || It comes as an opportunity. As efficiency. As innovation. Convenience. Progress. | It comes as a better way to serve you.
+c4 | 1.0 | nar || And it isn't always a villain in a dark room. Mostly, it's a polite person, with a script, a target, and a bonus.
+d1 | .4 | nar || In South Africa, a man with a small business calls his bank. One ordinary problem.
+d2 | .5 | hol || Your call is important to us.
+d3 | .4 | nar || Music. More music. Then, at last, a human being. Who tells him he'll have to go to a branch.
+d4 | 1.1 | agt || But while I have you, sir! Did you know, you can play the lotto on our app?
+d5 | .6 | nar || One in three people looking for work in that country can't find it. | And the bank's next best idea, is a lottery ticket.
+d6 | .8 | nar || The odds are one in forty million. | If you filled in a new ticket every minute, day and night, without ever sleeping, you would need seventy-seven years to try them all.
+d7 | 1.1 | nar || And here's the thing. The woman on the phone isn't evil. | Somewhere above her, there's a dashboard. And this week, that number has to go up.
+e1 | .4 | nar || Another room. A woman is asked what she'd like to be paid. She says her number out loud, and her voice shakes a little.
+e2 | .5 | nar || The manager smiles. He talks her down. And she says yes, because she's afraid of losing it.
+e3 | .7 | nar || Later, she finds out what the job was allowed to pay. | It was more than she had ever dared to ask for.
+e4 | 1.2 | nar || Nobody lied to her. | They just watched her not know.
+f1 | .5 | nar || For ten thousand years, a seed was a promise. You plant one. You save a few. You plant again.
+f2 | .5 | nar || Then, a seed became a contract.
+f3 | .6 | nar || An old farmer in Indiana replanted beans he had bought from a grain store. Monsanto took him to court, over the patent inside them. | He lost. He owed eighty-four thousand dollars.
+f4 | .8 | nar || Now, be fair. Research costs money. That part is true. | But education makes you ask the next question. If you own the thing people eat, what else do you own?
+f5 | .6 | nar || Then Noor turned the page. The same company helped to make Agent Orange. | Poison, sprayed over forests, so that the leaves would fall.
+f6 | 1.4 | nar || In Vietnam, there are families still living with it.
+g1 | .5 | nar || But you don't need a war. Sometimes, it looks like a fridge.
+g2 | .4 | nar || A grandmother buys one on credit. And somewhere in the paperwork, there's a small line. Insurance, in case she loses her job.
+g3 | .9 | nar || She's seventy-one. | She doesn't have a job.
+g4 | .5 | nar || It really happened. One furniture chain in South Africa called it human error. And paid back sixty-seven million rand.
+g5 | .6 | nar || And if that sounds far away: this February, India's finance minister had to tell the banks, to stop selling people insurance they didn't need.
+g6 | .5 | nar || It's never enough money for a headline. Just a little, every month. | Enough for bread.
+g7 | 1.1 | nar || That's how it survives. Not in the dark. | In the small print.
+h1 | .5 | nar || So, Noor got angry. And at first, it felt wonderful. It felt like waking up.
+h2 | .5 | nar || Then it ate everything. Every advert was a trick. Every kindness was a sales pitch. Every friend who couldn't see it, was a fool.
+h3 | .5 | nar || She posted about it. Thousands of people agreed. | And nothing, anywhere, changed.
+h4 | .8 | nar || That isn't wisdom. That's just noise, with footnotes.
+h5 | .5 | nar || But there's another way to get this wrong. And it's colder. | You can know all of it. You can explain it beautifully, over dinner. And feel nothing at all.
+h6 | 1.3 | nar || You become the world's leading expert on the fire. Who never once thought of bringing water.
+i1 | .6 | nar || So what do you do with a flame? | You don't put it out. And you don't let it burn the house down.
+i2 | .7 | nar || You put glass around it. | And you carry it into the room.
+i3 | .5 | nar || Because the point was never to be angry for ever. The point, is to become very hard to fool.
+i4 | .3 | nar || And to be the one inconvenient person at the table, who asks.
+i5 | .4 | ask || Sorry. Should we really be selling this, to her?
+i6 | .7 | ma2 || We have the budget. So let's pay her properly.
+i7 | 1.2 | nar || That's it. That's the whole revolution. One awkward question, at the right table.
+j1 | .6 | nar || Five minutes ago, this was just a street.
+j2 | .8 | nar || You can't go back to that. You've read it now. | You don't get to say you didn't know.
+j3 | 6.9 | nar || To be educated, is to be outraged. | But anger only opens your eyes. | You still have to choose, where to look.
