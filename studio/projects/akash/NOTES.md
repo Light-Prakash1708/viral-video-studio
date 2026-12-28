@@ -31,3 +31,6 @@ Who gets to be a star? A son who had eternal life in his hands and only wanted h
 Mystery: seven sages, but only six wives in Krittika. "Who is the seventh?" "She comes after midnight." Arundhati. Her light is 83 years old. "She was eighty-three."
 Climax: Shukra learnt the word that brings back the dead. Anu: "Can you teach it to me?" Sadhu: "You already know it. It's very short." Somebody tells, somebody asks: "Phir?"
 Dawn: "They're leaving." "They don't leave. It only gets too bright to see them." On the first bus a child asks what is in the pot. "A story. Long ago there was a grandmother who couldn't sleep." "Phir?"
+
+## Finished 28 Dec 2026
+"Who Gets to Be a Star?" 7:59, 1080p. lines3d.py needs --before --tail=7.4 for this script (the gap stands before the line). Always grep the render log for "shot error": Phir lost 15 frames that way and the contact sheets missed it.
