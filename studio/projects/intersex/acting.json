@@ -2,17 +2,65 @@
  "base": "Male storyteller, late twenties, warm and very close to the microphone, tender and a little wry, like telling a friend something important late at night. Natural, unhurried, with real feeling underneath. Never preachy, never a trailer voice.",
  "pace": 2.6,
  "who": {
-  "mach": { "spk": "vivian", "base": "A cold, polite, automatic machine voice at a counter. Flat, exact, no feeling at all." },
-  "nurse": { "spk": "serena", "base": "A tired, kind nurse at four in the morning, smiling, whispering softly to a newborn baby. Very tender." }
+  "mach": {
+   "spk": "vivian",
+   "base": "A cold, polite, automatic machine voice at a counter. Flat, exact, no feeling at all."
+  },
+  "nurse": {
+   "spk": "serena",
+   "base": "A tired, kind nurse at four in the morning, smiling, whispering softly to a newborn baby. Very tender."
+  }
  },
- "say": { "Kiran": "Kiran" },
- "a1": "Quiet, awake, full of wonder.", "a2": "Delighted, smiling. Funny on the light.", "a3": "Light, then a sudden stop.", "a4": "Gentle, wry smile on the last sentence.", "a5": "Quiet. Simple. A little hurt.",
- "b1": "Warm, introducing somebody you love.", "b2": "Clear and calm. Certain on the last three words.", "b3": "Plain, factual, gentle.", "b4": "Conversational.", "b5": "Kind, a small smile.", "b6": "Tender, amused on the last sentence.",
- "c1": "Uneasy.", "c2": "Light, too quick.", "c3": "Playful at first, then heavier with every paper.", "c4": "Quiet, sad.", "c5": "Slow. Disturbed.", "c6": "Contained anger, soft voice.", "c7": "Firm and proud, then dry.",
- "d1": "Simple question.", "d2": "Clear with the numbers.", "d3": "Growing disbelief.", "d4": "Dry, then flat.", "d5": "Curious.", "d7": "Factual, a little ironic.", "d8": "Quiet, shocked, final.",
- "e1": "Hopeful, warm.", "e2": "Factual, then cold.", "e3": "Careful, fair, kind to everybody.", "e4": "Slow and sad.",
- "f1": "Low, urgent.", "f2": "Clear documentary telling.", "f3": "Building, rhythmic.", "f4": "Slow. The most painful line in the film.", "f5": "Ordinary, then heartbreakingly gentle.",
- "g1": "Fair, thoughtful.", "g2": "Protective.", "g3": "Encouraged.", "g4": "Slow and strong.",
- "h1": "A small, disbelieving smile.", "h2": "Clear and simple.", "h3": "Quiet.", "h4": "Hopeful, soft.",
- "i1": "Hushed echo of the opening.", "i2": "Very tender, holding back tears.", "i4": "Warm, slow, close. The last sentence almost a whisper."
+ "say": {
+  "Kiran": "Keerun"
+ },
+ "a1": "Quiet, awake, full of wonder.",
+ "a2": "Delighted, smiling. Funny on the light.",
+ "a3": "Light, then a sudden stop.",
+ "a4": "Gentle, wry smile on the last sentence.",
+ "a5": "Quiet. Simple. A little hurt.",
+ "b1": "Warm, introducing somebody you love.",
+ "b2": "Clear and calm. Certain on the last three words.",
+ "b3": "Plain, factual, gentle.",
+ "b4": "Conversational.",
+ "b5": "Kind, a small smile.",
+ "b6": "Tender, amused on the last sentence.",
+ "c1": "Uneasy.",
+ "c2": "Light, too quick.",
+ "c3": "Playful at first, then heavier with every paper.",
+ "c4": "Quiet, sad.",
+ "c5": "Slow. Disturbed.",
+ "c6": "Contained anger, soft voice.",
+ "c7": "Firm and proud, then dry.",
+ "d1": "Simple question.",
+ "d2": "Clear with the numbers.",
+ "d3": "Growing disbelief.",
+ "d4": "Dry, then flat.",
+ "d5": "Curious.",
+ "d7": "Factual, a little ironic.",
+ "d8": "Quiet, shocked, final.",
+ "e1": "Hopeful, warm.",
+ "e2": "Factual, then cold.",
+ "e3": "Careful, fair, kind to everybody.",
+ "e4": "Slow and sad.",
+ "f1": "Low, urgent.",
+ "f2": "Clear documentary telling.",
+ "f3": "Building, rhythmic.",
+ "f4": "Slow. The most painful line in the film.",
+ "f5": "Ordinary, then heartbreakingly gentle.",
+ "g1": "Fair, thoughtful.",
+ "g2": "Protective.",
+ "g3": "Encouraged.",
+ "g4": "Slow and strong.",
+ "h1": "A small, disbelieving smile.",
+ "h2": "Clear and simple.",
+ "h3": "Quiet.",
+ "h4": "Hopeful, soft.",
+ "i1": "Hushed echo of the opening.",
+ "i2": "Very tender, holding back tears.",
+ "i4": "Warm, slow, close. The last sentence almost a whisper.",
+ "take": {
+  "b1": 2,
+  "i3": 2
+ }
 }
