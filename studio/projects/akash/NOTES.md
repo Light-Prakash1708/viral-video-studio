@@ -34,3 +34,10 @@ Dawn: "They're leaving." "They don't leave. It only gets too bright to see them.
 
 ## Finished 28 Dec 2026
 "Who Gets to Be a Star?" 7:59, 1080p. lines3d.py needs --before --tail=7.4 for this script (the gap stands before the line). Always grep the render log for "shot error": Phir lost 15 frames that way and the contact sheets missed it.
+
+
+## Version 2 (user, 28 Dec 2026): "starting animation of haridwar is not looking good , add more frames into the video , and focus more on starting animation"
+- New city: engine/akash/haridwar.js (carved towers, havelis, clock that shows the film's hour, mirrored river shader, side ghats, leaf lamps, crowd, aarti lamp).
+- New opening (projects/akash/scenes/shots/a.js): seven wicks, evening aarti, a lamp let go, flight over the river with the title, the family going home, the whole empty ghat, the morning she came, the star inside the empty pot, two strangers, the sky as a turning book, light passing over forests and temples and a girl, then the title. The voice now starts at 6.2 s (tools/lines3d.py --before --tail=7.4 --head=6.2).
+- Coverage: scenes/shots/cover.js (close-ups; perform.js PERF.snap removes gaps under .85 s). Inserts: scenes/shots/x.js (eye with Orion, counting the Pleiades, footprints, the evening walk with her grandmother, the roof).
+- 48 frames per second. globalThis.ACT = 1 (performance layer).
