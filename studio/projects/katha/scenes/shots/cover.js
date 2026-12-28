@@ -28,7 +28,7 @@ cover(w('c6', 'nobody') - .3, w('c6', 'and') - .3, 'vijaya', { size: 'cu', side:
 cover(w('c6', 'to', 2) - .2, w('c6', 'everybody') + .5, 'jaya', { size: 'cu', side: .4 });
 cover(w('c8', 'so') - .25, w('c8', 'is') + .1, 'jaya', { size: 'cu', side: .4 });
 cover(s('c10') - .1, w('c10', 'but') - .2, 'vishnu', { size: 'cu', side: -.4 });
-cover(w('c11', 'seven') + 1.9, w('c11', 'or') - .15, 'vishnu', { size: 'mcu', side: .4 });
+cover(w('c11', 'seven') + 1.9, w('c11', 'or') - .15, 'vishnu', { size: 'ecu', side: .3 });
 cover(w('c15', 'ten') - .3, w('c15', 'and') - .3, 'ravana', { size: 'mcu', side: -.3, up: -.3 });
 cover(w('c16', 'flute') - .5, s('c17') - .45, 'krishna', { size: 'cu', side: .4 });
 cover(w('c17', 'somebody') - .5, s('c18') - .55, 'krishna', { size: 'cu', side: -.35, push: .12 });
