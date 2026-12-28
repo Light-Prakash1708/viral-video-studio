@@ -1,0 +1,39 @@
+# THE SPEED OF DEMOCRACY. Columns: id, gap after, who, then the line. A single bar inside a line is a breath.
+a1 | .6 | nar || At four minutes past nine in the morning, Riya's exam is cancelled.
+a2 | .6 | nar || She has studied for it for two years. | She finds out from a meme.
+a3 | .7 | nar || At nine oh five, she's angry. At nine oh six, so are forty thousand other people. | At nine oh seven, they have a hashtag.
+a4 | .9 | nar || And somewhere in a government office, somebody opens a file about it. | On Thursday.
+a5 | 4.2 | nar || This is a story about two clocks. One of them lives in your pocket. | The other one lives in an office.
+b1 | .5 | nar || First of all, why is everybody so tired?
+b2 | .6 | nar || This August, out of every hundred Indians in the job market, five had no work. | Among the young, it was fifteen.
+b3 | .5 | nar || Now, a number doesn't start a protest. Numbers don't march. | But it tells you what a cancelled exam feels like.
+b4 | 1.0 | nar || It isn't a test. | It's the last open door in the corridor.
+c1 | .5 | nar || In May, a remark was reported from the Supreme Court. It compared some unemployed young people, to cockroaches.
+c2 | .6 | nar || The next day, the Chief Justice said he had been misquoted. He meant people with fake degrees, and he respects India's youth. | But the internet had already moved in.
+c3 | .6 | nar || Somebody invented a joke. The Cockroach Janta Party. The voice of the lazy, and unemployed. | In one week, it had fifteen million followers.
+c4 | .7 | nar || And then, the joke put on its shoes.
+c5 | .6 | nar || A big medical exam had leaked. Students camped out in Delhi for weeks. There was a hunger strike. | There was a march, and there was tear gas. The police said, they were keeping order.
+c6 | 1.1 | nar || On the fiftieth day, the education minister resigned. And everybody went home.
+d1 | .6 | nar || So, it works. | Careful. A crowd can be loud, and still be wrong. So here are three small questions, for any movement. Especially your favourite one.
+d2 | .6 | nar || Who's really here? A like costs nothing. | A night on the road, costs a lot.
+d3 | .6 | nar || Who are you speaking for? Fifteen million followers aren't fifteen million votes. | Somewhere, there's a girl with no phone. And an opinion.
+d4 | 1.1 | nar || And, is it true? | A meme is a brilliant match. But it's a terrible lamp.
+e1 | .6 | nar || We know what happens when the second clock just stops.
+e2 | .6 | nar || Bangladesh, twenty twenty-four. It began with a quota for government jobs. The court changed the quota. | But people had already been shot. And nobody was talking about quotas any more. In August, the prime minister fled.
+e3 | .6 | nar || Nepal, twenty twenty-five. It began with a ban on apps. The ban was lifted the same night. | Nineteen people were already dead. By the next day, the prime minister was gone.
+e4 | .6 | nar || It's never about the first thing. It's about the answer to the first thing. | Every proud, slow, silent answer, brings a few more people out.
+e5 | 1.2 | nar || More than a thousand people died in Bangladesh. More than seventy, in Nepal. | Remember them, when somebody tells you that a revolution is exciting.
+f1 | .5 | nar || India has things that others would love to have. Courts. Elections. A parliament. States that can say no.
+f2 | .6 | nar || And honestly, you want some of it to be slow. You don't want a court that decides by hashtag. | One day, the hashtag might be about you.
+f3 | .6 | nar || Slow can mean careful. | But slow, and silent? That's something else.
+f4 | .5 | nar || Which exam? Which date? Who's responsible? My name is missing from the voters' list. Where do I go, to put it back?
+f5 | 1.0 | nar || That doesn't need a revolution. | That needs a notice board.
+g1 | .5 | nar || So the two clocks have to make a deal.
+g2 | .6 | nar || The fast one has to learn to check. Say what you know. Say what you're only guessing. And ask for something, that can actually be done.
+g3 | .5 | clk || We opened the case today. This is the date. This is my name. And this is where you complain.
+g4 | .8 | nar || And the slow one, has to learn to say that. | Out loud. Before anybody has to shout.
+h1 | .6 | nar || Riya's exam is on again. New date. Room fourteen.
+h2 | .7 | nar || She's still in the group. She still makes the memes. | But she also sent in one question, with her own name on it. And thirty days later, something strange happened.
+h3 | 1.1 | nar || Somebody wrote back.
+h4 | .7 | nar || If a country only answers to riots, it will get riots. | And if a movement thinks that viral means true, it will lose the truth first.
+h5 | 6.8 | nar || The fast clock can wake a country up. The slow clock has to get it dressed. | They only work, when each of them can hear the other one tick.

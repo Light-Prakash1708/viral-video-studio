@@ -2,6 +2,8 @@
 import json,re,os,sys,difflib,numpy as np
 P='projects/outrage'; SR=48000; EST='--est' in sys.argv; T=0.9; out=[]; cache={}
 CF=P+'/build/align.json'; cache=json.load(open(CF)) if os.path.exists(CF) else {}
+import glob
+for f_ in glob.glob(P+'/build/align_*.json'): cache.update(json.load(open(f_)))
 L=[]
 for l in open(P+'/script.txt'):
     if '||' in l: h,t=l.rstrip('\n').split('||',1); i,g,w=[x.strip() for x in h.split('|')][:3]; L.append((i,float(g),w,t.strip()))

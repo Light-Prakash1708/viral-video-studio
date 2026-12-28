@@ -1,0 +1,14 @@
+{
+ "base": "Male storyteller, late twenties, warm and very close to the microphone, quick-witted and a little wry, like telling a friend something important late at night. Natural, lively, with real feeling underneath. Fair to everybody. Never preachy, never shouting, never a trailer voice.",
+ "pace": 2.7,
+ "who": { "clk": { "spk": "uncle_fu", "base": "A kind, tired office clerk near retirement, plain and clear, slightly shy, reading a notice aloud to a waiting room. Honest." } },
+ "say": { "Riya": "Ria" },
+ "a1": "Quick, factual, a small shock.", "a2": "Tender, then dry.", "a3": "Speeding up, exact, amused.", "a4": "Slow down completely. Very dry on 'On Thursday'.", "a5": "Intimate, intriguing.",
+ "b1": "Conversational, a sigh.", "b2": "Clear with the numbers, then quieter.", "b3": "Fair, a small smile, then serious.", "b4": "Quiet. Honest.",
+ "c1": "Neutral, careful, like a newsreader who is a friend.", "c2": "Fair and neutral. Light on the last sentence.", "c3": "Amused, faster.", "c4": "Playful, then a held breath.", "c5": "Serious, factual, balanced.", "c6": "Simple and quiet.",
+ "d1": "Bright, then a raised finger. Friendly.", "d2": "Simple. Slower on the second half.", "d3": "Fair. Tender about the girl.", "d4": "Slow and precise. Enjoy the last sentence.",
+ "e1": "Dark, low.", "e2": "Sober documentary telling. Heavy.", "e3": "Sober, slow, respectful.", "e4": "Clear and quiet. The key thought.", "e5": "Very quiet, grave, respectful.",
+ "f1": "Hopeful, counting on fingers.", "f2": "Honest, confiding. A small chill on the last sentence.", "f3": "Thoughtful, then colder.", "f4": "Quick, worried, like somebody at a counter.", "f5": "Dry humour.",
+ "g1": "Warm, practical.", "g2": "Friendly, firm.", "g4": "Gentle, serious.",
+ "h1": "Light.", "h2": "Fond, growing curious.", "h3": "Soft, moved, amazed.", "h4": "Clear and strong, not loud.", "h5": "Warm, slow, close. Very quiet at the end."
+}
