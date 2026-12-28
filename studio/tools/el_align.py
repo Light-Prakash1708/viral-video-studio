@@ -4,7 +4,7 @@ from faster_whisper import WhisperModel
 P,LANG=sys.argv[1:3]; S=24000; L=[]
 for l in open(P+'/script.txt'):
     if l.startswith('#') or '||' not in l: continue
-    p=[x.strip() for x in l.split('||')]; L.append((p[0].split('|')[0].strip(),p[1],(p[0].split('|')+['',''])[1].strip()))
+    p=[x.strip() for x in l.split('||')]; L.append((p[0].split('|')[0].strip(),p[1],(p[0].split('|')+['','',''])[int(os.environ.get('COL','1'))].strip()))
 L=[q for q in L if not os.environ.get('ONLY') or q[2] in os.environ['ONLY'].split(',')]; L=[q[:2] for q in L]; ids=[a for a,_ in L]; T=dict(L); norm=lambda s:[w for w in re.sub(r"[^\w\s']",' ',s.lower().replace('|',' ')).split()]
 w=WhisperModel(os.environ.get('WH','small'),device='cpu',compute_type='int8',cpu_threads=2); R={}; os.makedirs(P+'/vo_raw',exist_ok=True)
 for a in sys.argv[3:]:

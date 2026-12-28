@@ -1,0 +1,66 @@
+# PHIR? (And then?): id, gap after, who, text. A bar in the text is a held breath
+a1 | .5 | nar || Every child in India knows one magic word.
+a2 | .5 | kid || Phir?
+a3 | .7 | nar || And then? | It keeps the story going. It keeps the grandmother awake.
+a4 | .8 | nani || And then, good won over evil. Now go to sleep.
+a5 | .7 | nar || And you did. Every single time. | Which is a shame. Because that's where the story starts.
+a6 | 5.2 | nar || So tonight, three old stories. | And this time, nobody sleeps.
+b1 | .7 | nar || Long ago, on a mountain of ice, there was a man, and a fire. | His name was Vrikasura. And for six days, he had been giving the fire pieces of himself.
+b2 | .5 | nar || On the seventh day, the only thing left to give, was his head. | He lifts the axe. And a hand comes out of the fire, and stops him.
+b3 | .7 | shiv || Stop. Why so much pain? | I would have come for a cup of water.
+b4 | .5 | nar || That's Shiva. No god is easier to please. Ask for anything, he says. | Anything at all.
+b5 | .9 | vrik || Whoever I touch on the head, let them turn to ash.
+b6 | .7 | nar || Seven days of prayer. And that was the prayer. | Shiva goes quiet. But he has given his word. | And now the most dangerous man alive looks around the empty mountain, for a head to try it on.
+b7 | .9 | nar || There's only one.
+b8 | .9 | nar || So Shiva runs. | Over the snow. | Over the sea. | Over the edge of the map.
+b9 | .9 | nar || And then, in a quiet forest, somebody is dancing. | Her name is Mohini. And she'll marry any man, who can match her steps.
+b10 | 2.6 | nar || Hand on the hip. | Hand on the heart. | Hand to the sky. | He's never been so happy. | Hand, on the head.
+b11 | .5 | nani || And so, good won over evil. Go to sleep.
+b12 | .6 | kid || Phir?
+b13 | .6 | nar || Then look at what's lying there, under the ash. | Discipline, ten out of ten. Focus, ten out of ten. Sacrifice, nobody ever came close. | On paper, he was the best candidate they'd ever had.
+b14 | .7 | nar || And in seven days, nobody asked him the only question that mattered. | What do you want it for?
+b15 | .7 | nar || You've met him, by the way. He was the best worker on the whole floor. | So they gave him the floor.
+b16 | 1.4 | nar || Anybody can earn power. That's only hard work. | Watch whose head the hand lands on first.
+c1 | .7 | nar || Second story. The best job in the universe. | Two guards, at the seventh gate of heaven. Jaya, and Vijaya.
+c2 | .5 | nar || One morning, four little boys walk up to the gate. | No shoes. No appointment.
+c3 | .6 | jaya || The Lord is resting. Come back later.
+c4 | .6 | nar || Except, they aren't boys. They're the oldest souls alive. | They just never saw a reason to grow up.
+c5 | .8 | boy || There are no enemies here. | So who are you protecting him from?
+c6 | .8 | nar || It's a very good question. Nobody has an answer. | And the curse falls. Out. Down to the earth, to be born, and to die, like everybody else.
+c7 | .4 | nar || And then, the door opens. The boss himself comes out. On foot. | And Vishnu doesn't ask, who did this? He says,
+c8 | .9 | vish || They are my people. | So the mistake is mine.
+c9 | .8 | nar || That line is more than a thousand years old. | Some offices are still waiting for it.
+c10 | .5 | nar || He can't take back the curse. But he can give them a choice. | Seven lives, as his friends. | Or three lives, as his enemies.
+c11 | .6 | nar || Seven gentle lives, far from home. | Or three terrible ones, and then, home.
+c12 | .9 | jaya || Three.
+c13 | 2.4 | nar || So they fall.
+c14 | .7 | nar || The first time, they're two golden tyrants. | He comes as a boar. | He comes as a lion.
+c15 | .7 | nar || The second time, a king with ten heads, and a giant who sleeps. | He comes as a prince, with a bow.
+c16 | .7 | nar || The third time, two angry kings, that hardly anybody remembers. | He comes as a cowherd, with a flute.
+c17 | 1.2 | nar || And every time, the monster he's fighting, is somebody he misses.
+c18 | 1.6 | nar || When the last one falls, the old books say, a small light leaves his chest. And it goes straight to Krishna. | As if it knew the way.
+c19 | .6 | kid || Phir?
+c20 | 1.5 | nar || Then ask yourself something. One day, somebody will hand you the hard road. | Is it a test? Or are they just cruel? | It's easy to tell. Look who's walking it with you.
+d1 | .8 | nar || The last story is for grown-ups.
+d2 | .7 | nar || The great war. Day fifteen. | On one side, a teacher. Eighty-five years old, and nobody can beat him. | On the other side, his own students.
+d3 | .6 | nar || Drona has only one weak spot. He has a son. His name is Ashwatthama.
+d4 | .6 | nar || So the students find an elephant, with the same name. It's on their own side. | And they kill it.
+d5 | .7 | bhim || Ashwatthama is dead!
+d6 | .5 | nar || The old man doesn't believe it. So he goes to the one person on that field, who has never told a lie. Yudhishthira.
+d7 | .8 | nar || They say his chariot never even touched the ground. | It floated. Four fingers high.
+d8 | 1.0 | dron || Tell me the truth. Is my son dead?
+d9 | 1.6 | yudh || Ashwatthama is dead. | The elephant.
+d10 | .9 | nar || In the story you were told, a conch is blown, and nobody hears the second part. | In the old book, there is no conch. | He just, lowers his voice.
+d11 | 1.2 | nar || The teacher puts down his bow. He closes his eyes. | And the war goes over him, like water.
+d12 | .5 | nani || And so, good won over evil.
+d13 | .6 | kid || Phir?
+d14 | 1.2 | nar || Then look down. | The wheels are on the ground. Like everybody else's.
+d15 | 1.2 | nar || And three nights later, the son walks into their sleeping camp. | In the morning, five of their children don't wake up.
+d16 | .8 | nar || So the half-truth worked. They won. | It just sent the bill, to somebody else.
+d17 | 1.4 | nar || Is it always wrong, to say only half? No. Sometimes, half is kindness. | But here's a small test. If you have to lower your voice for the other half, you already know, which half was the truth.
+e1 | .7 | nar || So, who was good? The gift came from a god. The monsters were the loyal ones. And the lie came from the most honest man alive.
+e2 | .7 | nar || Maybe that's why these stories never go to sleep. They aren't about good people, and evil people. They're about a Tuesday. | Somebody gives you power. Somebody gives you a hard road. Somebody asks you a question, and you only want to answer half.
+e3 | 1.4 | nar || And in that moment, nobody tells you, which side you're on.
+e4 | .7 | nar || Years later, it's the grandmother, who can't sleep.
+e5 | 1.3 | anu || And so, good won over evil. Now go to sleep, Nani.
+e6 | 6.5 | nani || Phir?
