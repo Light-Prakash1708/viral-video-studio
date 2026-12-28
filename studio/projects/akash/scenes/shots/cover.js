@@ -13,7 +13,7 @@ cover(w('b3', 'bet') + .1, w('b3', 'but') - .2, null, { ...at(10, 1400, 760, 420
 cover(w('b3', 'so') + .4, w('b3', 'to') - .2, 'vinata', { size: 'cu', side: .4, lead: -.1 });
 cover(w('b3', 'her') - .3, w('b3', 'asks') + .5, 'gboy', { size: 'mcu', side: -.5, up: -.2 });
 cover(w('b5', 'live') - .5, w('b5', 'kept') - .3, null, { ...at(9.6, 960, 520, 360), side: .5, push: .18, roll: .05 });
-cover(w('b7', 'everlasting') - .2, w('b7', 'in') - .15, null, { ...at(8.8, 960, 800, 420), side: -.5, push: .14 });
+cover(w('b7', 'everlasting') - .2, w('b7', 'in') - .15, null, { ...at(8.8, 960, 822, 330), side: -.4, push: .12 });
 cover(w('b7', 'hands') + .55, w('b7', "doesn't") - .05, 'garuda', { size: 'ecu', side: .25, push: .1 });
 cover(w('b7', "doesn't") - .05, s('b8') - .5, 'garuda', { size: 'cu', side: -.35 });
 cover(w('b8', 'says') - .1, w('b8', 'let') + .1, 'garuda', { size: 'mcu', side: .4, lead: .12 });
@@ -35,7 +35,7 @@ cover(w('c8', "wasn't") - .1, w('c8', 'they') - .7, 'kr5', { size: 'mcu', side: 
 cover(w('c8', 'same') - .15, s('c9') - .56, 'kr4', { size: 'cu', side: .4 });
 cover(w('c9', 'with') - .2, w('c9', 'one') - .3, 'kr6', { size: 'cu', side: -.4, lead: .1 });
 cover(w('c9', 'mother') - .4, w('c9', 'you') + .1, null, { ...at(9.6, 1210, 900, 300), side: .5, push: .14 });
-cover(w('c10', 'none') - .2, s('c11') - .48, 'skanda', { size: 'mcu', side: .35 });
+cover(w('c10', 'none') - .2, s('c11') - .48, null, { ...at(9.2, 960, 735, 640), side: .3, push: .08 });
 cover(w('c12', 'asked') - .2, w('c12', 'wanted') + .4, 'skanda', { size: 'cu', side: -.4 });
 cover(w('c12', 'six') - .4, s('c13') - .3, 'kr1', { size: 'mcu', side: .5, lead: .22, truck: .6 });
 cover(s('c13') - .15, w('c13', 'come') - .2, 'skanda', { size: 'cu', side: .35 });
