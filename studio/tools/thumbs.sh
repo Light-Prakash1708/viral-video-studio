@@ -1,0 +1,2 @@
+# thumbs.sh THUMBPROJECT OUTDIR : two 1280 x 720 thumbnails
+cd ~/growkaz-stickman-studio; D=/home/user/viral-video-studio/deliverables/$2; mkdir -p $D; rm -f projects/$1/build/stills/*; timeout 80 nice node render.mjs --project projects/$1 --scale 1 --stills .5,1.5 --format png 2>&1 | grep -iE "error|fail"; n=1; for f in $(ls projects/$1/build/stills/*s_*.png | sort -V); do convert "$f" -filter Lanczos -resize 1280x720 -quality 93 $D/thumbnail_$n.jpg; n=$((n+1)); done; ls -la $D/thumbnail_*.jpg | awk '{print $5,$9}'

@@ -1,0 +1,7 @@
+b4 dkhan_1 .26 3.07
+c3 vikram_1 .17 7.37
+c13 mishi_1 .22 5.0
+d5 reyaansh_1 .19 7.0
+d7 niraj_1 .24 1.36
+g5 mini_1 .27 1.14
+g7 mini_1 3.36 4.0

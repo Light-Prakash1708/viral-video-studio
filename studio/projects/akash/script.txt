@@ -1,0 +1,73 @@
+# WHO GETS TO BE A STAR (working title). id | gap | who || text
+# ---- the ghat
+a1 | .9 | nar || Haridwar. Seven in the evening. | The little lamps have floated away, and everyone's gone home.
+a2 | .5 | nar || Except her. | She came this morning, with a small clay pot. Now the pot is empty, and she doesn't know how to leave.
+a3 | .9 | sadhu || You've missed the last bus.
+a4 | .5 | anu || I know.
+a5 | .8 | nar || He doesn't ask what was in the pot. In this city, nobody has to.
+a6 | .8 | anu || Where do they go?
+a7 | 1.0 | sadhu || Hm. | Why tell you, when I can show you? | Look up.
+a8 | 1.2 | nar || There's no moon tonight. And the sky is the oldest storybook in the world. | The light on every page is old. Some of it left, before you were born.
+a9 | .8 | nar || So, who gets to be a star?
+# ---- Garuda. Altair, setting in the west
+b1 | 4.2 | sadhu || That one first. He leaves early.
+b2 | .6 | nar || Low in the west. Garuda. | This light left him seventeen years ago.
+b3 | .8 | nar || His mother lost a bet. It was a cheat, but a bet is a bet. So she became a servant, to a thousand snakes. | And one day, her son asks them a simple question.
+b4 | .6 | garud || What does it cost, to let my mother go?
+b5 | .6 | nar || Amrit. The drink that makes you live for ever. | It's kept in heaven, behind a wall of fire, a wheel of razors, and two guards who can burn you, with a look.
+b6 | .7 | nar || So he goes. | He swallows a river, and puts out the fire. He makes himself tiny, and flies through the wheel. He throws dust, into the eyes.
+b7 | .9 | nar || And then, he's holding it. Everlasting life, in his own two hands. | And he doesn't take a sip.
+b8 | .9 | nar || He puts it down on the grass, in front of the snakes, and says, there. Now let her go.
+b9 | .7 | nar || The gods took it back, before anyone could drink. So the snakes licked the grass, for one last drop, and it cut their tongues in two. | Look at a snake. It's still true.
+b10 | .8 | sadhu || He could have had for ever. | He wanted his mother home.
+# ---- Kalpurush and the Krittikas
+c1 | 1.4 | nar || Nine o'clock. Three stars, in a straight line. | Everybody on earth knows them. In India he's Kalpurush. Some people see a hunter. The old man sees a child.
+c2 | .8 | nar || There was a demon, Tarakasura, who was given one wish. He couldn't ask to live for ever. So he was clever about it.
+c3 | .5 | tarak || Then let me only be killed, by a baby. Seven days old. The son of Shiva.
+c4 | .6 | nar || It was a very safe bet. Shiva had lost his wife. He'd shut his eyes, on top of a mountain, and he wasn't planning to open them.
+c5 | .8 | nar || But somebody climbed up, and sat down next to him. She didn't say anything. She waited. | Her name was Parvati. | And one day, he opened his eyes.
+c6 | .9 | nar || Their child was born far away, in the tall grass, with nobody there. And he was crying.
+c7 | 1.0 | nar || Now look higher, almost above your head. A tiny cloud of stars. Count them. | Most people get six.
+c8 | .8 | nar || Six wives, of six great sages. One day, somebody started a rumour about them. It wasn't true. | They were thrown out, the same evening.
+c9 | .9 | nar || Six women, with no home. One baby, with no mother. | You can guess the rest.
+c10 | .7 | nar || They say he grew six faces, so that none of them had to wait.
+c11 | 1.0 | nar || And on the seventh day, he picked up a spear.
+c12 | 2.6 | nar || When it was over, heaven asked him, what he wanted. And he turned around, to the six of them.
+c13 | .6 | skand || You're my mothers. | Come and live, where everyone can see you.
+c14 | .8 | nar || That's Krittika. And that's why his name is Kartikeya.
+c15 | .8 | anu || But there are seven sages. | Who's the seventh wife?
+c16 | .7 | sadhu || Ah. | She comes after midnight.
+# ---- the dog
+d1 | 1.4 | nar || Midnight. Follow the three stars down. You can't miss it. It's the brightest star in the whole sky. | This light left, eight and a half years ago. Think of who was walking next to you, eight and a half years ago.
+d2 | 1.0 | nar || When the great war was over, and they were old, five brothers and their wife gave everything away. They walked north, to look for the door of heaven. | And a stray dog came along.
+d3 | .8 | nar || It was a long way. Draupadi fell first. Then Sahadeva. Nakula. Arjuna. Bhima. | Until there was one old man, in the snow. And the dog.
+d4 | .9 | nar || And then, a chariot. The king of the gods himself opens the door.
+d5 | .5 | indra || Welcome, Yudhishthira. | But heaven has no place, for people with dogs.
+d6 | .9 | nar || He's buried everyone he loves. He's one step away. And he's so tired.
+d7 | .9 | yudh || Then I'm not coming.
+d8 | 1.2 | nar || And the dog, was never a dog. | It was Dharma. Goodness itself. It had walked behind him all the way, to see what he'd do, when there was nobody left to see it.
+d9 | .8 | nar || Far away, the Greeks looked up at the same star. They called it the Dog Star, too.
+# ---- the seventh
+e1 | 1.4 | nar || Two in the morning. Seven stars climb out of the north. The seven sages. | Second from the end of the handle, that's Vashishtha. | Now look harder.
+e2 | .9 | anu || There's another one. | A tiny one, right beside him.
+e3 | .7 | sadhu || Arundhati. The seventh.
+e4 | .7 | nar || At a wedding, the priest takes the two of them outside, and shows them this. Not the big star. Not the small one. The two of them.
+e5 | .6 | nar || Because they don't follow each other. They travel together. | And that light left them, eighty-three years ago.
+e6 | 1.2 | anu || Eighty-three. | She was eighty-three.
+# ---- the teacher of the losing side
+f1 | 2.0 | nar || Five o'clock. Almost morning. And the brightest of them all, comes last. | Shukra. You say his name every week. Shukravar. Friday.
+f2 | .8 | nar || He was the best student in the class. But the teacher's son, was in the same class. | So he left. And he went to teach the ones nobody else would teach. The demons. The losing side.
+f3 | .8 | nar || Then, while he was away, the war came to his house. And it took his mother.
+f4 | 1.0 | nar || They say he hung himself upside down, over a fire of leaves, and breathed smoke, for a thousand years. He wanted only one thing. | The word, that brings back the dead.
+f5 | .7 | nar || And Shiva gave it to him.
+f6 | 1.2 | anu || Can you teach it to me?
+f7 | 1.2 | sadhu || You know it already. | It's very short.
+f8 | .9 | sadhu || Somebody tells the story. | And somebody asks.
+# ---- morning
+g1 | 1.6 | nar || The sky turns blue. And one by one, they go out.
+g2 | .7 | anu || They're leaving.
+g3 | .8 | sadhu || They never leave. | It only gets too bright, to see them.
+g4 | 1.8 | nar || The first bus is at six. And in the next seat, there's a little girl, looking at an empty clay pot.
+g5 | .6 | kid || What was in it?
+g6 | 1.0 | anu || A story. | Long ago, there was a grandmother, who couldn't sleep.
+g7 | 1.2 | kid || Phir?
