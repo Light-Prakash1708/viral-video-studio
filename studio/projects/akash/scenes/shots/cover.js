@@ -72,7 +72,7 @@ cover(s('g2') - .15, e('g2') + .3, 'anuT', { size: 'cu', side: -.4 });
 cover(w('g3', 'leave') - .3, w('g3', 'only') + .4, 'sadhu', { size: 'cu', side: .4 });
 cover(w('g3', 'bright') - .1, e('g3') + .5, 'anuT', { size: 'cu', side: -.3, up: .15 });
 cover(w('g4', 'little') - .3, w('g4', 'looking') + .2, 'bus', { size: 'cu', side: -.4, lead: -.08 });
-cover(w('g4', 'empty') - .4, e('g4') + .3, null, { ...at(9.2, 690, 860, 300), side: .4, push: .12 });
+cover(w('g4', 'empty') - .4, e('g4') + .3, null, { ...at(9.1, 696, 759, 250), side: .35, push: .06 });
 cover(s('g5') - .15, e('g5') + .3, 'bus', { size: 'cu', side: .3 });
 cover(s('g6') - .3, w('g6', 'long') - .36, 'anuT', { size: 'cu', side: .3 });
 cover(s('g7') - .4, e('g7') + .45, 'bus', { size: 'ecu', side: -.2, push: .1 });
