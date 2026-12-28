@@ -102,3 +102,7 @@ User (27 Dec 2026): "Handle everything on your own , music sound voice effectes 
 - The other ghost films follow the same idea: nothing shown fully at the start, dread before reveal.
 - Broken bridge and the car in it: redrawn (engine/khunia/pul.js).
 - "If the limit hit, continue working on all four videos whenever limit resets on your own": an hourly check-in on the session does this; delete it when all four are delivered.
+
+## Delivered (28 Dec 2026)
+Philosophy Short, Ek Sikka Zyada, Raat Ki Library and The Dead Man's Signal were finished and sent. All follow the user's rule of slow dread instead of jump scares.
+Faster rendering: `softly()` in engine/khunia/film.js blurs a whole background once; `node render.mjs --prof t1,t2` shows how long a frame takes to draw.
