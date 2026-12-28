@@ -1,0 +1,48 @@
+# THE INVISIBLE POPULATION. Columns: id, gap after, who, then the line. A single bar inside a line is a breath.
+a1 | .6 | nar || A baby is born, at four in the morning.
+a2 | .6 | nar || Ten fingers. Ten toes. A very strong opinion about the light. | Healthy. Loud. Perfect.
+a3 | .7 | nar || And then, a nurse picks up a pen. | And the pen stops.
+a4 | .6 | nar || Because the form wants one word. Boy, or girl. And this baby's body hasn't read the form.
+a5 | 4.2 | nar || Everybody looks at the pen. | Nobody looks at the baby.
+b1 | .5 | nar || Let's call the baby Kiran. It means a ray of light. And the name fits anybody.
+b2 | .6 | nar || Kiran is intersex. That isn't an opinion. And it isn't an identity. | It's a body.
+b3 | .6 | nar || Chromosomes. Hormones. Anatomy. Most bodies line up neatly behind one word, or the other. | Some never have.
+b4 | .6 | nar || Sometimes you can see it at birth. Sometimes it shows up at thirteen. Sometimes, nobody ever finds out.
+b5 | .6 | nar || Some of these babies need a doctor, quickly. | Many just need the grown-ups to stay calm.
+b6 | 1.0 | nar || And who Kiran is inside, that's a different question. Kiran can answer it one day, in words. | Right now, Kiran is four hours old.
+c1 | .5 | nar || But the form is waiting. And an empty box makes people nervous.
+c2 | .7 | nar || So somebody decides. One small tick. It takes less than a second.
+c3 | .5 | nar || And then the tick goes for a walk. Onto the birth certificate. The school register. The identity card. The passport.
+c4 | .9 | nar || Every office copies it from the office before. | And nobody ever goes back to ask.
+c5 | .6 | nar || And sometimes, the tick isn't enough. Sometimes they correct the baby, to match the paper.
+c6 | .8 | nar || Operations, on children who were never in danger. They can't be undone. And they can't be agreed to, by somebody who can't talk yet.
+c7 | 1.1 | nar || In twenty nineteen, one state said stop. Tamil Nadu. Unless a life is at risk, you wait. | The rest of the country is still thinking about it.
+d1 | .6 | nar || So, how many people like Kiran are there in India?
+d2 | .5 | nar || Count only the rarest cases, and it's about one in five thousand. Count every variation, and some researchers say seventeen in a thousand.
+d3 | .6 | nar || In a country this size, that means somewhere between two and a half lakh people, | and two and a half crore.
+d4 | 1.0 | nar || That isn't a statistic. | That's a shrug.
+d5 | .4 | nar || In twenty eleven, the Census tried something new. A third box. With one word on it.
+d6 | .5 | mach || Other.
+d7 | .6 | nar || Nearly five lakh people went in. Transgender people. Intersex people. People who didn't like the question. Everybody who wasn't the first two.
+d8 | 1.1 | nar || Fifty-five thousand of them were children, under seven years old. | Nobody asked what it meant. They just closed the lid.
+e1 | .6 | nar || The law did have a word for Kiran, once. In twenty nineteen, it got its own line. A person with intersex variations.
+e2 | .7 | nar || In twenty twenty-six, Parliament rewrote that law. | And the line was gone. Folded, inside somebody else's definition.
+e3 | .6 | nar || Now, be careful here. Transgender people need protecting too. But it isn't the same thing. | One is about who you are. The other is about the body you arrived in.
+e4 | 1.1 | nar || And when you push two different people into one box, you haven't protected them both. | You've lost count of one.
+f1 | .5 | nar || And this is the worst possible moment, to lose count.
+f2 | .5 | nar || This December, Parliament voted to redraw the political map of India. Up to eight hundred and fifty seats. New lines, around everybody's front door.
+f3 | .6 | nar || And the lines follow the people. That's the whole idea. Heads become seats. Seats become voices. Voices become hospitals, and schools, and money.
+f4 | .9 | nar || So if you aren't in the count, you aren't in the map. | You're a hole in it, in the shape of a person.
+f5 | 1.2 | nar || In February, somebody will knock on every door in the country. Forty questions. Number three is your sex. | And Kiran is sitting by the door, practising the answer.
+g1 | .5 | nar || To be fair, a new box isn't magic. Some intersex people don't want a special box on a baby's papers at all. | They've seen what people do with labels.
+g2 | .6 | nar || So it has to be private. It has to be safe. And one day, it has to be Kiran's own choice.
+g3 | .6 | nar || But the human rights commission has now said, count them in their own right. And a petition is waiting in the Supreme Court. Even the Chief Justice called it a good one.
+g4 | 1.1 | nar || The activist who filed it puts it in one sentence. | You cannot protect, what you refuse to count.
+h1 | .5 | nar || And what are they asking for? It's almost embarrassing, how small it is.
+h2 | .5 | nar || Two questions, instead of one. What body were you born with? And, who are you?
+h3 | .5 | nar || A surgeon who waits.
+h4 | .5 | nar || And a pen, that is allowed to write: we don't know yet.
+i1 | .7 | nar || Four in the morning. Same room. Same form. Same pen.
+i2 | .8 | nar || The nurse looks at the empty box. | Then she puts the paper down. And picks up the baby.
+i3 | .9 | nurse || Hello, Kiran.
+i4 | 6.5 | nar || Counting people, was never really about numbers. | It starts, when somebody looks up from the form.
