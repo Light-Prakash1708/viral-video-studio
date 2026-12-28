@@ -18,6 +18,8 @@ Kiran is a drawn character, not a real person.''',
 '''GOOD TO KNOW
 How many people are intersex depends on what you count. A narrow medical definition gives about 0.018 percent. A broad one gives up to 1.7 percent. India has never counted, so the film shows both.
 Not every intersex person wants a separate box on a birth certificate. The film says so too.
+The official birth form also has a third option, "transgender". It has no option for intersex, or for "we don't know yet".
+The new political map: both Houses passed the 132nd Amendment Bill in December 2026. It still needs the approval of the states.
 
 SOURCES
 Census 2011, the "Other" box, 4,87,803 people: https://pib.gov.in/PressReleasePage.aspx?PRID=1806166
