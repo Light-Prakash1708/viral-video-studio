@@ -9,9 +9,13 @@ for i,t in L:
     h=json.load(open(f+'.json'))['h']; ws=t.replace('|',' ').split()
     if out.get(i,{}).get('h')==h and out[i]['n']==len(ws): continue
     W=W or WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=2); a,sr=sf.read(f,dtype='float32'); D=len(a)/sr
-    seg,_=W.transcribe(f,language='en',word_timestamps=True,beam_size=1,condition_on_previous_text=False,initial_prompt=' '.join(ws)); q=[(cl(x.word),x.start,x.end) for s in seg for x in s.words]; m=difflib.SequenceMatcher(None,[cl(x) for x in ws],[x[0] for x in q],autojunk=False); R=[None]*len(ws)
-    for b in m.get_matching_blocks():
-        for z in range(b.size): R[b.a+z]=[q[b.b+z][1],q[b.b+z][2]]
+    R=None
+    for kw in (dict(beam_size=1,initial_prompt=' '.join(ws)),dict(beam_size=3)):      # a second listen without the script when the first one skipped words
+        seg,_=W.transcribe(f,language='en',word_timestamps=True,condition_on_previous_text=False,**kw); q=[(cl(x.word),x.start,x.end) for s in seg for x in s.words]; m=difflib.SequenceMatcher(None,[cl(x) for x in ws],[x[0] for x in q],autojunk=False); R1=[None]*len(ws)
+        for b in m.get_matching_blocks():
+            for z in range(b.size): R1[b.a+z]=[q[b.b+z][1],q[b.b+z][2]]
+        if R is None or sum(r is not None for r in R1)>sum(r is not None for r in R): R=R1
+        if sum(r is not None for r in R)/len(R)>=.85: break
     ok=sum(r is not None for r in R)/len(R); j=0
     while j<len(ws):
         if R[j] is None:
