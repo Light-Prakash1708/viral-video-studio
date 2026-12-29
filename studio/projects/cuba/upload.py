@@ -1,15 +1,17 @@
 import sys; sys.path.insert(0,'tools'); from upload3d import write
 write('projects/cuba','/home/user/viral-video-studio/deliverables/cuba-film',
-[('a1','1:25 A.M. The Order'),('b1','1. Ninety Miles'),('c1','2. Sixty Years of Bad Nights'),('d1','3. The Squeeze'),('e1','4. December Goes Quiet'),('f1','5. Nine Minutes in the Dark'),(('f8',-.4),'6. 1:57 A.M.'),('g1','7. Two Stories About One Fire'),('g5','8. What Has Been Checked'),('h1','9. The World Answers'),('i5','10. Three Roads From Here')],
+[('o1','Four Minutes, Three Clues'),('b1','1. Ninety Miles'),('c1','2. Sixty Years of Bad Nights'),('d1','3. The Squeeze'),('e1','4. December Goes Quiet'),('f1','5. Nine Minutes in the Dark'),(('f8',-.4),'6. 1:57 A.M.'),('g1','7. Two Stories About One Fire'),('g5','8. What Has Been Checked'),('h1','9. The World Answers'),('j1','10. The Three Clues, Together'),('i5','11. Three Roads From Here')],
 '''TITLE (pick one)
 1. 1:57 A.M. The Night America Bombed Cuba
 2. What Was Inside? The Night America Bombed Cuba
-3. 4 Minutes Before the Bombs: America, Cuba and One Text Message
+3. 4 Minutes Before the Bombs: 3 Clues From the Night America Hit Cuba
 4. The $195 Drone and the $100 Million Jet
 5. Two Presidents, One Fire: What Really Happened in Havana?
 
 DESCRIPTION
-At 1:53 a.m. on 28 December 2026, an American senator got a text from the secretary of state. By the Pentagon's own timeline, thirty-two bombs were already gliding toward Havana.
+At 1:53 a.m. on 28 December 2026, a teacher in Havana was asleep. On an American senator's phone, a text from the secretary of state had just landed. By the Pentagon's own timeline, thirty-two bombs were already gliding toward Cuba.
+
+Three clues sit behind that night: a secret offer, a text message and a drone that looks like one you can buy online for $195.
 
 This is the story of that night, minute by minute. And of the question two countries answer in two completely different ways: why?
 
@@ -24,6 +26,8 @@ The Guardian: https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-ad
 The Guardian, background: https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next
 Fox 5 DC, how it was carried out: https://www.fox5dc.com/news/how-us-carried-out-strikes-cuba
 Axios, May 2026, on drones: https://www.axios.com/2026/05/17/us-military-drones-cuba
+Task & Purpose, May 2026, on the carrier USS Nimitz: https://taskandpurpose.com/news/uss-nimitz-caribbean-cuba/
+Military Times, May 2026: https://www.militarytimes.com/news/your-navy/2026/05/21/uss-nimitz-arrives-in-caribbean-as-us-cuba-tension-mounts/
 Latin Times, Cuba denies talks: https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563
 Security Council Report: https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php
 Also: Associated Press, Reuters, AFP, Miami Herald (satellite pictures), YouGov, Congressional Research Service.
@@ -36,7 +40,7 @@ MUSIC
 "Signal to Noise", "Nightfall", "Passage of Time", "Memories of Stone", "Hiraeth", "Penumbra", "Unraveling", "A Kind of Hope", "This Too Shall Pass", "Hymn to the Dawn" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
 
 VOICES, CHARACTERS AND SOUND
-Narration, voices and several sound effects were made with ElevenLabs (AI). The people are drawn cartoon characters. Officials are shown only doing or saying what news reports describe. Their quoted words are read by other AI voices; these are not recordings and not imitations.
+Narration, voices and several sound effects were made with ElevenLabs (AI). The people are drawn cartoon characters. Officials are shown only doing or saying what news reports describe. Ships, planes and drones are animated models; the drone formation is an illustration, not a picture of Cuba's drones. Their quoted words are read by other AI voices; these are not recordings and not imitations.
 
 #Cuba #Havana #WorldNews #Documentary #ToonTheory
 

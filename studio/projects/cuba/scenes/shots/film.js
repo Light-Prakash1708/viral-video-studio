@@ -1,4 +1,7 @@
 // 1:57 A.M. The night America bombed Cuba. One film, five parts.
-import { registerShot } from '/engine/core.js'; import { show } from '/engine/lens/show.js';
-for (const p of [1, 2, 3, 4, 5, 6, 7, 8, 9]) try { await import(`/project/scenes/parts/p${p}.js`); } catch (e) { console.log('ERROR part', p, e.stack || e); }
-registerShot('film', { draw(g, t) { show(g, t); } });
+import { registerShot } from '/engine/core.js'; import { show } from '/engine/lens/show.js'; import { post } from '/engine/strike/trans.js'; import { bars } from '/engine/strike/ui.js';
+for (const p of [1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 10]) try { await import(`/project/scenes/parts/p${p}.js`); } catch (e) { console.log('ERROR part', p, e.stack || e); }
+// a small red number whenever one of the three clues comes back
+const { w, S, Z, seg, sm, out } = await import('/project/scenes/parts/common.js'); const TAG = [[1, w('e1', 'secret') - .35, 3.2], [2, S('f7') + .55, 2.3], [3, w('g8', 'photos') + .9, 1.0]];
+const tag = (g, t) => { for (const [n, a, d] of TAG) { if (t < a || t > a + d) continue; const k = out(seg(t, a, a + .3)), o = 1 - sm(seg(t, a + d - .25, a + d)), x = 1920 - 96 - 300 + (1 - k) * 460, y = 104; g.save(); g.globalAlpha = o; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 24; g.fillStyle = '#f5f0e2'; g.beginPath(); g.roundRect(x, y, 300, 108, 10); g.fill(); g.shadowBlur = 0; g.fillStyle = '#c9342a'; g.beginPath(); g.roundRect(x + 10, y + 10, 82, 88, 7); g.fill(); g.fillStyle = '#fff'; g.font = '400 74px Anton'; g.textAlign = 'center'; g.fillText(String(n), x + 51, y + 82); g.textAlign = 'left'; g.fillStyle = '#141a2c'; g.font = '400 58px Anton'; g.fillText('CLUE ' + n, x + 110, y + 76); g.restore(); } };
+registerShot('film', { draw(g, t) { show(g, t); tag(g, t); if (post(g, t)) bars(g); } });

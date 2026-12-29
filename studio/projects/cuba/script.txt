@@ -1,12 +1,13 @@
-# 1:57 A.M. THE NIGHT AMERICA BOMBED CUBA. Second script: one mystery (what was inside?), one person (the teacher), one clock (four minutes). As of 29 December 2026.
-a1 | .55 | nar || One twenty-five in the morning. | December twenty-eighth, twenty twenty-six. | In Florida, the president of the United States gives an order.
-a2 | .5 | nar || Twenty-eight minutes later, a senator's phone lights up. | It's a text, from the secretary of state.
-a3 | .7 | nar || But by the Pentagon's own timeline, | the bombs are already in the air.
-a4 | .6 | nar || Ninety miles from Florida, the city of Havana is asleep. | So is a teacher. Fifty-three years old. Her house is near the harbour.
-a5 | 7.0 | nar || In four minutes, it will shake. | And then, at one fifty-seven...
-a6 | .6 | nar || Thirty-two bombs. Four warehouses. One person hurt, according to Cuba. | And one question, that two countries answer in two completely different ways. | What was inside?
-a7 | 1.1 | nar || This is the story of the four minutes that brought two neighbours to the edge. | What we know, as of December twenty-ninth. | And what nobody has proved.
-b1 | 2.3 | nar || To understand that night, start with the map. | This is Florida. And this, is Cuba.
+# 1:57 A.M. THE NIGHT AMERICA BOMBED CUBA. Third script: a spoken hook (one sleeping woman, four minutes), three clues promised in the first minute and put together at the end. As of 29 December 2026.
+o1 | .55 | nar || This woman has four minutes left to sleep.
+o2 | .45 | nar || She doesn't know it. | But a text has just landed, on an American senator's phone.
+o3 | 3.6 | nar || And by the Pentagon's own timeline, | thirty-two bombs are already in the air.
+o4 | .5 | nar || America says it destroyed hidden attack drones. | Cuba says it never built a weapon to attack America.
+o5 | .6 | nar || So what was really inside those warehouses?
+o6 | .7 | nar || There are three clues. | A secret offer, reported only weeks before the bombs. | A text message, sent four minutes before they hit. | And a drone, that looks like one you can buy online, for a hundred and ninety-five dollars.
+o7 | 3.4 | nar || Put them together, | and this stops being a story about one night. | It becomes a story about what happens next.
+o8 | 1.2 | nar || So, let's rewind. | One twenty-five in the morning. | In Florida, the president of the United States gives an order.
+b1 | 2.44 | nar || Now look at the map. | This is Florida. And this, is Cuba.
 b2 | .5 | nar || Between them, ninety miles of water. | That's about the drive from Mumbai to Pune.
 b3 | .9 | nar || And yet, for more than sixty years, these two neighbours have lived one bad night away from war.
 c1 | .5 | nar || Nineteen fifty-nine. | Fidel Castro's rebels come down from the mountains, and throw out a dictator that Washington had backed. | America's playground becomes America's problem.
@@ -63,6 +64,7 @@ i1 | .5 | nar || So, where are we now? | Cuba has cut diplomatic ties. Its army 
 i2 | .3 | nar || The president says there are talks. And that he may go,
 i3 | .4 | qt || all the way.
 i4 | .7 | nar || Cuba says there are no talks at all.
+j1 | .8075 | nar || So, put the three clues together. | An offer to leave, and nobody left. | A warning to one senator, four minutes before the bombs. | And a weapon, that nobody independent has confirmed. | They don't tell us who's right. | They tell us how little time there was. And how little proof we've been shown.
 i5 | .5 | nar || From here, there are three roads.
 i6 | .5 | nar || One. It stops. | American officials say no more strikes are planned. | But the president says, phase one is not the end.
 i7 | .5 | nar || Two. The slow squeeze. | More pressure, less fuel, until somebody in Havana bends. Or breaks.
