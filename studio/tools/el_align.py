@@ -1,7 +1,7 @@
 """el_align.py PROJECT LANG name=firstId-lastId ... : cut long ElevenLabs takes into script lines. Whisper hears every word with its time, the words are matched to the script in order, and each cut is placed in the quietest spot between two lines."""
 import sys,re,json,wave,subprocess,difflib,os,numpy as np
 from faster_whisper import WhisperModel
-P,LANG=sys.argv[1:3]; S=24000; L=[]
+P,LANG=sys.argv[1:3]; S=int(os.environ.get('SR','24000')); HP=S//100; L=[]
 for l in open(P+'/script.txt'):
     if l.startswith('#') or '||' not in l: continue
     p=[x.strip() for x in l.split('||')]; L.append((p[0].split('|')[0].strip(),p[1],(p[0].split('|')+['','',''])[int(os.environ.get('COL','1'))].strip()))
@@ -26,5 +26,5 @@ for a in sys.argv[3:]:
         c.append((j0+best[1]-best[0]/2)*.02)
     c.append(len(x)/S)
     for k,i in enumerate(I):
-        y=x[int(c[k]*S):int(c[k+1]*S)]; e=np.array([np.abs(y[j:j+240]).max() for j in range(0,len(y),240)]); q=np.where(e>.012)[0]; y=y[max(0,q[0]*240-1200):min(len(y),q[-1]*240+3600)].copy(); f=min(480,len(y)//4); y[:f]*=np.linspace(0,1,f); y[-f:]*=np.linspace(1,0,f)
+        y=x[int(c[k]*S):int(c[k+1]*S)]; e=np.array([np.abs(y[j:j+HP]).max() for j in range(0,len(y),HP)]); q=np.where(e>.012)[0]; y=y[max(0,q[0]*HP-5*HP):min(len(y),q[-1]*HP+15*HP)].copy(); f=min(2*HP,len(y)//4); y[:f]*=np.linspace(0,1,f); y[-f:]*=np.linspace(1,0,f)
         o=wave.open(f'{P}/vo_raw/{i}.wav','wb'); o.setnchannels(1); o.setsampwidth(2); o.setframerate(S); o.writeframes((y.clip(-1,1)*32767).astype('<i2').tobytes()); o.close(); json.dump(dict(text=T[i],score=round(E[i][2],2),src=n,h=__import__('hashlib').md5(open(f'{P}/vo_raw/{i}.wav','rb').read()).hexdigest()[:10]),open(f'{P}/vo_raw/{i}.wav.json','w')); print(i,'%.2f s'%(len(y)/S),'match %.2f'%E[i][2],flush=True)

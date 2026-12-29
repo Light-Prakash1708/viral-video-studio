@@ -12,6 +12,10 @@
 "q": {
 "spk": "Serena",
 "base": "Female, neutral, a calm reader reading out a written quote in a documentary. Plain, clear, no acting."
+},
+"qt": {
+"spk": "Ryan",
+"base": "Male, about sixty, an actor plainly reading a politician's written quote for a documentary. Firm, matter of fact, conversational. His own natural voice, no impression, no accent, no exaggeration."
 }
 },
 "a1": "Hushed. Setting a real scene, second by second.",
@@ -60,5 +64,9 @@
 "i8": "Dark.",
 "i9": "Reflective, heavy.",
 "i10": "Very quiet, chilling.",
-"i11": "Direct, to the viewer."
+"i11": "Direct, to the viewer.",
+"g3": "Two words, firm and satisfied.",
+"g12": "Short, brushing the question off.",
+"g14": "Flat, certain, a small shrug.",
+"i3": "Three words, slow, serious."
 }
