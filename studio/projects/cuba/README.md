@@ -27,3 +27,8 @@ Then: "improve the starting drone animation in the three clue scene too". Plan: 
 - Fixed: line d7 had wrong word times, so "PRESSURE FROM OUTSIDE" came 2.4 s early in version 1.
 - engine/lens/show.js: again() now looks its scene up when the film starts, so the loading order of parts does not matter.
 - Join: ~/media/cuba/asm2.py (new pieces + version 1 pieces moved by -432 and +681 frames).
+User (29 Dec, after film v2 was sent): "update cuba short and make it more enganging and interesting especially the starting part".
+## Short, version 2 (projects/cuba10, 29 Dec 2026)
+- 48.9 s, 9:16, loops: first and last frame are the same picture (four F-35s above one small orange drone, "WHY BOMB THIS?").
+- Order: the question, America's own photo, a shop page ($195), one jet = about 500,000 drones, 1:53 in Havana, the text, 32 bombs, 1:57, both answers in one frame, 300+ drones (Axios), the door shut, "one question".
+- engine/strike/home.js: bedroom, clock, glass and warehouse doors shared by film and Short.

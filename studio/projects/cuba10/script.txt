@@ -1,0 +1,11 @@
+# WHY BOMB THIS? (Cuba Short, version 2, 29 Dec 2026). One absurd picture first: four stealth jets, one $195 drone. Ends on the question it opens with, so it loops.
+a1 | .35 | nar || Why would America send four stealth jets, | to bomb this?
+a2 | .3 | nar || One expert says it looks like a drone you can buy online. | For a hundred and ninety-five dollars.
+a3 | 1.05 | nar || And one of those jets? | About a hundred million.
+b1 | .3 | nar || So here's what happened. | One fifty-three in the morning. | In Havana, this teacher is fast asleep.
+b2 | .3 | nar || In America, a senator gets a text from the secretary of state. | But thirty-two bombs are already in the air.
+b3 | 2.2 | nar || Four minutes later.
+c1 | .35 | nar || Washington says it hit hidden attack drones, that could reach America. | Havana says it never built a weapon to attack America.
+c2 | .35 | nar || And back in May, Axios reported that U.S. intelligence believed Cuba had more than three hundred military drones.
+c3 | .35 | nar || So what was really inside? | Nobody independent has confirmed it.
+d1 | .1 | nar || Which leaves us with one question.
