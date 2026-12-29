@@ -35,7 +35,7 @@ fx('whooshl',B1-.2,-15); fx('shimmer',B1+1.0,-20); fx('slab',w('b1','florida')-.
 for i,c in enumerate(C): fx('whooshl' if i else 'whoosh',c-.15,-11); fx('shot',c+.35,-11); fx('projector',c+.2,-25); fx('slab',c+.3,-14)
 fx('shot',C[1]+1.4,-13,.4); fx('blastfar',w('c2','lands')-.1,-15); fx('jetpass2',w('c3','flies')-.6,-14,-.3); fx('shot',w('c3','photographs'),-10); fx('braam',w('c3','soviet')-.3,-9);  fx('waves' if has('waves') else 'sea',w('c4','missiles'),-22); fx('lock' if has('lock') else 'slab',w('c4','stays')-.1,-12); fx('subdrop',w('c5','it',1)-.05,-6)
 # ================= the squeeze
-fx('whoosh',D1-.1,-13); fx('swell' if has('swell') else 'shimmer',D1+.6,-19); fx('screech' if has('screech') else 'slab',w('d1','seize'),-20); fx('braam',w('d1','seize')-.05,-10); fx('slab',w('d1','lights')+.55,-10); fx('whoosh',D2-.2,-14); [fx('stampbig',w('d2','tariffs')-.25+i*.1,-11-i*2,(-.5,.5,.1,-.1)[i]) for i in range(4)]
+fx('whoosh',D1-.1,-13); fx('swell' if has('swell') else 'shimmer',D1+.6,-19); fx('screech' if has('screech') else 'slab',w('d1','seize'),-20); fx('braam',w('d1','seize')-.05,-10); fx('slab',w('d1','lights')-.3,-10); fx('whoosh',D2-.2,-14); [fx('stampbig',w('d2','tariffs')-.25+i*.1,-11-i*2,(-.5,.5,.1,-.1)[i]) for i in range(4)]
 L=w('d4','lights')-.1; [fx('shut' if has('shut') else 'click',L+i*.27,-11-i*.6,(-.6,.4,-.2,.6,0,-.4,.3)[i]) for i in range(7)]; fx('subdrop',L+1.7,-9); fx('whooshs',L+.6,-16); [fx('drip',w('d4','water')+.1+i*.55,-10-i*3) for i in range(4)]; fx('whooshs',w('d4','water')+.5,-16); k=w('d4','three')-.25; [fx('pat' if has('pat') else 'knock',D4b+.1+i*.12,-17) for i in range(4)]; [fx('whooshs',k+i*.28,-12) for i in range(3)]; ding(k,-13)
 k=w('d5','five')-.35; [fx('coinspin' if False else 'clink',k+.32+i*.13,-9) for i in range(5)]; ding(k+.2,-12); fx('subdrop',w('d5','month')-.15,-11); fx('braam',w('d6','fault')-.5,-12); ding(w('d6','havana')-.15,-13); ding(w('d6','washington')-.15,-13); fx('ticks',w('d6','more')-.3,-16); fx('whooshl',w('d7','pressure')-.3,-12); fx('stone1',w('d7','cracks')-.2,-9); fx('collapse',w('d7','cracks')-.1,-19)
 # ================= december
@@ -49,7 +49,7 @@ fx('heart',F8+.25,-6); fx('heart',F8+1.2,-5); [fx('heart',t,-5) for t in np.aran
 fx('blast1',IN+.02,-8); fx('glass_2',IN+.28,-3,.3); fx('glass_4',IN+.36,-5,-.3); fx('glass_5',IN+.55,-7,.5); fx('gasp' if has('gasp') else 'breath',IN+.7,-11); fx('blast3',IN+1.1,-11); fx('blastfar',OUT+.1,-6); fx('train' if False else 'wind',OUT,-22)
 def siren(a,b,g,f0=520,f1=880,pan=0.): t=T(b-a); f=f0+(f1-f0)*(.5-.5*np.cos(2*np.pi*t/2.9)); x=np.sin(2*np.pi*np.cumsum(f)/S)+.35*np.sin(4*np.pi*np.cumsum(f)/S); x=conv(lp(x,1500)*np.clip(t/.8,0,1)*np.clip((b-a-t)/1.2,0,1),2.6,.7,1500)[:int((b-a+1)*S)]; put(X_['F'],x*.16,a,db(g),pan)
 siren(OUT+.4,F9b+.4,-12,480,820,-.4); siren(F9c,F10+.5,-8,520,880,.4); siren(F11,G1,-17,500,840,-.5)
-[fx(('blast1','blast2','blast3')[i%3],F9b+h/.82,-7,(0,-.4,.3,.5,-.2,.2)[i]) for i,h in enumerate(HT)]; [ding(F9b+h/.82,-10) for h in HT]; fx('glass_4',w('f9','shatter')-.1,-6,.3); fx('glass_2',w('f9','shatter')+.1,-8,-.4); fx('braam',w('f9','harbour')-.2,-9); m=w('f10','missed')-.35; fx('phonebuzz',m-.02,-8); fx('phonebuzz',m+.75,-10); [fx('heart',F11+.3+i*1.3,-14) for i in range(4)]
+[fx(('blast1','blast2','blast3')[i%3],F9b+h/.82,-7,(0,-.4,.3,.5,-.2,.2)[i]) for i,h in enumerate(HT)]; [ding(F9b+h/.82,-10) for h in HT]; fx('glass_4',w('f9','shatter')-.1,-6,.3); fx('glass_2',w('f9','shatter')+.1,-8,-.4); fx('braam',w('f9','harbour')-.2,-13); m=w('f10','missed')-.35; fx('phonebuzz',m-.02,-8); fx('phonebuzz',m+.75,-10); [fx('heart',F11+.3+i*1.3,-14) for i in range(4)]
 # ================= two stories
 fx('whooshl',G1-.2,-14); ding(w('g1','two')-.2,-11); ding(w('g1','same')-.2,-12); fx('hum',G2,-28); [fx('shot',w('g2',q)-.2,-12) for q in('warehouses','attack','air','sea','reach')]; fx('whoosh',G3-.2,-14); fx('shot',G3+.05,-13); fx('whoosh',G4-.2,-14); [ding(w('g4',q)-.1,-14) for q in('limited','but','unjustified','cuba','never')]; fx('braam',w('g5','both')-.2,-9); [fx('paper2',G5+.2+i*.4,-19) for i in range(3)]; ding(w('g5','here')-.1,-10); fx('whooshl',G6-.2,-13); [fx('blip',w('g6','four')-.2+i*.13,-13) for i in range(4)]; ding(w('g6','two')-.2,-13); fx('chime' if has('chime') else 'shimmer',w('g6','real')-.2,-15); fx('shot',G7+.05,-12); fx('subdrop',w('g7','nobody')-.1,-8); fx('stampbig',w('g7','nobody')-.12,-3)
 fx('shot',G8+.05,-13); ding(w('g8','america')-.15,-14); fx('whooshs',G8b-.1,-12); fx('hum',G8b,-28); ding(w('g8','model')-.2,-13); b=w('g8','hundred')-.3; fx('ticks',b,-15); fx('kaching',b+.55,-11); h=w('g9','hundred')-.5; fx('whooshl',G9,-11); fx('ticks',G9+.3,-15); fx('rise',max(G9,h+.3-2.9),-14); fx('braam',h+.25,-6); fx('jetpass2',h-.5,-14,.4); fx('whooshl',w('g9','roughly')-.3,-12); fx('slab',w('g9','entire')-.1,-8)
@@ -64,13 +64,13 @@ fx('shot',I9+.05,-10); fx('projector',I9,-23); [fx('clockt',w('i9','thirteen')-.
 FLO=w('a1','florida')-1.5; fx('subdrop',.05,-7); fx('whooshl',1.2,-9,.4); fx('whooshl',2.6,-9,-.3); fx('whoosh',FLO-.55,-8); fx('shimmer',.5,-22)
 fx('el_pow',w('d4','lights')+.24,-7); amb('el_town',w('b1','cuba')+1.0,B2+.1,-15); fx('whooshl',w('b2','mumbai')-.9,-13,-.5); fx('whooshl',B3-1.3,-14,.6); fx('horn2',w('b2','drive')+.9,-25,-.4)
 ca,cb=w('c1','rebels')-.3,w('c1','playground')-.55; amb('el_cheer',ca,cb+.2,-15); fx('shot',ca,-12); fx('shot',cb,-14); fx('shimmer',cb+.1,-18); pr=w('c1','problem')-.1; [fx('fizz' if has('fizz') else 'clink',pr+x,-15) for x in(.05,.22,.4)]; fx('el_pow',pr+.35,-9)
-l0=w('c2','lands')-.3; amb('sea',l0,w('c2','meant')-.2,-17); [fx('blastfar',l0+x,-13,p) for x,p in((.5,-.5),(1.5,.3),(2.3,.6))]; fx('el_b2',l0+1.9,-21,.4)
+l0=w('c2','cuban')-.15; amb('sea',l0,w('c2','meant')-.2,-17); [fx('blastfar',l0+x,-13,p) for x,p in((.5,-.5),(1.5,.3),(2.3,.6))]; fx('el_b2',l0+1.9,-21,.4)
 sh=w('c3','photographs')+.12; [fx('shot',sh+x,-9) for x in(-.5,-.18,.12)]; fx('whooshl',w('c3','american')-.4,-15)
 da,db_=C[3]+.4,w('c4','missiles')-.38; [fx('clockt',da+(db_-da)*i/13,-7-(i%2)*2) for i in range(13)]; [fx('heart',da+(db_-da)*i/13,-13) for i in range(0,13,3)]
 fx('whooshl',w('a6','two')-.45,-10); fx('slab',w('a6','two')-.28,-9); fx('paper2',w('e1','secret')-.3,-8); fx('slab',w('e1','secret')+.5,-14); fx('whoosh',w('e1','secret')-.5,-13); [fx('phonebuzz',w('f10','secretary')-.1+i*.9,-15) for i in range(2)]; fx('whoosh',w('f10','secretary')-.4,-12)
 [fx('shot',w('g2','attack')-.3+x,-13,p) for x,p in((0,-.5),(.55,.4),(1.2,0),(1.9,.6))]; fx('paper2',w('g2','attack')-.25,-11); fx('whooshl',G5-.15,-9); fx('slab',w('g5','both')-.2,-8); fx('paper2',w('g11','president')-.1,-10); fx('slab',w('g11','asked')+.18,-7); fx('whoosh',w('g11','president')-.45,-13)
 fx('whoosh',w('h3','head')-.45,-12); fx('slab',w('h3','broke')-.15,-8); fx('whoosh',w('h5','promised')-.8,-12); fx('stampbig',w('h5','vote')-.12,-9); fx('el_snap',w('i1','cut')+.02,-3); fx('whoosh',w('i1','cuba')-.45,-13); fx('whoosh',w('i6','but')-.4,-12); [fx('shot',w('i6','but')+x,-15,p) for x,p in((.1,-.4),(.8,.5),(1.7,-.2))]; fx('subdrop',w('i6','not')-.1,-9)
-ja,jb=w('i7','more')-.3,w('i7','until')-.05; amb('el_town',ja,jb,-19); [fx('clink',ja+.3+i*.5,-15,(-.5,.2,.5)[i%3]) for i in range(4)]; fx('braam',Q('i8')+.05,-8); amb('el_fire',Q('i8'),w('i8','and')-.2,-19); ta=w('i10','teacher')-.5; [fx('clink',ta+.9+i*.6,-21,(-.3,.4)[i%2]) for i in range(3)]; amb('el_aft',ta,Q('i11',.4),-25)
+ja,jb=w('i7','more')-.3,w('i7','bends')-.12; amb('el_town',ja,jb,-19); [fx('clink',ja+.3+i*.5,-15,(-.5,.2,.5)[i%3]) for i in range(4)]; fx('braam',Q('i8')+.05,-8); amb('el_fire',Q('i8'),w('i8','miles')+.1,-19); ta=w('i10','teacher')-.5; [fx('clink',ta+.9+i*.6,-21,(-.3,.4)[i%2]) for i in range(3)]; amb('el_aft',ta,Q('i11',.4),-25)
 # the later scenes
 a4a=w('a4','teacher')-.5; fx('whooshs',a4a-.1,-19); amb('room' if has('room') else 'night',a4a,A5,-24); clock(a4a+.2,A5,-19); [fx('heart',a4a+.8+i*1.15,-17) for i in range(int((A5-a4a-.8)/1.15))]
 da_,db2=w('d1','american')-.3,w('d1','and')-.25; amb('el_heli',da_-.1,db2+.1,-9); [fx('blastfar',da_+x,-14,p) for x,p in((.5,.5),(1.7,-.4),(2.6,.2))]
@@ -86,7 +86,10 @@ amb('el_cheer',H1+.1,H2,-15); amb('el_prot',H2,H3,-14)
 # a held breath before each hit: everything but the whistle falls away
 t_=np.arange(X_['N'])/S; hush=np.ones(X_['N'])
 for B0 in(BM,B2M): hush*=1-.90*np.clip((t_-(B0-.62))/.22,0,1)*np.clip((B0-.015-t_)/.012,0,1)
-X_['B']*=hush[:,None]; X_['F']*=(.25+.75*hush)[:,None]
+# while somebody speaks in the burning city, fire, sirens and crowd step back
+duck=np.ones(X_['N'])
+for i,k in(('f9',.52),('f10',.62),('f11',.6),('f12',.55),('h1',.75),('h2',.72),('d1',.75),('c1',.8)): duck*=1-(1-k)*np.clip((t_-(s(i)-.25))/.25,0,1)*np.clip((e(i)+.3-t_)/.3,0,1)
+X_['F']*=duck[:,None]; X_['B']*=hush[:,None]; X_['F']*=(.25+.75*hush)[:,None]
 def voice(q,x):
     x=hp(x,70)
     if q['who'][0]=='q': return conv(x+hp(x,4200)*.1,.8,.09,3800)

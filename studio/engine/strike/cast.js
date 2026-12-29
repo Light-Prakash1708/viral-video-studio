@@ -22,7 +22,7 @@ Object.assign(CAST, {
   rod: { skin: '#d59a72', hair: 'side', hc: '#75665e', bwc: '#5a4a44', eye: '#4a3020', es: .96, brow: 9, nose: 1.16, mw: 28, lip: '#a85f58', spec: 'rect', spc: '#5c6070', jw: 1.06, ck: 1.08, cw: 1.12, sw: 136, nk: 38, top: '#2b2a38', fit: 'suit', tieC: '#e2c24a', bot: '#232230', blush: .24, wr: 1, bag: 1 },
   sch: { skin: '#e8b994', hair: 'side', hc: '#a8a09a', bwc: '#7c736c', eye: '#5a6a70', es: .94, brow: 10, nose: 1.34, mw: 28, lip: '#b8706a', spec: 'rect', spc: '#3a3440', jw: 1.0, ck: 1.0, cw: 1.08, sw: 130, nk: 34, top: '#2f3440', fit: 'suit', under: '#cfe0f4', tieC: '#dcb23e', bot: '#262a34', blush: .26, wr: 1, bag: 1, pin: 1 },
   gut: { skin: '#ecbf9c', hair: 'side', hc: '#dedad6', bwc: '#a8a29c', eye: '#5a4a3a', es: .92, brow: 9, nose: 1.22, mw: 28, lip: '#b8706a', jw: 1.12, ck: 1.14, cw: 1.18, sw: 140, nk: 40, top: '#363a46', fit: 'suit', tieC: '#6fb0e0', bot: '#2a2d38', blush: .28, wr: 1, bag: 1 },
-  exp: { skin: '#dfae88', hair: 'side', hc: '#6a4a36', eye: '#4a6a5a', brow: 9, beard: .4, spec: 'round', spc: '#3a2f3a', sw: 122, nk: 33, top: '#3f6f6a', fit: 'knit', blush: .2 }
+  exp: { skin: '#dfae88', hair: 'side', hc: '#6a4a36', eye: '#4a6a5a', brow: 9, bd2: 1, spec: 'round', spc: '#3a2f3a', sw: 122, nk: 33, top: '#3f6f6a', fit: 'knit', blush: .2 }
 });
 // ---- hands. k = size; kind: open | point | up (finger up) | fist | hold | ok | flat
 export const hand = (g, C, x, y, a, kind = 'open', q = 1, k = 1.7) => { const sk = q > 0 ? T.mix(C.skin, '#8a2f48', .10) : C.skin, F = (P, w = 13) => limb(g, P, [w, w, w * .82], sk, { w: 3.6 }); g.save(); g.translate(x, y); g.rotate(a); g.scale(k * q, k); const base = () => fil(g, pth([[-17, -14], [-19, 8], [-14, 28], [4, 32], [18, 24], [19, 2], [15, -14]]), sk, 3.6);

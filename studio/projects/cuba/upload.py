@@ -6,6 +6,7 @@ write('projects/cuba','/home/user/viral-video-studio/deliverables/cuba-film',
 2. What Was Inside? The Night America Bombed Cuba
 3. 4 Minutes Before the Bombs: America, Cuba and One Text Message
 4. The $195 Drone and the $100 Million Jet
+5. Two Presidents, One Fire: What Really Happened in Havana?
 
 DESCRIPTION
 At 1:53 a.m. on 28 December 2026, an American senator got a text from the secretary of state. By the Pentagon's own timeline, thirty-two bombs were already gliding toward Havana.
@@ -28,18 +29,19 @@ Security Council Report: https://www.securitycouncilreport.org/whatsinblue/2026/
 Also: Associated Press, Reuters, AFP, Miami Herald (satellite pictures), YouGov, Congressional Research Service.
 
 PICTURES
-US government, US Air Force, US Navy, CIA (public domain). White House photos of October 1962: Cecil Stoughton. Fidel Castro and Bay of Pigs: archive photos, public domain (one by Miguel Vinas). Obama in Havana: US Department of State. President Trump: The White House. Miguel Diaz-Canel: El divo de placetas, CC BY-SA 4.0. Havana from the air: old postcard, Carlos Jordi (public domain). Maps: NASA Black Marble and Blue Marble, Landsat, Natural Earth.
+US government, US Air Force, US Navy, CIA (public domain). White House photos of October 1962: Cecil Stoughton. Fidel Castro and Bay of Pigs: archive photos, public domain (one by Miguel Vinas). Obama in Havana: US Department of State. President Trump: The White House. Miguel Diaz-Canel: El divo de placetas, CC BY-SA 4.0. Havana from the air: old postcard, Carlos Jordi (public domain). Maps: NASA Black Marble and Blue Marble, NASA GIBS cloud pictures (VIIRS), Landsat, Natural Earth. India's borders follow Natural Earth's India view.
 
 MUSIC
 "Volatile Reaction", "Impact Prelude", "Dark Fog", "Rising Tide", "Investigations", "Disquiet", "Crypto", "Static Motion", "Gathering Darkness", "Drums of the Deep", "Ossuary 6 - Air", "Oppressive Gloom", "Clash Defiant" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
 "Signal to Noise", "Nightfall", "Passage of Time", "Memories of Stone", "Hiraeth", "Penumbra", "Unraveling", "A Kind of Hope", "This Too Shall Pass", "Hymn to the Dawn" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
 
-The voices are AI-generated.
+VOICES, CHARACTERS AND SOUND
+Narration, voices and several sound effects were made with ElevenLabs (AI). The people are drawn cartoon characters. Officials are shown only doing or saying what news reports describe. Their quoted words are read by other AI voices; these are not recordings and not imitations.
 
 #Cuba #Havana #WorldNews #Documentary #ToonTheory
 
 PINNED COMMENT
-In 1962 the world had thirteen days. This time, one senator had four minutes. Which of the three roads do you think comes next: it stops, the slow squeeze, or it spreads? Tell us why. We will update this comment if the facts change.
+In 1962 the world had thirteen days. This time, one senator had four minutes. Which of the three roads do you think comes next: it stops, the slow squeeze, or it spreads? Tell us why. (Facts as of 29 December 2026.)
 
 TAGS
 cuba, us attack on cuba, havana strike, cuba explained, cuba news, cuban missile crisis, bay of pigs, f-35, small diameter bomb, trump cuba, diaz-canel, us cuba relations, geopolitics explained, world news documentary, animated documentary, toon theory''')
