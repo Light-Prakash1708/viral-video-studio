@@ -1,0 +1,72 @@
+# 1:57 A.M. THE NIGHT AMERICA BOMBED CUBA. Columns: id, gap after, who, then the line. A single bar inside a line is a breath. As of 29 December 2026.
+a1 | .7 | nar || One twenty-five in the morning. | December twenty-eighth, twenty twenty-six. | In Florida, the president of the United States gives an order.
+a2 | .6 | nar || One fifty-three. | A senator's phone lights up. It's a text, from the secretary of state.
+a3 | .8 | nar || But by the Pentagon's own timeline, | the bombs are already in the air.
+a4 | .8 | nar || Ninety miles from Florida, the city of Havana is asleep in the dark.
+a5 | 7.0 | nar || And then, at one fifty-seven...
+a6 | .7 | nar || Thirty-two bombs. Four warehouses. One person hurt, according to Cuba. | And one question, that two countries answer in two completely different ways. | Why?
+a7 | 1.2 | nar || This is what we know, as of December twenty-ninth. | And, just as important, what we don't.
+b1 | .5 | nar || To understand that night, start with the map. | This is Florida. And this, is Cuba.
+b2 | .5 | nar || Between them, ninety miles of water. | That's about the drive from Mumbai to Pune.
+b3 | 1.0 | nar || And yet, for more than sixty years, these two neighbours have lived one bad night away from war.
+c1 | .5 | nar || Nineteen fifty-nine. | Fidel Castro's rebels throw out a dictator that Washington had backed.
+c2 | .5 | nar || Nineteen sixty-one. | The C.I.A. trains around fifteen hundred Cuban exiles, and lands them at the Bay of Pigs. | Within three days, they've lost.
+c3 | .6 | nar || Nineteen sixty-two. | An American spy plane flies over Cuba, and photographs this. | Soviet missiles. Built to carry nuclear warheads.
+c4 | .6 | nar || For thirteen days, the whole world holds its breath. | Then the missiles go home. The American embargo stays.
+c5 | 1.0 | nar || Twenty sixteen. | An American president walks through Havana, and for a moment, it looks like the story is over. | It isn't.
+d1 | .5 | nar || Jump to this January. | American forces seize the president of Venezuela, Nicolás Maduro. | And Venezuela was Cuba's oil lifeline.
+d2 | .5 | nar || Before the month is out, Washington warns everybody else. | Sell oil to Cuba, and you could pay for it, in tariffs.
+d3 | .5 | nar || Now watch what happens to a country, when the fuel stops.
+d4 | .6 | nar || First, the lights go. Then, the water pumps. Then, the medicine. | By December, the U.N. says, three out of four essential medicines can't be found.
+d5 | .7 | nar || And a state salary, the Guardian reports, has shrunk to about five dollars. | A month.
+d6 | .5 | nar || So whose fault is that? | Havana blames the blockade. Washington blames six decades of one-party rule, | and, by one rights group's count, more than thirteen hundred political prisoners.
+d7 | 1.0 | nar || Researchers working for the U.S. Congress point at both. | The pressure from outside. And the cracks inside.
+e1 | .5 | nar || December. It starts quietly. | The New York Times reports a secret offer to Cuba's top leaders. | Leave. Take exile, in Turkey.
+e2 | .5 | nar || Nobody leaves.
+e3 | .5 | nar || December twenty-fourth. | Tourists on a cruise ship look out at the sea, and start filming. | That's a U.S. Navy base ship. About seven miles from Cuba.
+e4 | .5 | nar || Over Christmas, at least twenty-two tanker planes move to Florida. | Tankers don't drop bombs. They keep the planes that do, in the sky.
+e5 | .3 | nar || December twenty-seventh. | Cuba's president writes that his country does,
+e6 | .6 | q || not want war, but we do not fear it.
+e7 | 1.1 | nar || That same day, Caribbean neighbours offer to host talks. | But the ships, and the planes, are already moving.
+f1 | .5 | nar || Sunday night. The weather is bad. | And that's the plan. The Pentagon says it picked the darkest hours, on a weekend, to lower the risk to civilians.
+f2 | .5 | nar || One twenty-five. The order. | The mission belongs to four F-35 stealth jets.
+f3 | .5 | nar || Thirty-two bombs between them. Eight each. | Small ones. Guided. With wings that snap open in the air. | They don't fall. They glide.
+f4 | .7 | nar || The jets never have to cross the line. | They let go from outside Cuban airspace, American officials say. | And for nine minutes, the bombs fly alone.
+f5 | .8 | nar || Nine minutes. | Ahead of them, the port of Havana. A navy shipyard. | And around it, the homes of about six thousand people.
+f6 | .7 | nar || In one of those homes, a fifty-three-year-old teacher is asleep.
+f7 | .8 | nar || One fifty-three. The senator gets his text. | There are four minutes left.
+f8 | 6.5 | nar || One fifty-seven.
+f9 | .5 | nar || At first, one resident tells N.B.C., it felt like lightning. | A reporter in the city counts six explosions. Windows shatter. The harbour is on fire.
+f10 | .6 | nar || Two oh five. | The senator has a missed call. The secretary of state, again.
+f11 | .4 | nar || And the teacher, shaken out of her sleep, will later say six words.
+f12 | 1.3 | q || We're not to blame for anything.
+g1 | .6 | nar || By sunrise, there are two stories about the same fire.
+g2 | .5 | nar || Washington's story. | The warehouses were hiding attack drones, for the air and for the sea, that could reach America. | The president calls the strike,
+g3 | .5 | q || completely successful.
+g4 | .6 | nar || Havana's story. | A limited, but completely unjustified attack. Cuba has not built weapons to attack America, it says, and never will.
+g5 | .5 | nar || So who's telling the truth? | Here's what has actually been checked.
+g6 | .5 | nar || Satellite pictures show at least four warehouses hit. Two of them look flattened. | That part is real.
+g7 | .6 | nar || But what was inside them? | That, nobody independent has confirmed.
+g8 | .5 | nar || One expert studied America's own photos for N.B.C. | One drone, the expert said, looks like a model you can buy online. | For a hundred and ninety-five dollars.
+g9 | .7 | nar || One of the jets that bombed it, costs around a hundred million. | That's roughly what Cuba spends on its entire military. In a year.
+g10 | .5 | nar || But wait. There's something on the other side of the scale, too. | In May, Axios reported that American intelligence believed Cuba had collected more than three hundred military drones, | from Russia, and Iran.
+g11 | .5 | nar || Cuba denied it was a threat. | The president says he has more proof. Asked to share it, he said,
+g12 | .6 | q || it's none of your business.
+g13 | .4 | nar || On one thing, he was clear. | The intelligence did not show that Cuba was about to attack. But, he said,
+g14 | 1.1 | q || something would have happened at some point.
+h1 | .5 | nar || That morning, in Miami's Little Havana, people pour into the street to celebrate. | For many of them, that government is the reason their families had to run.
+h2 | .5 | nar || In the other Havana, thousands gather outside the American embassy. | To protest.
+h3 | .6 | nar || Argentina and Colombia applaud. Mexico, Brazil and Canada say, stop. | Russia and China condemn it. The head of the United Nations says it broke international law.
+h4 | .6 | nar || And Americans? | In a YouGov poll that same day, twenty-six percent approve. Fifty-two percent don't. The rest aren't sure.
+h5 | 1.0 | nar || There's one more thing. Congress never voted on this. | On January third, the opposition takes over both houses. | And it has promised a vote, to stop the next one.
+i1 | .5 | nar || So, where are we now? | Cuba has cut diplomatic ties. Its army is on full alert.
+i2 | .3 | nar || The president says there are talks. And that he may go,
+i3 | .4 | q || all the way.
+i4 | .7 | nar || Cuba says there are no talks at all.
+i5 | .5 | nar || From here, there are three roads.
+i6 | .5 | nar || One. It stops. | American officials say no more strikes are planned.
+i7 | .5 | nar || Two. The slow squeeze. | More pressure, less fuel, until somebody in Havana bends. Or breaks.
+i8 | 1.0 | nar || Three. Somebody hits back. | And ninety miles of water becomes a front line.
+i9 | .6 | nar || In nineteen sixty-two, the world had thirteen days to think about it.
+i10 | 1.2 | nar || In twenty twenty-six, one senator had four minutes.
+i11 | 5.0 | nar || The clock is still running. | So which road do you think comes next?

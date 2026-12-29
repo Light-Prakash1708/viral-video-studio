@@ -1,0 +1,14 @@
+# 1:53 A.M. (Short). Columns: id, gap after, who, then the line. A single bar inside a line is a breath.
+a1 | .35 | nar || One fifty-three in the morning. | An American senator's phone lights up.
+a2 | .35 | nar || It's a text, from the secretary of state.
+a3 | .45 | nar || But by the Pentagon's own timeline, | the bombs are already in the air.
+b1 | .3 | nar || Four stealth jets. Thirty-two bombs. | Released from outside Cuban airspace, and gliding, for nine minutes, through the dark.
+b2 | 1.9 | nar || One fifty-seven. | Havana.
+c1 | .35 | nar || Four warehouses, hit. Cuba says one person is hurt.
+c2 | .3 | nar || Washington says they were hiding attack drones, ninety miles from Florida. | Havana says, that's a lie.
+c3 | .4 | nar || And nobody independent has confirmed what was inside.
+d1 | .3 | nar || But one expert looked at America's own photos. | One drone, the expert says, looks like a model you can buy online.
+d2 | .4 | nar || For a hundred and ninety-five dollars.
+d3 | .45 | nar || One of the jets that bombed it? | About a hundred million.
+e1 | .35 | nar || In nineteen sixty-two, over Cuba, the world had thirteen days to think.
+e2 | .5 | nar || This time, that senator had four minutes.
