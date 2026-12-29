@@ -25,6 +25,12 @@ Al Jazeera: https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba
 The Guardian: https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration
 Pictures: US government images (public domain), US Air Force U-2 photo, October 1962 (public domain). Map: NASA, Natural Earth.
 
+MUSIC
+"Volatile Reaction", "Oppressive Gloom", "Impact Prelude", "Investigations", "Rising Tide" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
+"Signal to Noise", "Nightfall" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+
+The voice is AI-generated.
+
 #Cuba #Havana #WorldNews #Explained #ToonTheory
 
 TAGS

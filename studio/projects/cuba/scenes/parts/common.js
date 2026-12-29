@@ -2,7 +2,7 @@
 import { E } from '/engine/core.js'; import { seq as SQ } from '/engine/lens/show.js'; import * as G from '/engine/lens/gl.js'; import * as M from '/engine/strike/map.js'; import * as J from '/engine/strike/jet.js'; import * as H from '/engine/strike/harbour.js'; import * as P from '/engine/strike/props.js'; import * as Z from '/engine/strike/ui.js'; import * as A from '/engine/strike/archive.js'; import * as R from '/engine/strike/sets.js';
 const { THREE, U, s, e, w, lerp, clamp, seg, io, sm, out, inn, hsh, look, card, paint, live, TL } = G, { sin, cos, PI, min, max, abs, floor } = Math;
 export { E, G, M, J, H, P, Z, A, R, THREE, U, s, e, w, lerp, clamp, seg, io, sm, out, inn, hsh, look, card, paint, live, TL, sin, cos, PI, min, max, abs, floor }; export const W = 1920, HH = 1080, HV = [-82.335, 23.15], END = TL.duration, S = (id, d = .28) => s(id) - d;
-await A.need(['dr1', 'dr2', 'dr3', 'dr4', 'yard1', 'yard2', 'u2a', 'u2b', 'sdb', 'f35', 'fidel2', 'bay1', 'bay2', 'jfk', 'excomm', 'p2', 'adlai', 'obama', 'diaz', 'woody', 'hav', 'prot1', 'prot2', 'prot3', 'tank']);
+await A.need(['dr1', 'dr2', 'dr3', 'dr4', 'yard1', 'yard2', 'u2a', 'u2b', 'sdb', 'f35', 'fidel2', 'bay1', 'bay2', 'jfk', 'excomm', 'p2', 'adlai', 'obama', 'diaz', 'woody', 'hav', 'prot1', 'prot2', 'prot3', 'tank', 'trump', 'havair']);
 export const has = k => A.IMG[k] && A.IMG[k].width > 40;
 export const seq = (id, t0, init, draw) => SQ(id, t0, init, (st, t, u, a, b) => { const r = draw(st, t, u, a, b), f = r.over; r.over = g => { if (f) f(g); Z.bars(g); }; return r; });
 export const rec = (g, t, a, b) => Z.note(g, 'ANIMATED RECONSTRUCTION', t, a, b, { y: 992, x: 72, z: 24, c: Z.GR }), src = (g, x, t, a, b, o = {}) => Z.note(g, x, t, a, b, { y: 992, x: 72, z: 24, c: Z.GR, ...o });

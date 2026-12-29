@@ -64,7 +64,7 @@ i2 | .3 | nar || The president says there are talks. And that he may go,
 i3 | .4 | q || all the way.
 i4 | .7 | nar || Cuba says there are no talks at all.
 i5 | .5 | nar || From here, there are three roads.
-i6 | .5 | nar || One. It stops. | American officials say no more strikes are planned.
+i6 | .5 | nar || One. It stops. | American officials say no more strikes are planned. | But the president says, phase one is not the end.
 i7 | .5 | nar || Two. The slow squeeze. | More pressure, less fuel, until somebody in Havana bends. Or breaks.
 i8 | 1.0 | nar || Three. Somebody hits back. | And ninety miles of water becomes a front line.
 i9 | .6 | nar || In nineteen sixty-two, the world had thirteen days to think about it.
