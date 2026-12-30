@@ -33,8 +33,9 @@ fx('drop',C1c+.05,-14); fx('hit_0',n,-7); fx('subdrop',n,-9)
 fx('putt_go',C2-.05,-13,-.4); fx('peep',C2+.45,-12,-.5); fx('peep3',C2+.95,-15,.5); fx('truckhorn',C2+1.4,-21,.2); fx('skid',C2+.75,-21); q=w('c2','queue')-.1; fx('hit_0',q,-9); fx('dhol',q,-8); fx('whoosh_3',C2b-.12,-12); amb('el_tick',C2b,C3,-12); fx('yawn',C2b+.36,-8); fx('whoosh_1',C2c-.10,-15); fx('snore',C2c+.05,-9); fx('snore',C2c+1.5,-13)
 # ---- twelve hours
 fx('el_spin',C3-.15,-9); tw=w('c3','twelve')-.1; fx('clockt' if 'clockt' in SF else 'tick',C3+.3,-13)
-for i in range(12): fx('tick',tw+i*.058,-9)
-fx('dhol',tw+.68,-10); h=w('c3','idle')-.15
+t0=w('c3','one')-.1
+for i in range(12): fx('tick',t0+(tw+.35-t0)*(.5-np.cos(np.pi*(i+1)/12)/2),-9)
+fx('dhol',tw+.35,-8); h=w('c3','idle')-.15
 for i in range(6): fx('tick',h+i*.13,-8)
 fx('low',h+.7,-10); fx('hit_0',h+.8,-9)
 # ---- two people run
@@ -78,4 +79,4 @@ def voice(q,x):
         for i,k in enumerate((1.0,.86,1.12)): a=int(max(0,W[i]-.03)*S); b=int(min(len(x),(W[i+1]-.03)*S)); z=shift(x[a:b],k); f=min(300,len(z)); z[:f]*=np.linspace(0,1,f); z[-f:]*=np.linspace(1,0,f); y[a:a+len(z)]+=z
         x=y
     x=hp(x,70); return x+lp(x,180)*(.30 if q['who']=='nar' else .15)+hp(x,4800)*.16
-finish(voice,.62,.70)
+finish(voice,.66,.98)

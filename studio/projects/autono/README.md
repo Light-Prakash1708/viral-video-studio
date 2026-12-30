@@ -5,3 +5,9 @@ Then (30 Dec): "use lots of sound effects and better storytelling to make this s
 Then: "make the world and surrounding place animation better". Plan: engine/auto/life.js: traffic both ways, walkers, pigeons, kites, leaves, dust in the light, swaying trees and flags, changing light.
 Then: "improve the scipt make it more viral". Draft 2: a role swap. Hook "Every Indian has been rejected by this man. No, no, no." Then the viewer takes his seat, lives the maths, and says the same three words to the driver himself. Ends on "So, where to? / Umm, two kilometres?" and loops.
 Facts: Delhi fare 30 rupees for 1.5 km then 11 a km, in force since January 2023 (2 km = 35.50, 10 km = 123.50). CNG 86.98 rupees a kg in Delhi (late December 2026), 77.09 in January, fifth rise of 2026 on 29 August. Twelve hours, idle for half: ThePrint feature on one driver.
+Then: "hand movement is little weird fix that". Plan: elbows always fall down and outwards, a wave swings the forearm round the elbow with the hand trailing, wrists bend only a little, relaxed arms hang, thumbs on the right side, hands move between poses instead of jumping.
+
+## How it is built
+- engine/auto/face.js: painted caricatures on a round skull (turn, nod, tilt), arms with falling elbows; rick.js: the 3D auto from the user's photos; delhi.js: street, metro, chai stall; life.js: traffic, walkers, birds, kites, leaves; bits.js: meter, notes, map, gauge, stamp.
+- Order: script.txt, tts_qwen.py (free voices: aiden, ryan, dylan), voice.sh (tighten, level, word times), make_sfx.py, mix.py, render, upload.py.
+- The likeness is a caricature asked for by the user. His name is kept out of the title, tags and picture; the actor published a notice in January 2023 against commercial use of his name, image and caricature, so tell the user before upload.
