@@ -1,0 +1,33 @@
+{
+ "base": "Male storyteller, late twenties, warm and very close to the microphone, quick-witted, mischievous, like telling a friend something surprising over tea. Lively, playful, fast, with real feeling underneath. Never preachy, never shouting, never a trailer voice.",
+ "pace": 3.0,
+ "who": {
+  "drv": {
+   "spk": "ryan",
+   "base": "A cheerful, confident Indian man in his forties, an auto rickshaw driver in Delhi, Indian English accent, warm chest voice, amused, friendly, a big smile in the voice."
+  },
+  "pax": {
+   "spk": "dylan",
+   "base": "A young Indian office worker, Indian English accent, natural and expressive."
+  }
+ },
+ "a2": "Three quick friendly refusals, each a little more playful than the last, tongue-in-cheek.",
+ "f2": "Bright and welcoming.",
+ "f3": "Hesitant, small, hopeful, a little nervous.",
+ "a1": "Mock-serious, as if naming a famous heartbreaker. Hit the word rejected.",
+ "a3": "Quick, on the listener's side, offended. 'So rude, right?' is a nudge.",
+ "a4": "A snap decision, playful, then a grin on 'you're the driver'.",
+ "b1": "Fast and cheerful, delighted with yourself. 'Easy!' is very bright.",
+ "b2": "The smile drops. Quieter, a little uneasy.",
+ "c1": "Flat and dry. A tiny sigh. Deadpan on 'The gas is not'.",
+ "c2": "Slower and slower. The last 'And wait' is tired and very slow.",
+ "c3": "Sober, respectful, factual.",
+ "d1": "Relief, then sudden excitement, faster.",
+ "d2": "Quick and clear with the numbers. A small wow on the second number.",
+ "d3": "Slow down, lean in. The question is a trap, smiling.",
+ "e1": "Mock-serious lecturer, then perfectly deadpan on 'Drivers call it Tuesday'.",
+ "e2": "Fair and direct, a small concession.",
+ "e3": "Clear with the facts, building, a little angry on his behalf.",
+ "f1": "Warm, slow, close. Very gentle on the last sentence.",
+ "d4": "Confident and cheeky, three quick playful refusals, enjoying it."
+}

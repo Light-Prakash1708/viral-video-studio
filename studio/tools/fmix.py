@@ -60,7 +60,7 @@ def finish(voice,B_=.92,F_=.95):
         for q in X_['J']['lines']: x=voice(q,rd(f"{P}/vo/{q['id']}.wav")); r=np.sqrt((x[np.abs(x)>.01]**2).mean()); put(V,x*(.105/r),q['start'])
     m=np.abs(V).max(1); k=int(.02*S); env=np.sqrt(np.convolve(m**2,np.ones(k)/k,'same'))[::480]; g=np.ones(len(env)); y=0.
     for i,v in enumerate(env): z=min(1,v/.03); y=y+(z-y)*(.4 if z>y else .03); g[i]=y
-    g=np.interp(np.arange(len(m)),np.arange(len(g))*480,g)[:,None]; bed=B*B_*(1-.64*g)+F*F_*(1-.5*g); X=(V*1.3+bed)[:int(END*S)]; X/=max(1e-6,np.abs(X).max()); X=np.tanh(X*1.05)/np.tanh(1.05)*.98; k=int(.8*S); X[-k:]*=np.linspace(1,0,k)[:,None]
+    g=np.interp(np.arange(len(m)),np.arange(len(g))*480,g)[:,None]; bed=B*B_*(1-.64*g)+F*F_*(1-.5*g); X=(V*1.3+bed)[:int(END*S)]; X/=max(1e-6,np.abs(X).max()); X=np.tanh(X*1.05)/np.tanh(1.05)*.98; k=int(X_.get('tail',.8)*S); X[-k:]*=np.linspace(1,0,k)[:,None]
     h=wave.open(P+'/build/raw.wav','wb'); h.setnchannels(2); h.setsampwidth(2); h.setframerate(S); h.writeframes((np.clip(X,-1,1)*32767).astype('<i2').tobytes()); h.close()
     lu=lambda f:subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
     G=-14-float(re.findall(r'I:\s+(-?[\d.]+) LUFS',lu(P+'/build/raw.wav'))[-1]); subprocess.run(['ffmpeg','-y','-v','error','-i',P+'/build/raw.wav','-af',f'volume={G+.4}dB,aresample=192000,alimiter=limit=0.84:attack=3:release=80:level=false,aresample=48000','-ar','48000',P+'/build/mix.wav'],check=True)
