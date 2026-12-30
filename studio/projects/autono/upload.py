@@ -24,6 +24,7 @@ THE MATHS (Delhi, December 2026)
 2 km: ₹30 for the first 1.5 km + ₹5.50 = ₹35.50
 10 km: ₹30 + 8.5 km x ₹11 = ₹123.50
 Gas: CNG at ₹86.98 a kg, at about 27 km a kg = a little over ₹3 a km
+2 km there and 2 km back empty: ₹35.50 - ₹12.90 of gas = ₹22.60 left
 These are day fares on the meter, without waiting, luggage or night charges.
 
 To be fair: an auto driver on duty is not allowed to refuse you. This Short explains why many still do. It does not say they should.
@@ -33,7 +34,7 @@ Delhi auto fare, unchanged since January 2023: https://www.technospot.in/new-aut
 CNG price in Delhi, December 2026: https://upstox.com/cng-price/cng-price-in-delhi/
 Fifth CNG price rise of 2026: https://www.oneindia.com/business/delhi-cng-price-hike-cng-gets-3-89-kg-costlier-from-august-29-check-new-rates-in-delhi-ncr-8189997.html
 Unions ask for a higher fare: https://dailypioneer.com/news/delhi-auto-unions-seek-fare-hike-after-cng-price-increase
-The driver who is out twelve hours a day: https://theprint.in/feature/how-cng-prices-have-taken-the-gas-out-of-delhis-auto-drivers-and-their-livelihoods/952639
+The driver who is out twelve hours a day (an earlier ThePrint feature about one driver): https://theprint.in/feature/how-cng-prices-have-taken-the-gas-out-of-delhis-auto-drivers-and-their-livelihoods/952639
 
 MUSIC
 "Jalandhar", "Vadodora", "Dhaka", "Opium", "Fluffing a Duck", "Disquiet", "Local Forecast - Elevator", "Investigations", "Sneaky Snitch", "Marty Gots a Plan", "Rising Tide" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
