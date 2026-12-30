@@ -5,7 +5,7 @@ a3 | .20 | nar || You only wanted to go two kilometres. | So rude, right?
 a4 | .30 | nar || Okay. Swap seats. | Today, you're the driver.
 b1 | .30 | nar || First ride, two kilometres. You say yes. | Thirty five rupees. Easy!
 b2 | .24 | nar || But now you're in a quiet lane. | And nobody here needs an auto.
-c1 | .24 | nar || So you drive back, empty. | The meter is off. The gas is not.
+c1 | 1.15 | nar || So you drive back, empty. | The meter is off. The gas is not.
 c2 | .34 | nar || Then you join the back of the queue. | And you wait. | And wait.
 c3 | .26 | nar || This is real. One Delhi driver told a reporter he's out twelve hours a day, | and often idle for half of it.
 d1 | .16 | nar || Finally, it's your turn. | And two passengers run up.

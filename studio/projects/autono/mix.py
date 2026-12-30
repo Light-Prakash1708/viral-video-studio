@@ -52,14 +52,14 @@ for i in range(3): fx('heartbeat',D3+.4+i*.75,-9+i)
 fx('zipup',TE-.42,-13); fx('swish_4',TE-.2,-10); fx('click_2',TE-.03,-6); fx('shimmer_0',TE,-13); fx('rise',D4-2.95,-15)
 # ---- no, no, no
 for i,t in enumerate(M): fx('dhol',t-.04,-5); fx('door_%d'%(3+i*4),t-.02,-7,(-.2,.2,0)[i]); fx('subdrop',t,-10); fx('swish_%d'%(i+2),t-.12,-11)
-fx('gasp_0',M[2]+.12,-8); fx('boing_2',M[2]+.10,-11); fx('cheer_1',M[2]+.32,-17); fx('truckhorn',M[2]+.45,-17,.3)
+fx('gasp_0',M[2]+.12,-8); fx('cheer_1',M[2]+.32,-17); fx('truckhorn',M[2]+.45,-17,.3)
 # ---- the lesson
 fx('whoosh_3',E1-.15,-11); fx('bell_0',E1+.05,-15); op=w('e1','opportunity')-.08; fx('chalk',E1+.25,-13,-.3); fx('chalk',op,-10); fx('chalk',op+.45,-13,.2); fx('swish_1',E1b-.08,-12); fx('slurp',E1b+.42,-6); tu=w('e1','tuesday')-.05; fx('stampbig' if 'stampbig' in SF else 'hit_0',tu,-4); fx('dhol',tu,-9); fx('crickets',tu+.25,-15)
 # ---- the rule
 fx('whoosh_4',E2-.12,-11); fx('whistle',E2+.05,-9,.2); m=w('e2','take')-.06; fx('stamp_0',m,-3); fx('subdrop',m,-10); fx('hit_0',m,-9)
 # ---- frozen fare, climbing gas
 fx('whoosh_2',E3-.1,-13); fr=w('e3','fare')-.1; fx('blip2',fr,-13); tw=w('e3','twenty')-.1; fx('freeze',tw,-6); fx('ice',tw+.5,-13); fx('wind',tw,-20); fx('whoosh_3',E3b-.1,-12); T5=w('e3','five')-.1
-for i in range(5): fx('dhol',T5+i*.20,-8+i*.8); fx('boing_%d'%(i%3),T5+i*.20,-19); fx('hit_0',T5+i*.20+.1,-14+i)
+for i in range(5): fx('dhol',T5+i*.20,-8+i*.8); fx('hit_0',T5+i*.20+.1,-14+i)
 fx('kaching',T5+1.05,-13); fx('uhoh',T5+1.25,-14)
 # ---- the road back
 fx('putt',F1,-19,-.4); fx('train_pass',F1+.4,-24,.5); fx('low',F1+.02,-11); fx('swell',F1b-1.0,-12); fx('subdrop',F1b+.25,-8)
@@ -69,7 +69,7 @@ fx('heart',F1b+.9,-14)
 fx('whoosh_1',F2-.14,-11); fx('putt_idle',F2,-18,-.3); fx('peep',F2+.10,-11,-.3); fx('birds',F2,-24); fx('paper_0',END-1.9,-13,.4); fx('curious',END-.72,-16); fx('risel' if 'risel' in SF else 'rise',END-4.6,-19)
 # ---- the lettering: letters land, planks unfold, stripes sweep, the stamp
 def letters(t,n,g=-21,sg=.028):
-    for i in range(n): fx('pop',t+i*sg+.10,g-(i%2)*2,(-.4+.8*i/max(1,n-1)))
+    fx('swish_%d'%(1+int(t*7)%9),t-.06,g+3); fx('tk' if 'tk' in SF else 'click_1',t+.16,g-3)
 rj=w('a1','rejected')-.04; fx('stamp_0',rj+.12,-1); fx('subdrop',rj+.12,-8); fx('hit_0',rj+.12,-8)
 for t in N: letters(t,2,-15,.05)
 letters(A3+.55,8); letters(RU+.02,7,-17); letters(A4b-.08,10); letters(w('a4','today')+.06,9,-17); fx('swish_6',B1+.12,-14); fx('hit_0',w('b1','yes')-.05,-12); letters(w('b1','easy')-.05,5,-15); fx('swish_7',nb-.3,-15); letters(em,5,-14); fx('swish_6',C1+.06,-15); fx('stamp_1',w('c1','not')+.20,-6); letters(w('c2','queue')-.1,8,-17); letters(w('c3','idle')+.07,7,-16); letters(D1+.10,8,-15); letters(w('d1','two')-.10,14,-18,.02); letters(D3+.06,7,-16)
