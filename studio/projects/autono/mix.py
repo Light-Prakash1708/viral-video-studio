@@ -30,7 +30,7 @@ fx('putt_go',C1-.05,-13,.2); fx('putt',C1+.6,-20); fx('wind',C1,-20); em=w('c1',
 for i in range(7): fx('coin',C1c+.30+i*.10,-12-i*.5,-.5+i*.16)
 fx('drop',C1c+.05,-14); fx('hit_0',n,-7); fx('subdrop',n,-9)
 # ---- the queue
-fx('putt_go',C2-.05,-13,-.4); fx('peep',C2+.45,-12,-.5); fx('peep3',C2+.95,-15,.5); fx('truckhorn',C2+1.4,-21,.2); fx('skid',C2+.75,-21); q=w('c2','queue')-.1; fx('hit_0',q,-9); fx('dhol',q,-8); fx('whoosh_3',C2b-.12,-12); amb('el_tick',C2b,C3,-12); fx('yawn',C2b+.36,-8); fx('whoosh_1',C2c-.10,-15); fx('snore',C2c+.05,-9); fx('snore',C2c+1.5,-13)
+fx('putt_go',C2-.05,-13,-.4); fx('peep',C2+.45,-12,-.5); fx('peep3',C2+.95,-15,.5); fx('truckhorn',C2+1.4,-21,.2); fx('skid',C2+.75,-21); q=w('c2','queue')-.1; fx('hit_0',q,-9); fx('dhol',q,-8); fx('whoosh_3',C2b-.42,-18); amb('el_tick',C2b,C3,-12); fx('yawn',C2b+.36,-8); fx('whoosh_1',C2c-.10,-15); fx('snore',C2c+.05,-9); fx('snore',C2c+1.5,-13)
 # ---- twelve hours
 fx('el_spin',C3-.15,-9); tw=w('c3','twelve')-.1; fx('clockt' if 'clockt' in SF else 'tick',C3+.3,-13)
 t0=w('c3','one')-.1
@@ -43,7 +43,7 @@ fx('cheer_0',D1,-19); fx('happy',D1+.02,-12); fx('peeppeep',D1+.4,-14); r=w('d1'
 # ---- the scales
 fx('creakw',D2+.05,-12); fx('swish_3',D2+.02,-10,-.5); n1=w('d2','thirty')-.12
 for i in range(4): fx('coin',n1+.04+i*.11,-7,-.6)
-fx('creakw',n1+.3,-14,-.4); fx('swish_5',w('d2',"she's")-.1,-10,.5); n2=w('d2','one')-.1
+fx('creakw',n1+.3,-14,-.4); fx('swish_5',w('d2',"she's")-.55,-14,.5); n2=w('d2','one')-.1
 for i in range(13): fx('coin',n2+.03+i*.075,-8+i*.15,.6)
 fx('creakw',n2+.3,-10,.4); fx('gong_0' if 'gong_0' in SF else 'low',n2+1.0,-15); fx('kaching',n2+1.0,-8,.4)
 # ---- pick one
@@ -56,7 +56,7 @@ fx('gasp_0',M[2]+.12,-8); fx('cheer_1',M[2]+.32,-17); fx('truckhorn',M[2]+.45,-1
 # ---- the lesson
 fx('whoosh_3',E1-.15,-11); fx('bell_0',E1+.05,-15); op=w('e1','opportunity')-.08; fx('chalk',E1+.25,-13,-.3); fx('chalk',op,-10); fx('chalk',op+.45,-13,.2); fx('swish_1',E1b-.08,-12); fx('slurp',E1b+.42,-6); tu=w('e1','tuesday')-.05; fx('stampbig' if 'stampbig' in SF else 'hit_0',tu,-4); fx('dhol',tu,-9); fx('crickets',tu+.25,-15)
 # ---- the rule
-fx('whoosh_4',E2-.12,-11); fx('whistle',E2+.05,-9,.2); m=w('e2','take')-.06; fx('stamp_0',m,-3); fx('subdrop',m,-10); fx('hit_0',m,-9)
+fx('whoosh_4',E2-.12,-11); fx('whistle',E2+.05,-9,.2); m=w('e2','rules')-.06; fx('stamp_0',m,-3); fx('subdrop',m,-10); fx('hit_0',m,-9)
 # ---- frozen fare, climbing gas
 fx('whoosh_2',E3-.1,-13); fr=w('e3','fare')-.1; fx('blip2',fr,-13); tw=w('e3','twenty')-.1; fx('freeze',tw,-6); fx('ice',tw+.5,-13); fx('wind',tw,-20); fx('whoosh_3',E3b-.1,-12); T5=w('e3','five')-.1
 for i in range(5): fx('dhol',T5+i*.20,-8+i*.8); fx('hit_0',T5+i*.20+.1,-14+i)
