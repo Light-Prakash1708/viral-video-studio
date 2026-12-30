@@ -1,20 +1,20 @@
 # HE'S NOT RUDE. HE'S DOING MATHS. Draft 2, the swap. Columns: id, gap after, who, then the line. A single bar inside a line is a breath.
 a1 | .08 | nar || Every Indian has been rejected by this man.
-a2 | .20 | drv || No, no, no.
-a3 | .20 | nar || You only wanted to go two kilometres. | So rude, right?
-a4 | .30 | nar || Okay. Swap seats. | Today, you're the driver.
-b1 | .30 | nar || First ride, two kilometres. You say yes. | Thirty five rupees. Easy!
-b2 | .24 | nar || But now you're in a quiet lane. | And nobody here needs an auto.
-c1 | 1.15 | nar || So you drive back, empty. | The meter is off. The gas is not.
-c2 | .34 | nar || Then you join the back of the queue. | And you wait. | And wait.
-c3 | .26 | nar || This is real. One Delhi driver told a reporter he's out twelve hours a day, | and often idle for half of it.
-d1 | .16 | nar || Finally, it's your turn. | And two passengers run up.
-d2 | .20 | nar || He's going two kilometres. Thirty five rupees. | She's going ten. One hundred and twenty three.
-d3 | .26 | nar || You can only take one. | So, what do you tell him?
-d4 | .50 | pax || No, no, no.
-e1 | .34 | nar || Economists call that opportunity cost. | Drivers call it Tuesday.
-e2 | .18 | nar || And yes, the rules say he has to take you.
+a2 | .14 | drv || No, no, no.
+a3 | .18 | nar || You only wanted to go two kilometres. | So rude, right?
+a4 | .22 | nar || Okay. Swap seats. | Today, you're the driver.
+b1 | .22 | nar || First ride, two kilometres. You say yes. | Thirty five rupees. Easy!
+b2 | 1.38 | nar || But now you're in a quiet lane. | And nobody here needs an auto.
+c1 | 1.00 | nar || So you drive back, empty. | The meter is off. The gas is not.
+c2 | .40 | nar || Then you join the back of the queue. | And you wait. | And wait.
+c3 | .22 | nar || This is real. One Delhi driver told a reporter he's out twelve hours a day, | and often idle for half of it.
+d1 | .78 | nar || Finally, it's your turn. | And two passengers run up.
+d2 | .22 | nar || He's going two kilometres. Thirty five rupees. | She's going ten. One hundred and twenty three.
+d3 | .48 | nar || You can only take one. | So, what do you tell him?
+d4 | .84 | pax || No, no, no.
+e1 | .28 | nar || Economists call that opportunity cost. | Drivers call it Tuesday.
+e2 | 1.06 | nar || And yes, the rules say he has to take you.
 e3 | .34 | nar || But his fare hasn't gone up since twenty twenty three. | And his gas price went up five times, this year alone.
-f1 | .50 | nar || So he was never rejecting you. | He was rejecting the road back.
-f2 | .12 | drv || So, where to?
-f3 | .10 | pax || Umm, two kilometres?
+f1 | .38 | nar || So he was never rejecting you. | He was rejecting the road back.
+f2 | .10 | drv || So, where to?
+f3 | .10 | pax || Umm, just two kilometres?

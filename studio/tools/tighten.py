@@ -4,7 +4,7 @@ P,SP=sys.argv[1:3]; S=json.load(open(SP)); os.makedirs(P+'/vo_t',exist_ok=True);
 for f in sorted(glob.glob(P+'/'+(sys.argv[3] if len(sys.argv)>3 else 'vo_raw')+'/*.wav')):
     i=os.path.basename(f)[:-4]; o=S.get(i,{}); w=wave.open(f); r=w.getframerate(); x=np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(np.float32)/32768; 
     if 'cut' in o: x=x[:int(o['cut']*r)].copy(); n=int(.05*r); x[-n:]*=np.linspace(1,0,n)
-    h=int(.01*r); e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)); th=np.percentile(e,92)*.045; q=e<th; runs=[]; a=None
+    h=int(.01*r); e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)); th=np.percentile(e,92)*S.get('th',.045); q=e<th; runs=[]; a=None
     for k,v in enumerate(list(q)+[False]):
         if v and a is None: a=k
         if not v and a is not None: runs.append((a,k)); a=None

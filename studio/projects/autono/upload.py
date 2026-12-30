@@ -5,6 +5,7 @@ for l in J['lines']:
     for i,z in enumerate(l['words']):
         c.append(z); nx=l['words'][i+1] if i+1<len(l['words']) else None; n=sum(len(a[0])+1 for a in c)
         if not nx or n>30 or (z[0][-1] in '.?!' and n>8) or nx[1]-z[2]>.35: q.append((c[0][1],c[-1][2],' '.join(a[0] for a in c))); c=[]
+SH=json.load(open('projects/autono/build/shout.json')); q+=[(SH[k]['t'],SH[k]['t']+SH[k]['d'],x) for k,x in dict(hello='"Hello?"',koi='"Koi hai?" (Anybody here?)',bhaiya='"Bhaiya! Ruko!" (Brother! Wait!)',arre='"Arre! What?!"',rule='"Rule is rule!"').items()]; q.sort()
 o=[]
 for i,(a,b,x) in enumerate(q): b=min(b+.25,q[i+1][0]-.02 if i+1<len(q) else J['duration']); o.append(f'{i+1}\n{t(a)} --> {t(b)}\n{x}\n')
 open(D+'captions_english.srt','w').write('\n'.join(o))
@@ -37,10 +38,9 @@ Unions ask for a higher fare: https://dailypioneer.com/news/delhi-auto-unions-se
 The driver who is out twelve hours a day (an earlier ThePrint feature about one driver): https://theprint.in/feature/how-cng-prices-have-taken-the-gas-out-of-delhis-auto-drivers-and-their-livelihoods/952639
 
 MUSIC
-"Jalandhar", "Vadodora", "Dhaka", "Opium", "Fluffing a Duck", "Disquiet", "Local Forecast - Elevator", "Investigations", "Sneaky Snitch", "Marty Gots a Plan", "Rising Tide" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
-"Golden Hour" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+"Opium", "Disquiet", "Local Forecast - Elevator", "Investigations", "Sneaky Snitch", "Marty Gots a Plan", "Rising Tide" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
 
-The voices are AI voices. The people are drawn cartoon characters and the story is fiction.
+The voices, the street groove, the flute music and many of the sound effects were made with ElevenLabs (AI). The people are drawn cartoon characters and the story is fiction.
 
 #Auto #Delhi #AutoRickshaw #Economics #ToonTheory
 
