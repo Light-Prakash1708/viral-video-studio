@@ -27,7 +27,7 @@ z=w('b1','easy')-.04; fx('kaching',z,-6); fx('coins_0',z+.12,-10,-.3); fx('coins
 fx('skid',B2-.25,-14); fx('putt_off',B2+.05,-11); fx('moo',B2+1.15,-10,.55); nb=w('b2','nobody')-.1; fx('ghanti',B2+.75,-20,.6); fx('swish_1',B2+.72,-20,-.4); fx('swish_2',B2+1.72,-20,.4); fx('hit_0',nb,-10); fx('subdrop',nb,-10); fx('curious',nb+.35,-15)
 # ---- empty
 fx('putt_go',C1-.05,-13,.2); fx('putt',C1+.6,-20); fx('wind',C1,-20); em=w('c1','empty')-.06; fx('sadbone',em,-13); fx('hit_0',em,-13); of=w('c1','off')-.04; fx('click_0',of,-3); fx('low',of,-12); n=w('c1','not')-.04
-for i in range(7): fx('coin',C1c+.10+i*.17,-13+i*.3,-.5+i*.16)
+for i in range(7): fx('coin',C1c+.30+i*.10,-12-i*.5,-.5+i*.16)
 fx('drop',C1c+.05,-14); fx('hit_0',n,-7); fx('subdrop',n,-9)
 # ---- the queue
 fx('putt_go',C2-.05,-13,-.4); fx('peep',C2+.45,-12,-.5); fx('peep3',C2+.95,-15,.5); fx('truckhorn',C2+1.4,-21,.2); fx('skid',C2+.75,-21); q=w('c2','queue')-.1; fx('hit_0',q,-9); fx('dhol',q,-8); fx('whoosh_3',C2b-.12,-12); amb('el_tick',C2b,C3,-12); fx('yawn',C2b+.36,-8); fx('whoosh_1',C2c-.10,-15); fx('snore',C2c+.05,-9); fx('snore',C2c+1.5,-13)
@@ -67,6 +67,16 @@ for i in range(3): fx('hit_0',F1b+.28+i*.30,-12); fx('shimmer_0',F1b+.28+i*.30,-
 fx('heart',F1b+.9,-14)
 # ---- and round again
 fx('whoosh_1',F2-.14,-11); fx('putt_idle',F2,-18,-.3); fx('peep',F2+.10,-11,-.3); fx('birds',F2,-24); fx('paper_0',END-1.9,-13,.4); fx('curious',END-.72,-16); fx('risel' if 'risel' in SF else 'rise',END-4.6,-19)
+# ---- the lettering: letters land, planks unfold, stripes sweep, the stamp
+def letters(t,n,g=-21,sg=.028):
+    for i in range(n): fx('pop',t+i*sg+.10,g-(i%2)*2,(-.4+.8*i/max(1,n-1)))
+rj=w('a1','rejected')-.04; fx('stamp_0',rj+.12,-1); fx('subdrop',rj+.12,-8); fx('hit_0',rj+.12,-8)
+for t in N: letters(t,2,-15,.05)
+letters(A3+.55,8); letters(RU+.02,7,-17); letters(A4b-.08,10); letters(w('a4','today')+.06,9,-17); fx('swish_6',B1+.12,-14); fx('hit_0',w('b1','yes')-.05,-12); letters(w('b1','easy')-.05,5,-15); fx('swish_7',nb-.3,-15); letters(em,5,-14); fx('swish_6',C1+.06,-15); fx('stamp_1',w('c1','not')+.20,-6); letters(w('c2','queue')-.1,8,-17); letters(w('c3','idle')+.07,7,-16); letters(D1+.10,8,-15); letters(w('d1','two')-.10,14,-18,.02); letters(D3+.06,7,-16)
+for t in M: letters(t,2,-13,.05)
+fx('hit_1' if 'hit_1' in SF else 'hit_0',M[2],-7); fx('shimmer_0',M[2],-17); fx('swish_6',fr,-14); letters(w('e3','twenty')-.1,14,-19,.018); fx('swish_7',E3b+.04,-14); letters(w('f1','rejecting')-.1,11,-24); letters(END-.62,10,-17); letters(END-.52,11,-17)
+for t in (A3,B1,C2,D1,E1,E3): fx('swipe',t-.20,-8); fx('swish_%d'%(3+int(t)%5),t-.08,-10); fx('flap' if 'flap' in SF else 'paper_1',t+.05,-16)
+for t in (C3,F2): fx('shimmer_0',t-.25,-13); fx('zipup',t-.28,-15); fx('pop',t+.02,-9)
 # sounds step back when somebody speaks
 t_=np.arange(X_['N'])/S; duck=np.ones(X_['N'])
 for q in X_['J']['lines']: k={'a2':.8,'d4':.85,'a1':.62,'e3':.6}.get(q['id'],.66); duck*=1-(1-k)*np.clip((t_-(q['start']-.10))/.10,0,1)*np.clip((q['end']+.12-t_)/.12,0,1)

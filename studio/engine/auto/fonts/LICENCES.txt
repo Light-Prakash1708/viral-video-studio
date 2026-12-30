@@ -1,0 +1,6 @@
+baloo-2: OFL-1.1
+lilita-one: OFL-1.1
+luckiest-guy: Apache-2.0
+bungee: OFL-1.1
+modak: OFL-1.1
+titan-one: OFL-1.1
