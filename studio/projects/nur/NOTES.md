@@ -26,4 +26,4 @@ Then (31 Dec, after the film was sent): "i have changed the eleven labs id, the 
 Then, while I was choosing the voice: "add sound effects for tiger and elephants too" -> new growl, roar, breath, paw, trumpet, rumble, footstep and fear sounds, each matched to its moment.
 Then (31 Dec, during the v2 render): "also add real shooting sound effect": real musket crack, deep boom, forest echo, reload and ball fly-by on the opening gunshot and every shot of the hunt; the picture is unchanged.
 
-Sound v2 (31 Dec): 7 animal recordings and 4 gun recordings from ElevenLabs. Every shot is built in this order: lock click, crack (three recordings, only above 700 Hz, 45 ms), boom 55 ms later, ball flying in near silence, forest echo. After mix.py run lift.sh 1.7 (about -14 LUFS). New shot C1f: the elephant screams.
+Sound v2 (31 Dec): 7 animal recordings and 4 gun recordings from ElevenLabs. Every shot is built in this order: lock click, crack (three recordings, only above 700 Hz, 45 ms), boom 55 ms later, ball flying in near silence, forest echo. After mix.py run lift.sh 1.9 (about -14 LUFS). New shot C1f: the elephant screams.

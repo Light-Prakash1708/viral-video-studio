@@ -1,0 +1,3 @@
+# lift.sh : one more pass from the unlimited mix, so that the film sits at about -14 LUFS after the heavier gunshots
+cd ~/growkaz-stickman-studio/projects/nur/build; L=$(ffmpeg -hide_banner -nostats -i raw.wav -af ebur128 -f null - 2>&1 | grep "I:" | tail -1 | awk '{print $2}'); G=$(python3 -c "print(round(-14-($L)+${1:-1.5},2))")
+ffmpeg -y -v error -i raw.wav -af "volume=${G}dB,aresample=192000,alimiter=limit=0.72:attack=2:release=60:level=disabled,aresample=48000" -c:a pcm_s16le mix.wav; ffmpeg -hide_banner -nostats -i mix.wav -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:|LRA:" | tail -3 | tr '\n' ' '
