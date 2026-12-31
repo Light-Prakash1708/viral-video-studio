@@ -120,10 +120,11 @@ fx('pop',M.J3+.08,-2); fx('gasp_0',M.J3+.12,-8); fx('slidewhist',M.J3+.10,-6); f
 for t in [w('c1','almost'),w('c1','no'),w('c1','flush'),w('e3','just'),w('f1','entire'),w('g1','until'),w('g2','takes'),w('i2','very'),w('j2','so')]: fx('swish_5',t-.10,-16); fx('tk',t,-13)
 # effects step back while somebody speaks; everything stops for the breath before the drop, and for "So he waited"
 t_=np.arange(X_['N'])/S; duck=np.ones(X_['N'])
-for q in X_['J']['lines']: k={'a3':.85,'a0':.75,'e3':.72,'j3':.8,'i3':.8,'h3':.7}.get(q['id'],.62); duck*=1-(1-k)*np.clip((t_-(q['start']-.10))/.10,0,1)*np.clip((q['end']+.12-t_)/.12,0,1)
+for q in X_['J']['lines']: k={'a3':.62,'a0':.75,'e1':.52,'e2':.44,'e3':.42,'i1':.34,'i2':.44,'i3':.44,'j3':.62,'h3':.62,'c2':.5}.get(q['id'],.55); duck*=1-(1-k)*np.clip((t_-(q['start']-.10))/.10,0,1)*np.clip((q['end']+.12-t_)/.12,0,1)
+land=1-.42*np.clip((t_-M.LD)/.10,0,1)*np.clip((M.I1+.05-t_)/.10,0,1); drop=1+.55*np.clip((t_-(M.OP-.03))/.01,0,1)*np.exp(-np.clip(t_-M.OP,0,9)*3.2)
 hole=lambda a,b,d:1-d*np.clip((t_-a)/.02,0,1)*np.clip((b-t_)/.004,0,1)
 hb=hole(M.OP-.20,M.OP-.045,.94); hh=hole(M.H1+.06,M.H1+.18,.95)*hole(M.I2-.12,M.I2-.03,.95)
-X_['F']*=(duck*hb*hh)[:,None]; X_['B']*=((.60+.40*duck)*hb*hh)[:,None]
+X_['F']*=(duck*land*drop*hb*hh)[:,None]; X_['B']*=((.60+.40*duck)*hb*hh)[:,None]
 def voice(q,x):
     x=hp(x,75); x=x+lp(x,170)*(.24 if q['who']=='nar' else .10)+hp(x,5200)*.13; m=np.abs(x).max(); x=np.tanh(x/m*1.5)*m/1.5*1.1     # warm, close, a little drive
     if q['id']=='a3': return conv(x,.7,.16,5200)          # heard from inside a steel bowl
