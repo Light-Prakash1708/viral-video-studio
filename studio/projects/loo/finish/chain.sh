@@ -1,0 +1,1 @@
+until [ -f ~/media/loo/render.done ]; do sleep 3; done; cat ~/media/loo/render.done; bash ~/media/loo/seg.sh 2.625-5 10.4166667-12 12.5-13 19-19.5 24.75-25.25 32.2083334-32.5 35.2083334-35.5 39.3333334-39.6666667 43.25-46 50-50.5; cat ~/media/loo/seg.done; python3 ~/media/loo/fin2.py
