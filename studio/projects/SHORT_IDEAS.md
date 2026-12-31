@@ -11,3 +11,13 @@ First pick: number 1.
 Finding: this week simple drawn "one impossible rule" Shorts from tiny channels reached millions (The Box Only Opens From the Inside 6.1M, Who Gave You 100%? 4.0M, One Loose Thread 3.2M, He Was At 1% 1.9M). "In this town..." is a trend: 452 found, 15 over 1M, 54 over 100K, median about 2,000. So the twist, drawing and sound decide.
 1 He is nine: you only get older when you're alone (first pick). Dad works two jobs, is always late and ages too; the hug takes the white hair off both. 2 Everyone who loves you sits on your shoulders; grandma was on his back, "I didn't want to be heavy". 3 Your shadow shows your future; he had none because he was the light. 4 Your thumb decides who lives (talks to the viewer, counts who is saved). 5 Your heart is a pet; theirs decided first.
 Frames: projects/hooks (first and last frame of each), characters: engine/bean/bean.js.
+
+## Six mini-mysteries (31 Dec 2026; the user answered the five one-rule hooks with "nah suggest some other ideas")
+Evidence: Zack D Films, latest 48 Shorts, middle one 2.9M. Four of its nine biggest are tiny human stories with a twist (The Student With The Answers 15M, The Gamer Who Logged Out Forever 9.2M, Dad's Taxi 8.9M, Cheered For Every Graduate 8.8M); nature and machine trivia sits near 1M. Look: real-life caricature people, not simple dolls. All fiction, labelled as fiction.
+1 He scored 0 out of 20 on a true/false test (first pick). Guessing gets about half; all wrong by luck is 1 in 1,048,576, so he knew every answer. One scholarship, best friend needs it. Last beat: the friend's paper is also 0.
+2 He never reads the last page: borrows the same book 41 weeks; mum in hospital promised to stay until the story ends.
+3 212 weddings, zero invitations: free-food wedding crasher; a bride who photographed weddings knows his face and gives him his first invitation, to walk her down the aisle.
+4 "We have your son." She has no son, hears a child crying, plays along. Police ask the boy if she is his mother: "Yes."
+5 Every night someone breaks in, nothing is stolen, things get fixed: her son, whom she no longer remembers.
+6 His reflection is one second late, then in time, then early. It looks behind him and screams. He has one second. (slow dread)
+Dropped, already made: lifeguard fired because nobody drowned, taxi that locks its doors, lift that says 2 people, dead mother who still texts, plane that leaves in 2027 and lands in 2026, dog against the postman, library where every last page is torn out.
