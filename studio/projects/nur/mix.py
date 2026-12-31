@@ -64,8 +64,8 @@ P(GR1,0,3); fx('heartbeat_0',.02,-6); fx('whooshs',.06,-9)
 for i in range(4): fx('swish_%d'%(1+i),.18+i*.11,-9,(-1)**i*.7); fx('impact_0',.36+i*.11,-11,(-1)**i*.5); fx('tk',.40+i*.11,-9)
 P(ROAR,w('a1','tigers')+.16,5); P(shift(ROAR,.82),w('a1','tigers')+.20,-3,.5); fx('el_slam',w('a1','four')-.02,-6)
 fx('cloth',M.A2-.18,-6); fx('swish_6',M.A2-.14,-7); fx('whooshs',M.DR1-.22,-6)
-lead(M.DR1,3,.72); fx('el_slam',M.DR1,1); fx('boom_0',M.DR1,-4); fx('subdrop',M.DR1,-1); fx('ice' if 'ice' in SF else 'glass_0',M.DR1+.02,-9)
-for i in range(5): lead(M.DR2+i*.08,-3+i*.5,(1.0,1.08,.92,1.15,.82)[i],(-.6,.6,-.4,.4,0)[i])
+lead(M.DR1,7,.72); fx('el_slam',M.DR1,5); fx('boom_0',M.DR1,1); fx('subdrop',M.DR1,3); P(nrm(MS[2],.9),M.DR1,-5); fx('ice' if 'ice' in SF else 'glass_0',M.DR1+.02,-9)
+for i in range(5): lead(M.DR2+i*.08,0+i*.6,(1.0,1.08,.92,1.15,.82)[i],(-.6,.6,-.4,.4,0)[i])
 fx('metal_1',M.DR6+.10,-9); P(echo(ring(1320,1.0,.3),1.4,.5),M.DR6+.04,-8); fx('riser_0' if 'riser_0' in SF else 'rise',M.A3-1.6,-14); fx('whooshl',M.A3-.42,-3); fx('el_rush',M.A3-.24,-6)
 fx('low',M.A3,-4); fx('heartbeat_0',M.A3+.10,1); fx('heartbeat_0',M.A3+.62,2); fx('steam',M.A3+.05,-12); fx('metal_0',M.A3+.06,-9); fx('el_cock',M.A3+.34,0); fx('riser_1' if 'riser_1' in SF else 'rise',M.A3b-2.2,-11); fx('steam',M.A3b-.36,-4); fx('tickf',M.A3b-.6,-14)
 shot(M.A3b,4,0); fx('blastbig',M.A3b,1); ballfly(M.A3b+.04,.42,-1); fx('whooshl',M.A4-.30,-5)
@@ -160,9 +160,9 @@ for q in X_['J']['lines']: k={'a1':.70,'b2':.56,'c1':.52,'c2':.60,'c3':.60,'c4':
 hole=lambda a,b,d:1-d*np.clip((t_-a)/.02,0,1)*np.clip((b-t_)/.004,0,1)
 hh=np.ones(X_['N'])
 for a in (M.HT1,M.HT2,M.HT3,M.HT4): hh*=hole(a-.05,a-.004,.8)
-for a,b_,d_ in ((M.A3b-.10,M.A3b-.01,.92),(M.SH1-.12,M.SH1-.01,.9),(M.SH2-.09,M.SH2-.01,.85),(M.ST-.10,M.ST-.01,.92),(M.CL-.07,M.CL-.01,.6)): hh*=hole(a,b_,d_)
+for a,b_,d_ in ((M.DR1-.085,M.DR1-.006,.93),(M.A3b-.12,M.A3b-.008,.95),(M.SH1-.12,M.SH1-.01,.9),(M.SH2-.09,M.SH2-.01,.85),(M.ST-.10,M.ST-.01,.92),(M.CL-.07,M.CL-.01,.6)): hh*=hole(a,b_,d_)
 sw=lambda a,b,g:1-(1-g)*np.clip((t_-a)/.004,0,1)*np.clip((b-t_)/.25,0,1)
-hh*=sw(M.SH1-.01,M.HT1+.55,.66)*sw(M.SH2-.01,M.HT2+.55,.66)*sw(M.SH3-.01,M.HT4+.6,.60)*sw(M.A3b-.01,M.A4+.4,.80)
+hh*=sw(M.SH1-.01,M.HT1+.55,.66)*sw(M.SH2-.01,M.HT2+.55,.66)*sw(M.SH3-.01,M.HT4+.6,.60)*sw(M.A3b-.01,M.A4+.4,1.0)
 X_['F']*=(duck*hh)[:,None]; X_['B']*=((.60+.40*duck)*hh)[:,None]
 def voice(q,x):
     x=hp(x,72); x=x+lp(x,170)*(.24 if q['who']=='nar' else .30)+hp(x,5200)*.12; mx=np.abs(x).max(); x=np.tanh(x/mx*1.5)*mx/1.5*1.1
