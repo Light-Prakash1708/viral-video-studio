@@ -1,0 +1,15 @@
+# The Duck and the Birdman. id | silence after the line | who || line   ( | inside a line = a breath; stage tags in el/PROMPTS.txt, not in the repo text )
+a1 | 0.28 | nar || You are a duck. | You've just flown from Siberia to India, | and found the perfect lake.
+a2 | 0.34 | nar || There's just one small problem.
+a3 | 1.00 | off || Good morning, ducks!
+b1 | 3.70 | nar || Twelfth of November, nineteen thirty-eight. | The Viceroy's shooting party. | Thirty-nine guns.
+b2 | 0.50 | nar || In one single day, | they shot four thousand, two hundred and seventy-three birds.
+b3 | 0.80 | nar || And they were so proud, | they carved the number on a pillar.
+c1 | 0.42 | nar || But that very same day, | a man named Salim Ali | turned forty-two.
+c2 | 0.42 | nar || As a boy, he'd shot a bird too. | One little sparrow, | with a yellow patch nobody could explain. | So he went to find out its name. | And he never stopped.
+d1 | 0.45 | nar || He became the Birdman of India. | And he wrote letter, | after letter, | after letter, | to protect this lake.
+d2 | 1.60 | nar || In nineteen seventy-two, | the last hunting rights were gone. | And the guns fell silent.
+e1 | 0.25 | nar || Today, more than three hundred and fifty kinds of birds come here. | And you can't touch a single feather.
+e2 | 0.55 | gui || Sir! Sir! Painted stork!
+f1 | 0.60 | nar || The pillar still stands. | So does the record. | And nobody will ever break it.
+g1 | 0.45 | nar || So, if you happen to be a duck, | welcome back.

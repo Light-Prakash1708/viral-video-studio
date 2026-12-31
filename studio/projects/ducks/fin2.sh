@@ -1,0 +1,18 @@
+# fin2.sh a-b a-b ... : render the changed pieces, put them into raw.mp4 frame by frame, encode for YouTube, review
+cd ~/growkaz-stickman-studio; rm -f /root/media/ducks/seg*.mp4 /root/media/ducks/rv.log; bash ~/media/ducks/seg.sh "$@"; cat ~/media/ducks/seg.done
+python3 - "$@" <<'P'
+import sys,subprocess
+R=[tuple(round(float(x)*48) for x in a.split('-')) for a in sys.argv[1:]]; N=3555; D='/root/media/ducks/'
+inp=['-i',D+'raw.mp4']; f=''; seq=''; k=0; p=0
+for i,(a,b) in enumerate(R,1):
+    n=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',D+f'seg{i}.mp4'],capture_output=True,text=True).stdout.strip()); assert n>=b-a,(i,n,b-a)
+    inp+=['-i',D+f'seg{i}.mp4']
+    if a>p: f+=f'[0:v]trim=start_frame={p}:end_frame={a},setpts=PTS-STARTPTS[v{k}];'; seq+=f'[v{k}]'; k+=1
+    f+=f'[{i}:v]trim=start_frame=0:end_frame={b-a},setpts=PTS-STARTPTS[v{k}];'; seq+=f'[v{k}]'; k+=1; p=b
+f+=f'[0:v]trim=start_frame={p}:end_frame={N},setpts=PTS-STARTPTS[v{k}];'; seq+=f'[v{k}]'; k+=1
+f+=f'{seq}concat=n={k}:v=1[o]'
+O='/home/user/viral-video-studio/deliverables/bharatpur-duck-short/The_Perfect_Lake_Bharatpur_1938_Short_1080x1920.mp4'
+subprocess.run(['ffmpeg','-v','error','-y',*inp,'-i','projects/ducks/build/mix.wav','-filter_complex',f,'-map','[o]','-map',f'{len(R)+1}:a','-c:v','libx264','-profile:v','high','-level','4.2','-b:v','11000k','-maxrate','24000k','-bufsize','40000k','-g','96','-bf','3','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-tag:v','avc1','-aq-mode','3','-preset','medium','-r','48','-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart','-map_metadata','-1','-shortest',D+'final.mp4'],check=True)
+subprocess.run(['mv',D+'final.mp4',O],check=True); print('encoded')
+P
+rm -rf /root/media/ducks/rv; bash tools/review.sh /home/user/viral-video-studio/deliverables/bharatpur-duck-short/The_Perfect_Lake_Bharatpur_1938_Short_1080x1920.mp4 /root/media/ducks/rv projects/ducks/build/lines.json > /root/media/ducks/rv.log 2>&1; cat /root/media/ducks/rv/review.txt; echo done >> /root/media/ducks/rv.log
