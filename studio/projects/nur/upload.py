@@ -22,6 +22,8 @@ Later, real gold and silver coins carried her name. No other Mughal queen ever g
 
 Would you have dared to try that shot?
 
+⚠️ Contains short bright flashes.
+
 WHAT HAPPENED
 April 1617: the hunt, in the country around Mandu in central India. Jahangir writes: "She shot two tigers with one shot each and knocked over the two others with four shots."
 "Until now such shooting was never seen, that from the top of an elephant and inside of a howdah six shots should be made and not one miss."
