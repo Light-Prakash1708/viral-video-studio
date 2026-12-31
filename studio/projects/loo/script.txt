@@ -1,0 +1,25 @@
+# THE RING. How a plane toilet works, told through a proposal that goes wrong. The story is fiction, the engineering is real. Columns: id | gap after | who || line. A single bar inside a line is a breath.
+a0 | .16 | him || Will you marry me?
+a1 | .10 | nar || He was about to propose, | at thirty five thousand feet.
+a2 | .80 | nar || Then the toilet ate the ring.
+a3 | .34 | him || No, | no, | no, no, no!
+b1 | .16 | nar || So where did it go?
+b2 | .24 | nar || Not out into the sky. | That's a myth.
+c1 | .16 | nar || Look in the bowl. | There's almost no water. | Because this toilet doesn't flush with water.
+c2 | .24 | nar || It flushes with the sky.
+d1 | .20 | nar || Up here, the air outside is thin. | The air inside is thick. | And between them, | one little valve.
+e1 | .30 | nar || Press the button, | and it snaps open.
+e2 | .20 | nar || All that thick air charges for the exit. | In lab tests, | faster than three hundred miles an hour.
+e3 | .22 | nar || That terrifying roar? | It's just air, | leaving.
+f1 | .28 | nar || And it takes everything with it. | The paper. | The water. | Your entire future.
+g1 | .20 | nar || It all lands in one sealed tank. | And nobody can open it | until the plane lands.
+g2 | .24 | nar || Closer to the ground, there's no thin air. | So a pump takes over.
+h1 | .20 | nar || So he waited. | Four hours. | Right next to her.
+h2 | .14 | her || Everything okay?
+h3 | 2.95 | him || Great! | Super. | Great.
+i1 | 1.85 | nar || Then a truck rolled up. | Crews call it the honey truck. | It is not honey.
+i2 | .40 | nar || One man. | One very long glove.
+i3 | .22 | wrk || Got it!
+j1 | .24 | her || Yes! | But you're washing it.
+j2 | .36 | nar || So he did. | Twice.
+j3 | .06 | him || Uh oh.

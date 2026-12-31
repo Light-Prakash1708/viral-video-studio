@@ -1,0 +1,4 @@
+# st2.sh PROJECT SCALE COLS WIDTH OUT t1,t2,.. : like st.sh, but split over two browsers at once
+IFS=, read -ra A <<< "$6"; n=${#A[@]}; h=$(( (n+1)/2 )); a=$(IFS=,; echo "${A[*]:0:h}"); b=$(IFS=,; echo "${A[*]:h}"); T0=$(mktemp); sed 's#projects/_st_\$1#projects/_st_$1$7#g' ~/media/ch/st.sh > $T0
+bash $T0 $1 $2 $3 $4 /tmp/claude-0/s/898210679818/scratchpad/q1.jpg "$a" _p1 > /tmp/claude-0/s/898210679818/scratchpad/q1.log 2>&1 & bash $T0 $1 $2 $3 $4 /tmp/claude-0/s/898210679818/scratchpad/q2.jpg "$b" _p2 > /tmp/claude-0/s/898210679818/scratchpad/q2.log 2>&1 & wait
+grep -hv "ERROR map" /tmp/claude-0/s/898210679818/scratchpad/q1.log /tmp/claude-0/s/898210679818/scratchpad/q2.log | grep -iE "error" | head; convert /tmp/claude-0/s/898210679818/scratchpad/q1.jpg /tmp/claude-0/s/898210679818/scratchpad/q2.jpg -append $5; identify $5 | cut -c1-80
