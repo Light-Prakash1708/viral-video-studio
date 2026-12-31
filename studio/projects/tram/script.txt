@@ -1,0 +1,19 @@
+# THE ONE PAISA WAR. Kolkata, July 1953. Columns: id | gap after | who || line. A single bar inside a line is a beat.
+a1 | 1.30 | nar || This coin | started a war.
+a2 | 0.34 | nar || Kolkata, nineteen fifty three. | One paisa. | A third of a cent.
+b1 | 0.14 | nar || The city ran on trams. | But the trams belonged to a company in London. | And London wanted a little more.
+b2 | 0.16 | sahib || One paisa more. | Who would even notice?
+b3 | 0.34 | nar || Everyone.
+c1 | 0.16 | con || Tickets! Tickets! | One paisa extra!
+c2 | 0.42 | babu || No.
+c3 | 0.40 | nar || People climbed on, held out the old fare, and not one paisa more. | The conductors weren't allowed to take it. | So the whole city | rode free.
+d1 | 0.30 | nar || So the police got on too. | And started arresting passengers. | Over one paisa.
+d2 | 0.34 | nar || Then, nobody got on at all. | Ghost trams rolled through Kolkata, | empty, from depot to depot.
+e1 | 0.38 | nar || And then it turned ugly. | Burning trams. | Tear gas. | Bullets. | The army.
+e2 | 0.36 | nar || Whole neighbourhoods smashed their own street lamps, | so the soldiers couldn't see them.
+e3 | 0.75 | nar || More than four thousand arrests. | And some people | never came home.
+f1 | 0.34 | nar || Then came the blow nobody expected. | The tram workers walked out too.
+f2 | 0.30 | nar || The very next day, | the government blinked.
+f3 | 0.40 | con || Tickets! | Old fare!
+g1 | 0.34 | nar || One month. | One paisa. | And they won.
+g2 | 0.05 | nar || So the next time someone says, it's only small change, | remember.
