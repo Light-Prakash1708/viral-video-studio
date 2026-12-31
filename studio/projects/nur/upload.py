@@ -51,7 +51,7 @@ Licensed under Creative Commons: By Attribution 4.0 License
 http://creativecommons.org/licenses/by/4.0/
 
 SOUND
-The narrator is a free AI voice (Qwen3-TTS). The emperor's voice and many of the sound effects were made with ElevenLabs (AI).
+The voices and many of the sound effects, tigers, elephants and gunshots included, were made with ElevenLabs (AI).
 
 TAGS
 nur jahan, noor jahan, mughal empire, jahangir, shah jahan, taj mahal, tiger, elephant, empress, women in history, mughal history, indian history, history shorts, true story, gold coins, animation, animated short, toon theory, shorts

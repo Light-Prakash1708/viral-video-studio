@@ -3,7 +3,7 @@ a1 | .34 | nar || Four tigers. | Six bullets. | And the shooter... | was the emp
 b1 | .16 | nar || Sixteen seventeen. | The Mughal emperor Jahangir goes hunting, | with his wife, Nur Jahan.
 b2 | .20 | nar || Four tigers step out of the grass. | And she asks if she can take them. | Herself.
 b3 | .30 | emp || Let it be so.
-c1 | .55 | nar || Now, this should be impossible. | She's in a little box, | on top of an elephant. | And the elephant can smell the tigers.
+c1 | 1.30 | nar || Now, this should be impossible. | She's in a little box, | on top of an elephant. | And the elephant can smell the tigers.
 c2 | 1.50 | nar || One bullet, one tiger.
 c3 | 1.45 | nar || Second bullet, second tiger.
 c4 | 3.45 | nar || And the last two?
