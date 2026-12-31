@@ -1,6 +1,6 @@
 # Sound for "The Perfect Lake": a cheerful flight, a cocked gun, an old newsreel, a storm of shots, one feather, a sparrow, letters, silence, one quack, and the colony alive again
 import sys; sys.path.insert(0,'tools'); from fmix import *; import glob as _g
-END=init('ducks'); SF=X_['SF']; X_['tail']=.012; X_['carve']=.55
+END=init('ducks'); SF=X_['SF']; X_['tail']=.012; X_['ceil']=.76; X_['carve']=.55
 for p in ('cuba','autono','loo','tram'):
     for f in _g.glob(f'projects/{p}/sfx/*.wav'): SF.setdefault(os.path.basename(f)[:-4],f)
 for f in _g.glob('projects/ducks/sfx/*.wav'): SF[os.path.basename(f)[:-4]]=f
@@ -157,7 +157,7 @@ P(SPL[:int(1.6*SR)],M.G1b+.47,-1); fx('splash_0',M.G1b+.52,-7); fx('water',M.G1c
 ping(w('g1','back')+.02,1318,-14); ping(w('g1','back')+.10,1760,-14); fx('whooshl',END-.62,-7); fx('riser_0',END-2.2,-16)
 # ---- room for the words; a held breath before the big beats
 t_=np.arange(X_['N'])/SR; duck=np.ones(X_['N'])
-for q in X_['J']['lines']: k={'a1':.72,'b2':.5,'c2':.62,'d1':.60,'d2':.62,'e1':.62,'e2':.72,'g1':.68}.get(q['id'],.55); duck*=1-(1-k)*np.clip((t_-(q['start']-.10))/.10,0,1)*np.clip((q['end']+.12-t_)/.12,0,1)
+for q in X_['J']['lines']: k={'a1':.72,'b2':.5,'c2':.62,'d1':.60,'d2':.62,'e1':.62,'e2':.48,'g1':.68}.get(q['id'],.55); duck*=1-(1-k)*np.clip((t_-(q['start']-.10))/.10,0,1)*np.clip((q['end']+.12-t_)/.12,0,1)
 hole=lambda a,b,d:1-d*np.clip((t_-a)/.02,0,1)*np.clip((b-t_)/.004,0,1)
 hh=hole(M.A2b-.03,M.A2b+.16,.35)*hole(M.W2-.10,M.W2-.02,.9)*hole(M.W4+.03,M.W4+.095,.95)*hole(M.E1-.12,M.E1-.01,.9); shoot=1-.34*np.clip((t_-M.W2)/.05,0,1)*np.clip((M.W8+.1-t_)/.3,0,1); hh=hh*shoot; X_['F']*=(duck*hh)[:,None]; X_['B']*=((.60+.40*duck)*hh)[:,None]
 def voice(q,x):
