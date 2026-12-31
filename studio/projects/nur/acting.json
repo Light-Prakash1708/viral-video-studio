@@ -1,0 +1,25 @@
+{
+ "base": "Male storyteller, early thirties, deep warm voice very close to the microphone, magnetic and confident, telling a true story with suspense and a knowing smile. Clear, vivid, dramatic pauses, real feeling. Never shouting, never a trailer voice, never flat.",
+ "pace": 2.7,
+ "say": {
+  "Nur Jahan": "Noor Jahaan",
+  "Jahangir": "Jahaan-geer",
+  "Mughal": "Moghul"
+ },
+ "who": {},
+ "a1": "Low and tense. Each short sentence lands on its own with a pause after it. A small suspenseful pause after 'the shooter', then 'was the empress' with quiet delight.",
+ "b1": "Setting the scene, unhurried, cinematic, enjoying the names.",
+ "b2": "Quieter, tension rising. 'Herself' is a tiny, impressed raise of the eyebrow.",
+ "c1": "Faster and amused, listing one problem after another. Slow down and lower the voice on 'the elephant can smell the tigers'.",
+ "c2": "Short, sharp, calm. Two beats.",
+ "c3": "Short, sharp, calm, a little more impressed.",
+ "c4": "A curious question, leaning in.",
+ "c5": "Quiet amazement. Slow. Proud.",
+ "d1": "Warm, hushed, about to share a secret.",
+ "d3": "Bright, generous, smiling.",
+ "e1": "Intrigued, turning a corner in the story. 'It carried her name' is slow and proud.",
+ "e2": "Clear and proud, with weight on 'no other'.",
+ "f1": "Darker and lower. A dry aside on 'yes, the one who built the Taj Mahal'. Cold on 'melted down'.",
+ "f2": "A secret smile returns. 'His father's diary' is slow, quiet and triumphant.",
+ "g1": "Soft, open, leading into something, unfinished, as if the next word is coming."
+}

@@ -1,0 +1,18 @@
+# id | silence after | who || text
+a1 | .34 | nar || Four tigers. | Six bullets. | And the shooter... | was the empress.
+b1 | .16 | nar || Sixteen seventeen. | The Mughal emperor Jahangir goes hunting, | with his wife, Nur Jahan.
+b2 | .20 | nar || Four tigers step out of the grass. | And she asks if she can take them. | Herself.
+b3 | .30 | emp || Let it be so.
+c1 | .55 | nar || Now, this should be impossible. | She's in a little box, | on top of an elephant. | And the elephant can smell the tigers.
+c2 | 1.50 | nar || One bullet, one tiger.
+c3 | 1.45 | nar || Second bullet, second tiger.
+c4 | 3.45 | nar || And the last two?
+c5 | .30 | nar || Six shots. | And not one miss.
+d1 | .14 | nar || The emperor opened his diary, | and wrote:
+d2 | .30 | emp || Until now, such shooting was never seen.
+d3 | .45 | nar || He gave her diamonds, | and scattered a thousand gold coins over her.
+e1 | .70 | nar || But a few years later, | gold did something better. | It carried her name.
+e2 | .45 | nar || Real coins, struck for Nur Jahan. | No other Mughal queen ever got that.
+f1 | .30 | nar || Then the emperor died. | His son took the throne. | Yes, the one who built the Taj Mahal. | And he ordered her coins melted down.
+f2 | .30 | nar || A few of them got away. | And he missed one more thing. | His father's diary.
+g1 | .10 | nar || Open it today, | and it still says:

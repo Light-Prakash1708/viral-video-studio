@@ -1,0 +1,24 @@
+# Nur Jahan tiger Short (user, 31 Dec 2026)
+"let's work on next viral short topic: "Four tigers. Six bullets. The shooter was the empress." Nur Jahan made those shots, and she later had coins struck in her name, which no other Mughal queen did. add lots of animated frames , transition effects , great hook and sound design for it"
+Thirteen pictures sent as looks (never to be shown in the video): golden, white, orange and pale tigers in a row; a tigress with cubs panting on red earth; four tigers walking through bare trees in golden light; flat ink tigers in leaves; brass and copper cartridges; two "did you know" / book cover drawings of her; a snarling face with whiskers; four miniature portraits (red turban with a parrot, blue veil with pearls, feathered turban with a sword, indigo veil).
+Standing wishes: caricature people like real life with whole bodies and legs, lively world, true proportions, famous places animated, clean type never over faces, banger music, many sounds, a strong cinematic hook, different designed transitions, plain language.
+Then sent one more picture without words: an Indian miniature of a figure in scale armour with a gold tiger-face helmet holding a striding tiger by a chain, red and gold border, deep blue sky. Look reference: flat miniature-painting world, border frame, tiger with curled tail.
+Then one more picture without words: a watercolour of a kneeling samurai with a huge tiger arched behind, red camellias in the corners, burning orange wash. Look reference for one hero frame: the empress in front, a giant tiger curved behind her, red flowers in the corners. No samurai in this film (other country, other century).
+
+## Facts (checked 31 Dec 2026)
+- Jahangir's own diary, Tuzuk-i-Jahangiri, transl. Rogers, ed. Beveridge, vol. 1 (Project Gutenberg 53674), 7 Urdibihisht, 1617, near Mandu: "the huntsmen had marked down four tigers ... Nur-Jahan Begam submitted that if I would order her she herself would kill the tigers with her gun. I said, 'Let it be so.' She shot two tigers with one shot each and knocked over the two others with four shots ... Until now such shooting was never seen, that from the top of an elephant and inside of a howdah six shots should be made and not one miss, so that the four beasts found no opportunity to spring or move. As a reward ... a pair of bracelets of diamonds worth 100,000 rupees and scattered 1,000 ashrafis (over her)."
+- Same diary, vol. 2 (53716), 1619 near Mathura: "An elephant is not at ease when it smells a tiger, and is continually in movement, and to hit with a gun from a litter is a very difficult matter". One tiger, one shot, by Nur Jahan again.
+- A poet's couplet (note 591): "Though Nur-Jahan be in form a woman, in the ranks of men she's a tiger-slayer."
+- Coins in her name from about 1623-24 to 1627; couplet: "By order of Shah Jahangir gold gained a hundred beauties when the name of Nur Jahan Badshah Begum was placed on it" (Live History India; E-Sylum). "The only Mughal queen to strike coins carrying her name" (Google Arts & Culture; Mintage World).
+- Jahangir died 28 Oct 1627; his son Shah Jahan (later builder of the Taj Mahal) recalled and melted the coins, death penalty for using them (Google Arts & Culture; Live History India; E-Sylum; Noble quoting Tavernier). A few survived.
+- She died in Lahore in 1645.
+## Rules
+- The emperor speaks only words from his own diary. Nur Jahan says nothing that we made up.
+- No blood, no suffering animals: a tiger that is hit turns into paint and becomes a picture in a gold frame.
+- Description says: tigers are protected in India today; hunting them is a crime.
+Then (31 Dec, while I was animating): "Animation of bullets needs improvement and the shoot too these has to be very impactful including the starting hook animation" -> engine/shikar/impact.js: heavy spinning lead balls that crack marble, layered fire and smoke, recoil, bullet-time flight with a shock cone, two-tone impact frames; hook rebuilt with it.
+## Made 31 Dec 2026
+engine/shikar: tiger.js (face, side, front, arch), elephant.js (front, side, howdah, eye), cast.js (Nur Jahan, Jahangir, Shah Jahan, courtiers), forest.js (3D wood in four moods), court.js (miniature pages, coins, diary, palace, Taj Mahal, crucible), pose.js (gun poses, paint bursts, silhouettes), impact.js (heavy bullets, fire, smoke, slow-motion flight, two-tone hit frames).
+Hook: tiger's eye with her elephant in it -> four pairs of eyes -> six lead balls break marble -> gun fires at the viewer -> the empress. The last shot falls into the same eye, so it loops.
+Flashes: only the first gunshot is a full white frame; the later ones are softer, so that the shooting sequence is easier on the eyes.
+Voice: narrator free Qwen3-TTS "ryan"; emperor ElevenLabs "Bhupendra" (two diary lines); 13 ElevenLabs sounds. Music Kevin MacLeod CC BY 4.0.
