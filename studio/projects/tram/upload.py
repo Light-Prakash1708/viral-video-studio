@@ -1,5 +1,5 @@
-# captions and YouTube text for the plane toilet Short
-import json; D='/home/user/viral-video-studio/deliverables/plane-toilet-short/'; J=json.load(open('projects/loo/build/lines.json')); q=[]; t=lambda s:'%02d:%02d:%02d,%03d'%(s//3600,s//60%60,s%60,min(999,round(s%1*1000)))
+# captions and YouTube text for the one-paisa tram war Short
+import json; D='/home/user/viral-video-studio/deliverables/kolkata-tram-short/'; J=json.load(open('projects/tram/build/lines.json')); q=[]; t=lambda s:'%02d:%02d:%02d,%03d'%(s//3600,s//60%60,s%60,min(999,round(s%1*1000)))
 for l in J['lines']:
     c=[]
     for i,z in enumerate(l['words']):
@@ -9,47 +9,50 @@ o=[]
 for i,(a,b,x) in enumerate(q): b=min(b+.25,q[i+1][0]-.02 if i+1<len(q) else J['duration']); o.append(f'{i+1}\n{t(a)} --> {t(b)}\n{x}\n')
 open(D+'captions_english.srt','w').write('\n'.join(o))
 open(D+'youtube.txt','w').write('''TITLE (pick one)
-1. He Flushed Her Ring at 35,000 Feet ✈️🚽 #shorts
-2. Where Does a Plane Toilet Actually Go? #shorts
-3. Why Plane Toilets Are So LOUD #shorts
+1. This Coin Started a War 🪙🚋 (Kolkata, 1953) #shorts
+2. One Paisa. 4,000 Arrests. And They Won. #shorts
+3. The City That Fought a War Over ONE Paisa #shorts
 
 DESCRIPTION
-He was about to propose at 35,000 feet. Then the toilet ate the ring.
+In July 1953, the tram company in Kolkata raised the second class fare by one paisa. A third of a cent. Who would even notice?
 
-So where did it go? Not out into the sky. That's a myth. A plane toilet uses almost no water. It uses the thin air outside: one valve opens, the thick cabin air rushes out, and it takes everything with it into one sealed tank. The tank is only opened on the ground, by a crew with a truck they really do call the honey truck.
+Everyone.
 
-What would you do: tell her, or wait four hours?
+People climbed on, held out the old fare, and refused to pay one paisa more. The whole city rode free. Then came the arrests, the empty trams, the tear gas, the bullets and the army. About a month later, the old fare was back.
 
-The love story is made up. The engineering is real.
+Would you have paid the extra paisa?
 
-HOW IT WORKS
-1. You press FLUSH. A small rinse, then a valve snaps open.
-2. High up, the air outside is much thinner than the air in the cabin. That pressure difference does the pulling.
-3. In lab tests at Brigham Young University, the air and water mix moved at more than 300 miles an hour.
-4. Waste goes to a sealed holding tank. It is emptied from outside, on the ground.
-5. Low down and on the ground there is not enough difference, so a vacuum pump does the job.
+WHAT HAPPENED
+25 June 1953: the British-owned Calcutta Tramways Company, registered in London, announces the rise.
+1 July: the new fare starts. Passengers offer the old one. Conductors are not allowed to take it, so people ride free.
+6 July: the boycott. Trams run empty from depot to depot.
+15 July: a city-wide strike. Trams burn. Police use tear gas and fire on crowds.
+16 July: the army is called in. In some areas residents smash the street lamps.
+17 July: the tram workers walk out.
+18 July: the government proposes going back to the old fare.
+End of July: the movement ends. The old fare stays.
+More than 4,000 people were arrested, and several were killed.
+
+The people you see, and the lines they speak, are made up. The events are real.
 
 SOURCES
-How airplane toilets work: https://www.popsci.com/science/how-airplane-toilets-work-podcast/
-The pressure difference: https://time.com/4726754/how-airplane-toilets-work
-Emptied on the ground, and the "honey truck": https://thepointsguy.com/news/how-airplane-toilets-work/
-300+ mph in the lab: https://physics.byu.edu/department/news/2019-04-researchers-invent-a-quieter-airplane-toilet
-Why planes don't dump waste in flight: https://migflug.com/afterburner/blue-ice-airplane-toilets-dump-waste-myth-vacuum-lavatory-service/
-The pump at low altitude (patent): https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6006373
+Sahapedia, Calcutta in the 1950s and 1970s: https://www.sahapedia.org/calcutta-1950s-and-1970s-what-made-it-hotbed-rebellions
+Mahanirban Calcutta Research Group, Policies and Practices 80: https://mcrg.ac.in/PP80.pdf
+Economic and Political Weekly, 29 December 1990 (S. Guha Roy), reprinted at: https://advocatetanmoy.com/tram-fare-hike-and-communist-violence-in-calcutta-twenty-nine-trams-were-damaged-1953/
+Time magazine, 27 July 1953: https://time.com/archive/6869187/india-a-mad-race/
 
-MUSIC
-"Touching Moments Two - Higher", "Investigations", "Volatile Reaction", "Disquiet", "Local Forecast - Elevator", "Sneaky Snitch", "Heartwarming", "Fluffing a Duck" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
-
-The voices, the electronic track and many of the sound effects were made with ElevenLabs (AI). The people are drawn cartoon characters and the story is fiction.
+SOUND
+The voices, the music and many of the sound effects were made with ElevenLabs (AI). The people are drawn cartoon characters.
 
 TAGS
-airplane toilet, how airplane toilets work, plane toilet, vacuum toilet, flush, why are plane toilets so loud, where does airplane waste go, honey truck, engagement ring, proposal, animation, animated short, science explained, how things work, toon theory, shorts
+kolkata, calcutta, tram, kolkata tram, one paisa, 1953, tram fare, indian history, bengal history, history shorts, protest, boycott, west bengal, howrah bridge, victoria memorial, animation, animated short, true story, history explained, toon theory, shorts
 
 PINNED COMMENT
-Be honest: do you tell her, or do you sit there for four hours? 💍🚽
+One paisa more. Would you have paid it, or said no? 🪙
 
 UPLOAD NOTES
 Language: English. Captions: captions_english.srt. Cover: Short_Cover_1080x1920.png.
-AI disclosure: voices and some sounds are AI-made; the pictures are animation, not real footage.
+AI disclosure: voices, music and some sounds are AI-made; the pictures are animation, not real footage.
+The video ends on the same picture it starts with, so it loops.
 ''')
 print(len(q),'captions', q[0], q[-1])

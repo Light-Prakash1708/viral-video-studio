@@ -20,7 +20,7 @@ mu(32.0,M.D2-.05,M.E1,1.05,.25,.06); mu(37.98,M.E1,M.E1d-.01,1.45,.004,.01); mu(
 mu(61.98-(M.F3-M.F1),M.F1,M.F2b+.55,1.10,.15,.01); mu(61.98-(M.F3-M.F2b-.95),M.F2b+.95,M.F3,1.15,.01,.01); mu(61.98,M.F3,M.G2-.05,1.55,.003,.10); mu(52.4,M.G2+.05,M.G2b+.62,.55,.10,.10); mu(5.98-M.HO-(END-M.G2c),M.G2c-.02,END,1.15,.02,.001)
 # ---- the hook: a coin, a crowd on fire, a horse
 FI=R('e_fire')[int(2.2*SR):int(5.4*SR)]; PR=R('e_protest'); GA=cut_('e_horse',5.45,9.6,1.6,.3); BE=R('e_bell'); TR=cut_('e_tram',4.2,9.4,1.4,.8,.6); ST=R('e_street')
-P(fade(FI,.002,.5),0,-11); P(fade(PR[:int(2.4*SR)],.002,.3),0,-14); P(cut_('e_coin',.08,1.0,1.2,.2),.02,-5); fx('heartbeat_0',.05,-6); fx('heartbeat_0',.62,-4); fx('e_punch',.04,-10); fx('riser_0',max(0,M.HO-2.2),-15); fx('creakw',M.A1b-.35,-14)
+P(fade(FI,.002,.5),0,-11); P(fade(PR[:int(2.4*SR)],.002,.3),0,-14); fx('swish_3',.10,-6); P(cut_('e_coin',.08,.6,1.2,.3),.15,-6); P(cut_('coinspin',0,.60,1.,.08),.16,-5); fx('hit_0',.72,-8); fx('el_snap',.725,-8); P(cut_('e_coin',.08,.7,1.2,.2),.73,-4); fx('heartbeat_0',.80,-4); fx('e_punch',.04,-10); fx('riser_0',max(0,M.HO-2.2),-15); fx('creakw',M.A1b-.35,-14)
 fx('e_punch',M.A1b+.02,-6); fx('glass_0',M.HO-.03,-6); fx('impact_0',M.HO,-3); fx('subdrop',M.HO,-3); fx('el_slam',M.HO,-7); P(GA,M.HO+.02,-4); fx('coins_0',M.HO+.03,-9); fx('whooshl',M.A1c-.15,-7); P(TR[:int(1.2*SR)],M.A1c-.1,-10); P(BE,M.A1c+.08,-12,.5)
 fx('whoosh_1',M.A2-.14,-5); fx('swell',M.A2-.5,-14); fx('splash_0',M.A2+.10,-8); amb('river',M.A2,M.A2v+.2,-13); fx('cooh',M.A2+.4,-16,.5); fx('creakw',M.A2+.5,-19,-.4)
 fx('cloth',M.A2v-.28,-6); fx('whoosh_3',M.A2v-.22,-7); fx('flap',M.A2v-.10,-7); fx('flap',M.A2v,-8); fx('wings',M.A2v+.12,-8); fx('wings',M.A2v+.4,-11,.5); fx('gong_0',M.A2v+.08,-14); fx('stampbig',w('a2','nineteen')+.42,-9); P(GA[:int(1.2*SR)],M.A2v+.25,-13); fx('water',M.A2v+.1,-22)
@@ -86,7 +86,7 @@ t=w('f2','blinked')+.02; P(shift(R('swish_2'),1.4),t-.02,-6); fx('blip2',t,-7); 
 # ---- old fare
 VI=R('e_victory'); fx('paper_2',M.F3-.28,-6); fx('whoosh_1',M.F3-.28,-8); fx('el_snap',M.F3+.02,-3); fx('impact_0',M.F3,-6); P(BE,M.F3+.04,-4,.2); P(R('e_cheer'),M.F3+.02,-9); P(fade(VI[int(1.4*SR):int(1.4*SR)+int((M.G2-M.F3)*SR)],.2,.5),M.F3+.05,-8)
 for t in (M.F3+.05,M.F3+2.05,M.F3+4.05): P(fade(R('dhol')[:int(1.95*SR)],.003,.06),t,-11)
-fx('e_punch',w('f3','old')-.06,-4); fx('cheer_0',w('f3','old'),-11); fx('swish_6',M.F3c-.05,-9); P(cut_('e_coin',.08,1.0,1.3,.2),M.F3c+.12,0); fx('shimmer_0',M.F3c+.12,-12)
+fx('e_punch',w('f3','old')-.06,-10); fx('cheer_0',w('f3','old')+.3,-13); fx('swish_6',M.F3c-.05,-9); P(cut_('e_coin',.08,1.0,1.3,.2),M.F3c+.12,0); fx('shimmer_0',M.F3c+.12,-12)
 fx('swell',M.G1-.6,-14); fx('conch',M.G1-.05,-11); P(BE,M.G1+.2,-9,-.5); P(BE,M.G1+.55,-10,.5); fx('e_punch',w('g1','one')-.04,-6)
 fx('whoosh_3',M.G1b-.12,-6); fx('coinspin',M.G1b+.05,-5); fx('shimmer_0',M.G1b+.1,-10); fx('chimel',M.G1b+.25,-13); fx('e_punch',w('g1','one',1)-.04,-6); fx('whooshl',M.G1c-.3,-7); P(GA[:int(1.2*SR)],M.G1c-.05,-10)
 fx('e_punch',w('g1','they')-.04,-5); fx('impact_0',w('g1','won')-.02,-3); fx('subdrop',w('g1','won')-.02,-5); P(R('e_cheer'),w('g1','won'),-7)
