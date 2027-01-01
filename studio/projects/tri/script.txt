@@ -1,0 +1,15 @@
+# THREE WHEELS. Columns: id, gap after, who, then the line. A single bar inside a line is a breath.
+a1 | .16 | nar || Freeze! | He's doing twenty nine. | And his wheels just left the road.
+a2 | .34 | nar || One more wheel would fix this. | So why has nobody ever added one?
+a3 | 1.05 | drv || Somebody did.
+b1 | .30 | nar || But first, sit. | Four legs. Indian footpath. | Now try three.
+b2 | .26 | nar || Three legs can't wobble. | They always find the ground. | Any ground.
+c1 | .30 | nar || Now turn around in this gali. | A car goes forward, back, forward, back. | He just... goes.
+d1 | .40 | nar || And a wheel you don't have, | never gets a puncture.
+e1 | .30 | nar || So when somebody finally built an auto with four, | it took years just to be allowed on the road.
+e2 | .30 | nar || And India bought... | three thousand, two hundred and seventy five.
+e3 | .40 | nar || This one sells that many, | every three days.
+f1 | .20 | nar || Which leaves one small problem.
+f2 | 2.06 | drv || Hold tight!
+f3 | .24 | pax || Bhaiya... please. Slow down.
+f4 | .10 | drv || Okay!

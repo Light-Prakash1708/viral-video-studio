@@ -60,7 +60,7 @@ def finish(voice,B_=.92,F_=.95):
         for q in X_['J']['lines']: x=voice(q,rd(f"{P}/vo/{q['id']}.wav")); r=np.sqrt((x[np.abs(x)>.01]**2).mean()); put(V,x*(.105/r),q['start'])
     m=np.abs(V).max(1); k=int(.02*S); env=np.sqrt(np.convolve(m**2,np.ones(k)/k,'same'))[::480]; g=np.ones(len(env)); y=0.
     for i,v in enumerate(env): z=min(1,v/.03); y=y+(z-y)*(.4 if z>y else .03); g[i]=y
-    g=np.interp(np.arange(len(m)),np.arange(len(g))*480,g)[:,None]; bed=B*B_*(1-.64*g)+F*F_*(1-.5*g); 
+    g=np.interp(np.arange(len(m)),np.arange(len(g))*480,g)[:,None]; bed=B*B_*(1-.64*g)+F*F_*(1-X_.get('fd',.5)*g); 
     if X_.get('carve'):                      # the bed makes room for the consonants while somebody speaks
         Q=np.fft.rfft(bed,axis=0); fq=np.fft.rfftfreq(len(bed),1/S)[:,None]; bw=np.clip((fq-600)/500,0,1)*np.clip((5200-fq)/1400,0,1); bed=bed-np.fft.irfft(Q*bw,len(bed),axis=0)*g*X_['carve']
     X=(V*1.3+bed)[:int(END*S)]; X/=max(1e-6,np.abs(X).max()); X=np.tanh(X*1.05)/np.tanh(1.05)*.98; k=int(X_.get('tail',.8)*S); X[-k:]*=np.linspace(1,0,k)[:,None]

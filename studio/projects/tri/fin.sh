@@ -1,0 +1,4 @@
+# fin.sh : encode raw.mp4 with the mix for YouTube, then review it
+cd ~/growkaz-stickman-studio; D=/home/user/viral-video-studio/deliverables/auto-three-wheels-short; O=$D/Why_Auto_Has_3_Wheels_Short_1080x1920.mp4; rm -f ~/media/tri/rv.log
+ffmpeg -v error -y -i ~/media/tri/raw.mp4 -i projects/tri/build/mix.wav -map 0:v -map 1:a -c:v libx264 -profile:v high -level 4.2 -b:v 13500k -maxrate 26000k -bufsize 44000k -g 96 -bf 3 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -tag:v avc1 -aq-mode 3 -preset medium -r 48 -c:a aac -aac_coder fast -b:a 256k -ar 48000 -movflags +faststart -map_metadata -1 -shortest ~/media/tri/final.mp4 && mv ~/media/tri/final.mp4 $O; echo encoded
+rm -rf /root/media/tri/rv; bash tools/review.sh $O /root/media/tri/rv projects/tri/build/lines.json > ~/media/tri/rv.log 2>&1; cat /root/media/tri/rv/review.txt; echo done >> ~/media/tri/rv.log
