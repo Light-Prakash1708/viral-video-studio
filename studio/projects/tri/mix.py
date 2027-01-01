@@ -145,11 +145,12 @@ fx('whooshs',M.F4-.1,-7); ping(M.OK+.06,2637,-8,.2,1.); ping(M.OK+.10,3520,-11,.
 t_=np.arange(X_['N'])/SR; hole=lambda a,b,d:1-d*np.clip((t_-a)/.02,0,1)*np.clip((b-t_)/.004,0,1); hh=np.ones(X_['N'])
 for a,b,d in ((M.SD-.20,M.SD-.03,.75),(M.ST3-.07,M.ST3-.006,.9),(M.RV-.09,M.RV-.006,.9),(M.UF-.11,M.UF-.006,.95),(M.PO-.05,M.PO-.004,.8),(M.OK-.10,M.OK-.03,.6),(LAND-.05,LAND-.004,.8)): hh*=hole(a,b,d)
 dip=lambda a,b,g:1-(1-g)*np.clip((t_-a)/.06,0,1)*np.clip((b-t_)/.10,0,1)
-X_['F']*=(hh*dip(M.E3+.05,M.D3+.36,.52)*dip(s('f4')-.06,s('f4')+.42,.6)*dip(s('d1'),M.PO-.03,.72)*dip(s('e1'),M.RV-.05,.75))[:,None]; X_['B']*=(hh*dip(M.E3+.05,M.D3+.36,.80))[:,None]
+FR=s('a1')+.04
+X_['F']*=(hh*dip(FR,FR+.62,.20)*dip(M.E3+.05,M.D3+.36,.52)*dip(s('f4')-.06,s('f4')+.42,.6)*dip(s('d1'),M.PO-.03,.72)*dip(s('e1'),M.RV-.05,.75))[:,None]; X_['B']*=(hh*dip(FR,FR+.62,.25)*dip(M.E3+.05,M.D3+.36,.80))[:,None]
 def voice(q,x):
     x=hp(x,75); x=x+lp(x,170)*(.14 if q['who']=='nar' else .30)+(hp(x,1900)-hp(x,4600))*.32+hp(x,5200)*.16; mx=np.abs(x).max(); x=np.tanh(x/mx*1.5)*mx/1.5*1.1; i=q['id']
     if i=='a1':                                          # the word that stops the world rings on by itself
-        k=int((w('a1',"he's")-.10-q['start'])*SR); y=np.zeros(k); y[:k]=x[:k]; wet=conv(y,2.4,.55,5200); z=x.copy(); n=min(len(z),len(wet)); z[:n]+=(wet[:n]-np.pad(y,(0,max(0,n-k)))[:n])*.9; return conv(z,.7,.05,4200)
+        k=int((w('a1',"he's")-.10-q['start'])*SR); y=np.zeros(k); y[:k]=x[:k]; wet=conv(y,2.4,.42,5200); z=x.copy(); z[:k]*=1.45; n=min(len(z),len(wet)); z[:n]+=(wet[:n]-np.pad(y,(0,max(0,n-k)))[:n])*.8*np.clip((np.arange(n)/SR-.22)/.25,0,1); return conv(z,.7,.05,4200)
     if i in ('a2','f1'): return conv(x,.8,.07,4200)
     if i=='a3': return x+lp(x,240)*.25+.10*np.pad(x,(int(.11*SR),0))[:len(x)]
     if i=='f2': return np.tanh(x*1.0)+.22*np.pad(x,(int(.13*SR),0))[:len(x)]+.10*np.pad(x,(int(.26*SR),0))[:len(x)]
