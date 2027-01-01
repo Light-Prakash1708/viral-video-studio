@@ -198,11 +198,6 @@
   "words": "only 3,275 Qutes"
  },
  {
-  "text": "4 wheels: 6 years",
-  "by": "Autocar Pro, Ajit Dalvi, 26 April 2025",
-  "words": "since FY2019, to March 2025"
- },
- {
   "text": "3 days",
   "by": "CMV360 on FADA figures for FY2025",
   "words": "437,637 a year is 3,597 in three days"
@@ -218,5 +213,15 @@
   "by": "SAE International, Rollover Propensity of Three-Wheel Scooter Taxis, 2004-01-1622",
   "url": "https://saemobilus.sae.org/content/2004-01-1622/",
   "words": "a separate simulation of a three-wheel scooter taxi through the same swerve tests (J-turn, road edge recovery); the abstract confirms the method, not the 29 km/h figure, which comes from the IIT Delhi paper alone"
+ },
+ {
+  "text": "6 years",
+  "by": "Autocar Pro, Ajit Dalvi, 26 April 2025",
+  "words": "since FY2019, to March 2025"
+ },
+ {
+  "text": "3,597",
+  "by": "CMV360 on FADA figures for FY2025",
+  "words": "437,637 in a year, divided by 365, times 3"
  }
 ]

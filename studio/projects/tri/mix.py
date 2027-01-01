@@ -120,7 +120,7 @@ fx('snore',M.N32+1.15,-5,.4); fx('kaching' if 'kaching' in SF else 'e_register',
 # ---- downstairs: a shutter, a flood, three sunsets
 fx('whooshs',M.E3-.14,-3); SHT=nrm(np.concatenate([shift(nrm(MADE['flap'],.8),.8+.05*i)[:int(.022*SR)] for i in range(22)]),.8); P(SHT,M.E3+.08,2); fx('metal_1',M.E3+.06,-4); thud(M.E3+.56,-3); P(SWM,M.E3b-3.3,-1); bed('putt',M.E3+.2,M.F1,-6); bed('putt_idle',M.E3+.2,M.F1,-8); V('ahh',M.E3+.36,-7,.3,1.15); fx('boing_0',M.E3+.38,-14,.3)
 for i in range(16): t=M.E3+.22+i*.20; P(nrm(R('autopass'),.8)[:int(.9*SR)],t,-13,(-1)**i*.6); fx(('horn_short','e_horn','e_horn2','peeppeep')[i%4],t+.06,-13-(i%3)*2,(-1)**i*(.3+.04*i))
-DL=(M.D3+.62-M.E3b)/3; D=[M.E3b-.10+DL*i for i in range(4)]
+DL=(M.DE-M.DS)/3; D=[M.DS+DL*i for i in range(4)]
 for i in range(3): fx('dhol',D[i],0); thud(D[i],-1+i); hitn(D[i],0+i); fx('whooshl',D[i]+.05,-7); P(nrm(R('bell_0'),.6),D[i]+.02,-12); [fx('patter',D[i]+DL*.35+j*.05,-15,(-1)**j*.5) for j in range(3)]
 thud(D[3],3); hitn(D[3],3); fx('cheer_0',D[3],-4); fx('kaching' if 'kaching' in SF else 'e_register',D[3],-3); fx('dhol',D[3],0)
 for i in range(40): u=i/39; ping(D[0]+(D[3]-D[0])*u,500+1100*u,-27)
@@ -137,6 +137,7 @@ for i in range(4): fx('tk',M.F2c+.30+i*.13,-12); P(shift(nrm(R('patter'),.5),.7)
 # ---- please
 fx('whooshs',M.F3-.14,-6); amb('e_street',M.F3,END,-20); bed('putt_idle',M.F3,END,-15); fx('slab',M.F3+.02,-13); fx('tinnitus',M.F3,-25)
 for i in range(30): fx('tk',M.F3+.1+i*.075,-25,(-1)**i*.2)
+fx('slidewhist',w('f3','slow')-.05,-21); fx('slab',e('f3')+.02,-7); fx('boing_0',e('f3')+.03,-16)
 V('chuckle',M.F4-.52,-7,-.4) if 'v_chuckle' in SF else None
 # ---- okay!
 fx('whooshs',M.F4-.1,-7); ping(M.OK+.06,2637,-8,.2,1.); ping(M.OK+.10,3520,-11,.3,1.); fx('e_shing',M.OK+.04,-8); hitn(M.OK,-3); hitn(RV0,2); thud(RV0,-1); P(nrm(R('putt_go'),.95),RV0-.05,1); fx('el_rush',RV0-.1,-3); P(SK[int(.2*SR):],RV0+.04,0); V('scream',RV0+.08,2,.25); fx('horn_short',RV0+.2,-7,-.4)

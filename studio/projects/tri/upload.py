@@ -33,7 +33,7 @@ THE NUMBERS
 3 legs: three points always share one flat plane, so three legs cannot rock. They can still tip over, and that is the trade-off.
 2012 and 2019: the four-wheeler was unveiled on 3 January 2012 and launched in India on 18 April 2019, after court cases and a new vehicle category.
 3,275: sold in India from 2019 to March 2025. Another 33,815 were exported, so abroad it did much better.
-Every 3 days: the market leader registered 437,637 three-wheelers in India in the year to March 2025, about 1,200 a day, or roughly 3,600 in three days. In the parking scene every vehicle sold is drawn once: 3,275 on the left and 3,840 on the right.
+Every 3 days: the market leader registered 437,637 three-wheelers in India in the year to March 2025, about 1,200 a day, or roughly 3,600 in three days. (437,637 / 365 x 3 = 3,597, the number on the counter.) They come in many colours and bodies; the ones on screen are a mix of Indian city liveries without maker names.
 The turning scene is a cartoon: how many moves a car needs depends on the car and the lane.
 
 The driver, the passenger and the cow are cartoon characters. No autos or cows were harmed. The cow did eat the roti.
