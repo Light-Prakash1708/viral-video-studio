@@ -1,5 +1,5 @@
 # voice.sh : tighten -> level -> word times -> config
-cd ~/growkaz-stickman-studio; P=projects/tri; Y=~/voicekit/.venv/bin/python; $Y tools/tighten.py $P $P/tighten.json vo_long | tr '\n' ';' ; rm -f /root/growkaz-stickman-studio/projects/tri/vo_raw/*; cp $P/vo_t/* $P/vo_raw/; $Y tools/vo_even.py $P; cp $P/vo_raw/*.json $P/vo/; for k in 0 1; do $Y tools/align3d.py tri $k 2 & done; wait; $Y tools/lines3d.py tri --head=0.95 --tail=0.10 | tail -1
+cd ~/growkaz-stickman-studio; P=projects/tri; Y=~/voicekit/.venv/bin/python; $Y tools/tighten.py $P $P/tighten.json vo_long | tr '\n' ';' ; rm -f /root/growkaz-stickman-studio/projects/tri/vo_raw/*; cp $P/vo_t/* $P/vo_raw/; $Y tools/vo_even.py $P; $Y $P/ride.py; cp $P/vo_raw/*.json $P/vo/; for k in 0 1; do $Y tools/align3d.py tri $k 2 & done; wait; $Y tools/lines3d.py tri --head=0.95 --tail=0.10 | tail -1
 ~/qtts/v/bin/python tools/force3d.py tri 2>/dev/null
 python3 - <<'P'
 import json; p='projects/tri/config.json'; c=json.load(open(p)); c['aspect']='9:16'; c['fps']=48; json.dump(c,open(p,'w'),indent=1)

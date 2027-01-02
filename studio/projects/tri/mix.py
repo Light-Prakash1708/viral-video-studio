@@ -57,19 +57,22 @@ for i in range(6): ping(M.N29+i*.045,620+i*90,-17)
 fx('el_tick',M.N29,-6); hitn(M.N29,-9); fx('whoosh_2',M.FZ+.9,-15,.5); P(far(nrm(R('moo'),.8),1100,2.4,.6),M.FZ+1.75,-9,.6); fx('whooshl',M.A1b+.05,-7); fx('creakw',M.A1b+.55,-8); fx('tickf',M.A1b+.3,-15); fx('shimmer_0',M.A1b+.42,-13); hitn(w('a1','left')-.03,-6); fx('whoosh_3',M.A2-.25,-8)
 # ---- a fourth wheel drops in, bounces, fits. nobody wants it
 def tyre(t,g=0.,k=1.,pan=0.): P(shift(nrm(R('slab') if 'slab' in SF else MADE['slab'],.9),1.5*k),t,g-3,pan); P(shift(nrm(R('boing_0'),.7),1.7*k),t,g-15,pan); P(shift(nrm(R('hit_0'),.8),.9*k),t,g-7,pan)
-fx('whooshs',M.HW-.40,-5); tyre(M.HW,4); hitn(M.HW,-2); fx('metal_0',M.HW+.01,-8); tyre(M.HW+.30,-3,1.1); tyre(M.HW+.60,-8,1.2); fx('tk',M.HW+.72,-6); fx('e_shing',M.HW+.66,-15)
+fx('whooshs',M.HW-.40,-5); tyre(M.HW,4); hitn(M.HW,-2); fx('metal_0',M.HW+.01,-8); tyre(M.HW+.17,-7,1.15)
+# the auto comes down on it, the axle locks, the nuts go on: four wheels
+fx('creakw',M.LV-.04,-4); fx('zipup',M.LV,-8); fx('whooshs',M.FX-.22,-7); thud(M.FX,4); hitn(M.FX,2); fx('metal_0',M.FX+.01,-3); fx('metal_1',M.FX+.07,-7,.4); fx('boing_0',M.FX+.05,-15); fx('e_shing',M.FX+.34,-8); fx('sparkle_0',M.FX+.38,-12)
+for i in range(8): fx('tk',M.FX+.11+i*.032,-7,-.5); fx('tk',M.FX+.15+i*.032,-9,.5)
 for i,f in enumerate((523,659,784,1047)): ping(w('a2','fix')-.02+i*.055,f,-13,(-1)**i*.4,.7)
-fx('pop',M.NB,-3); fx('uhoh',M.NB+.10,-9); tyre(M.NB+.58,-5,1.1,-.5); tyre(M.NB+1.1,-9,1.2,-.8); hitn(M.NB,-6); fx('rise',M.A3-1.3,-14); fx('e_scratch',M.A3-.20,-2)
+fx('pop',M.NB,-3); fx('uhoh',M.NB+.10,-9); fx('metal_1',M.NB+.02,-5,-.4); fx('creakw',M.NB+.14,-3); fx('slidewhist',M.NB+.16,-17); tyre(M.NB+.58,-5,1.1,-.5); tyre(M.NB+1.1,-9,1.2,-.8); hitn(M.NB,-6); fx('rise',M.A3-1.3,-14); fx('e_scratch',M.A3-.20,-2)
 # ---- he is not frozen
-fx('low',M.A3,-9); fx('tk',M.A3+.10,-3); fx('tk',M.A3+.17,-8); P(shift(nrm(R('creakw'),.6),1.3)[:int(.3*SR)],M.A3+.20,-9); fx('boing_0',M.A3+.36,-19); hitn(M.SD,-3); fx('dhol',M.SD,-8); fx('e_shing',M.SIP-.1,-15); fx('glass_0',M.SIP+.10,-13); fx('slurp',M.SIP+.16,1); V('aah',M.SIP+.58,-4)
+fx('low',M.A3,-9); fx('tk',M.A3+.10,-3); fx('tk',M.A3+.17,-8); P(shift(nrm(R('creakw'),.6),1.3)[:int(.3*SR)],M.A3+.20,-9); fx('boing_0',M.A3+.36,-19); hitn(M.SD,-3); fx('dhol',M.SD,-8); fx('swish_3',M.RE+.02,-9); fx('glass_0',M.GR-.01,-4); fx('tk',M.GR,-5); fx('pop',M.GR,-11); fx('whoosh_1',M.SC,-9); fx('splash_1',M.SC+.14,-9); P(shift(nrm(R('gulp'),.8),1.35),M.SC+.20,-8); P(shift(nrm(R('gulp'),.8),1.15),M.SE-.10,-6); fx('glass_0',M.SE+.02,-13); fx('swish_4',M.SE+.06,-10); fx('slurp',M.SIP,2); V('aah',M.SPE+.06,-2); fx('sparkle_0',M.SPE+.16,-15)
 fx('gulp',M.B1-.30,-4); fx('splash_0',M.B1-.22,0); fx('water_0' if 'water_0' in SF else 'splash_1',M.B1-.05,-9); fx('whooshs',M.B1-.2,-3); fx('impact_0',M.B1,-4); fx('dhol',M.B1,-5)
 # ---- four legs, three legs
-amb('e_street',M.B1,M.E1,-20); fx('slidewhist',M.SIT-.42,-11); fx('wood_0',M.SIT,0); fx('slab',M.SIT,-6); fx('boing_0',M.SIT+.02,-12); fx('whoosh_1',M.B1b+.02,-7)
+amb('e_street',M.B1,M.E1,-20); fx('slidewhist',M.SIT-.42,-11); fx('wood_0',M.SIT,0); fx('slab',M.SIT,-6); fx('boing_0',M.SIT+.02,-12); fx('whoosh_1',M.B1b+.02,-7); fx('slurp',M.SIT+.50,-5)
 for i in range(4): fx('tk',M.B1b+.12+i*.075,-7,(-.5,.5,-.3,.3)[i]); fx('knock',M.B1b+.12+i*.075,-9)
-P(WOB,M.WB-.40,4); fx('creakw',M.WB-.3,-4); V('woah',M.WB-.05,1); fx('splash_0',M.WB-.06,-7,.3); fx('glass_0',M.WB+.1,-13); fx('boing_0',M.WB+.35,-13)
+P(WOB,M.WB-.40,4); fx('creakw',M.WB-.3,-4); V('woah',M.WB-.05,1); fx('splash_0',M.WB-.02,-3,.3); fx('splash_1',M.WB+.30,-8,.4); fx('splash_1',M.WB+.48,-12,-.2); fx('glass_0',M.WB+.1,-13); fx('boing_0',M.WB+.35,-13)
 fx('whooshs',M.B1c-.02,-3); fx('hit_0',M.B1c+.06,0); P(WB2[:int(.8*SR)],M.B1c+.12,-2,-.7); fx('wood_0',M.B1c+.42,-6,-.8); fx('slidewhist',M.ST3-.36,-12); fx('swish_4',M.ST3-.16,-5)
 fx('wood_0',M.ST3,3); thud(M.ST3,2); hitn(M.ST3,2); fx('dhol',M.ST3,-2); V('relief',M.ST3+.24,-2); fx('sparkle_0',M.ST3+.1,-11)
-fx('whoosh_2',M.B2,-9)
+fx('whoosh_2',M.B2,-9); fx('slurp',M.B2+.08,-6)
 for i,f in enumerate((587,740,880)): ping(M.B2+.28+i*.10,f,-9,(-.6,.6,0)[i],.8); fx('tk',M.B2+.28+i*.10,-7)
 fx('e_shing',M.B2+.60,-9); hitn(M.CW,-4); P(ring(1180,1.2,.3),M.CW,-11); fx('el_rush',M.B2b-.24,-6); fx('whooshs',M.B2b-.16,-4)
 # ---- any ground
@@ -143,14 +146,14 @@ V('chuckle',M.F4-.52,-7,-.4) if 'v_chuckle' in SF else None
 fx('whooshs',M.F4-.1,-7); ping(M.OK+.06,2637,-8,.2,1.); ping(M.OK+.10,3520,-11,.3,1.); fx('e_shing',M.OK+.04,-8); hitn(M.OK,-3); hitn(RV0,2); thud(RV0,-1); P(nrm(R('putt_go'),.95),RV0-.05,1); fx('el_rush',RV0-.1,-3); P(SK[int(.2*SR):],RV0+.04,0); V('scream',RV0+.08,2,.25); fx('horn_short',RV0+.2,-7,-.4)
 # ---- small silences before the hits
 t_=np.arange(X_['N'])/SR; hole=lambda a,b,d:1-d*np.clip((t_-a)/.02,0,1)*np.clip((b-t_)/.004,0,1); hh=np.ones(X_['N'])
-for a,b,d in ((M.SD-.20,M.SD-.03,.75),(M.ST3-.07,M.ST3-.006,.9),(M.RV-.09,M.RV-.006,.9),(M.UF-.11,M.UF-.006,.95),(M.PO-.05,M.PO-.004,.8),(M.OK-.10,M.OK-.03,.6),(LAND-.05,LAND-.004,.8)): hh*=hole(a,b,d)
+for a,b,d in ((M.SD-.20,M.SD-.03,.75),(M.FX-.05,M.FX-.004,.85),(M.ST3-.07,M.ST3-.006,.9),(M.RV-.09,M.RV-.006,.9),(M.UF-.11,M.UF-.006,.95),(M.PO-.05,M.PO-.004,.8),(M.OK-.10,M.OK-.03,.6),(LAND-.05,LAND-.004,.8)): hh*=hole(a,b,d)
 dip=lambda a,b,g:1-(1-g)*np.clip((t_-a)/.06,0,1)*np.clip((b-t_)/.10,0,1)
 FR=s('a1')+.04
-X_['F']*=(hh*dip(FR,FR+.62,.20)*dip(M.E3+.05,M.D3+.36,.52)*dip(s('f4')-.06,s('f4')+.42,.6)*dip(s('d1'),M.PO-.03,.72)*dip(s('e1'),M.RV-.05,.75))[:,None]; X_['B']*=(hh*dip(FR,FR+.62,.25)*dip(M.E3+.05,M.D3+.36,.80))[:,None]
+X_['F']*=(hh*dip(FR,FR+.62,.20)*dip(M.E3+.05,M.D3+.36,.43)*dip(s('f4')-.06,s('f4')+.42,.6)*dip(s('d1'),M.PO-.03,.62)*dip(s('e1'),M.RV-.05,.64))[:,None]; X_['B']*=(hh*dip(FR,FR+.62,.25)*dip(M.E3+.05,M.D3+.36,.68))[:,None]
 def voice(q,x):
     x=hp(x,75); x=x+lp(x,170)*(.14 if q['who']=='nar' else .30)+(hp(x,1900)-hp(x,4600))*.32+hp(x,5200)*.16; mx=np.abs(x).max(); x=np.tanh(x/mx*1.5)*mx/1.5*1.1; i=q['id']
     if i=='a1':                                          # the word that stops the world rings on by itself
-        k=int((w('a1',"he's")-.10-q['start'])*SR); y=np.zeros(k); y[:k]=x[:k]; wet=conv(y,2.4,.42,5200); z=x.copy(); z[:k]*=1.45; n=min(len(z),len(wet)); z[:n]+=(wet[:n]-np.pad(y,(0,max(0,n-k)))[:n])*.8*np.clip((np.arange(n)/SR-.22)/.25,0,1); return conv(z,.7,.05,4200)
+        k=int((w('a1',"he's")-.10-q['start'])*SR); y=np.zeros(k); y[:k]=x[:k]; wet=conv(y,2.4,.42,5200); z=x.copy(); z[:k]*=1.12; n=min(len(z),len(wet)); z[:n]+=(wet[:n]-np.pad(y,(0,max(0,n-k)))[:n])*.8*np.clip((np.arange(n)/SR-.22)/.25,0,1); return conv(z,.7,.05,4200)
     if i in ('a2','f1'): return conv(x,.8,.07,4200)
     if i=='a3': return x+lp(x,240)*.25+.10*np.pad(x,(int(.11*SR),0))[:len(x)]
     if i=='f2': return np.tanh(x*1.0)+.22*np.pad(x,(int(.13*SR),0))[:len(x)]+.10*np.pad(x,(int(.26*SR),0))[:len(x)]
@@ -163,3 +166,7 @@ finish(voice,.35,.33)
 
 for q in X_['J']['lines']: # how far each line stands above everything else
     a,b=int(q['start']*SR),int(q['end']*SR); v=X_['V'][a:b]*1.3; d=X_['B'][a:b]*.35*.45+X_['F'][a:b]*.33*.36; on=np.abs(v).max(1)>.02; print(q['id'],'%.1f'%(20*np.log10(np.sqrt((v[on]**2).mean())/np.sqrt((d[on]**2).mean()))),end='  ')
+
+print()
+for q in X_['J']['lines'][:4]: # the voice alone, word by word: nothing may fall away after the first shout
+    print(q['id'],' '.join('%s:%d'%(w_[0],20*np.log10(np.sqrt((X_['V'][int(w_[1]*SR):int(max(w_[2],w_[1]+.08)*SR)]**2).mean())+1e-6)) for w_ in q['words']))

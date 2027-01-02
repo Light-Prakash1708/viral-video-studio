@@ -1,0 +1,22 @@
+// An auto that can become a four-wheeler and back. A = quad({...}): A.userData.four(k, o): k 0 = three wheels, 1 = four
+// The nose grows wider, the front wheel steps aside, a second one docks, an axle with springs holds both
+import * as G from '/engine/lens/gl.js'; import * as R from '/engine/auto/rick.js'; const { THREE, clamp, lerp } = G, { Kit, rod, cyl, box, sheet, arch } = R, { sin, cos, PI, max, min, abs } = Math, sm = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+export const FX = .575, FZ = .96;                                   // where the two front wheels stand
+const ST = '#8d959c', DK = '#2a2e33'; let GU = null, AX = null, FK = null;
+// a corner of the nose: pushed out from a round front to a square one, lamps and slots go with it
+const P0 = 2.25, P1 = 5.2, grow = (x, y, z) => { if (z < .56 || y > 1.12) return null; const fy = clamp((1.12 - y) / .16), hw = .60, zf = .55, nx = abs(x) / hw, nz = (z - .56) / zf, m = Math.hypot(nx, nz); if (m < 1e-4) return null; const c = nx / m, s = nz / m, r0 = (c ** P0 + s ** P0) ** (-1 / P0), r1 = (c ** P1 + s ** P1) ** (-1 / P1), k = 1 + (r1 / r0 - 1) * fy, lo = clamp((.50 - y) / .22) * .42 * fy; return [x * k * (1 + lo * clamp(nx * 2)), y, .56 + (z - .56) * k]; };
+export const quad = (o = {}) => { const A = R.auto({ ...o, nf: 1 }), U = A.userData, B = U.body, skin = U.skin, g0 = skin.userData.b.geometry, g = g0.clone(), pos = g.attributes.position, n = pos.count, ix = [], d = []; skin.userData.b.geometry = g; skin.userData.h.geometry = g; const base = g0.attributes.position.array; for (let i = 0; i < n; i++) { const q = grow(base[i * 3], base[i * 3 + 1], base[i * 3 + 2]); if (q && (abs(q[0] - base[i * 3]) > 1e-4 || abs(q[2] - base[i * 3 + 2]) > 1e-4)) { ix.push(i); d.push(q[0] - base[i * 3], q[2] - base[i * 3 + 2]); } }
+  const col = o.a || '#0f9a58';
+  const guard = (w, r) => { const k = new Kit(); k.add(sheet(arch(0, 0, 0, r, w), -1, 1, 38, 186, 8, 18, .014), col, { gl: .9 }); k.add(box(.17, .13, .012), '#1a1a1c', { at: [0, -.02, -r + .01], gl: .1 }); return k; };
+  FK ??= (() => { const k = guard(.115, .285); k.add(rod([0, .02, -.02], [0, .18, -.07], .03), '#1b1c20'); for (const q of [-1, 1]) k.add(rod([q * .075, 0, 0], [q * .075, .18, -.06], .014), '#4a4f55', { gl: .6 }); return k; })();
+  GU ??= guard(.105, .30);
+  AX ??= (() => { const k = new Kit(); k.add(rod([-.5, 0, 0], [.5, 0, 0], .034, 12), ST, { gl: .9 }); k.add(rod([-.5, .05, -.10], [.5, .05, -.10], .020, 10), ST, { gl: .9 }); k.add(box(.22, .13, .18), DK, { at: [0, .02, -.03], gl: .4 }); return k; })();
+  const SP = new Kit(); SP.add(rod([0, -.02, 0], [0, .26, 0], .018, 10), '#cfd5da', { gl: 1 }); for (let i = 0; i < 6; i++) SP.add(new THREE.TorusGeometry(.042, .0095, 8, 20), '#e8452c', { r: [PI / 2 + .12, 0, 0], at: [0, .02 + i * .036, 0], gl: .7, ink: .7 });
+  const fk = FK.mesh({ dirt: 0 }), ax = AX.mesh({ dirt: 0 }), gu = [0, 1].map(() => GU.mesh({ dirt: 0 })), sp = [0, 1].map(() => SP.mesh({ dirt: 0 })), w2 = new THREE.Group(), w2m = R.wheelKit ? (WK ??= R.wheelKit()).mesh({ dirt: 0 }) : null; w2.add(w2m); B.add(fk, ax, w2, ...gu, ...sp); const W0 = U.wheels[0][0]; let K0 = -1, rl = 0;
+  const roll0 = U.roll; U.roll = q => { roll0(q); rl = q / .226; w2m.rotation.x = rl; };
+  // k: how far it is a four-wheeler. o.w2 false = the second wheel is somewhere else; o.guard: the mudguards pop on
+  U.four = (k, o2 = {}) => { const s = sm(k), x = FX * s, z = lerp(1.14, FZ, s), gk = o2.guard ?? sm((k - .45) / .55); if (abs(s - K0) > 1e-4) { K0 = s; const p = pos.array; for (let j = 0; j < ix.length; j++) { const i = ix[j] * 3; p[i] = base[i] + d[j * 2] * s; p[i + 2] = base[i + 2] + d[j * 2 + 1] * s; } pos.needsUpdate = true; }
+    W0.position.set(x, .22, z); w2.position.set(-FX, .22, FZ); w2.visible = o2.w2 ?? k > .98; const f = 1 - sm(k * 2.2); fk.visible = f > .02; fk.position.set(x, .22, z); fk.scale.setScalar(max(.01, f)); ax.visible = s > .03; ax.position.set(0, .22, FZ); ax.scale.set(max(.01, s * 1.02), 1, 1);
+    for (const i of [0, 1]) { const q = i ? 1 : -1, kk = gk * (1 + .22 * sin(gk * PI)); gu[i].visible = gk > .02; gu[i].position.set(q * FX, .22 + .10 * (1 - gk), FZ); gu[i].scale.setScalar(max(.01, kk)); sp[i].visible = s > .5; sp[i].position.set(q * FX * .74, .27, FZ - .02); sp[i].rotation.z = q * .30; sp[i].scale.setScalar(clamp((s - .5) * 2)); } };
+  U.steer4 = a => { W0.rotation.y = a; w2.rotation.y = a; }; U.w2 = w2; U.four(0); return A; };
+let WK = null;

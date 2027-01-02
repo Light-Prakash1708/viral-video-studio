@@ -7,7 +7,7 @@ def trim(y,th=.012,a=.03,b=.10):
 def lv(x,db=-19): h=S//50; e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)); return x*10**((db-20*np.log10(np.percentile(e,82)+1e-6))/20)
 def wr(f,y): w=wave.open(f,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(S); w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes()); w.close()
 T={l.split('|')[0].strip():l.split('||')[1].strip() for l in open(H+'script.txt') if '||' in l and l[0]!='#'}
-R=dict(a1=('N1',0,6.6,-18),a2=('N1',7.0,13.3,-18),b1=('N1',13.5,20.9,-18),b2=('N1',21.2,26.3,-18),c1=('N1',26.4,34.4,-18),d1=('N1',34.6,38.5,-18),e1=('N1',38.8,45.7,-18),e2=('N1',46.0,50.6,-18),e3=('N1',50.9,55.2,-18),f1=('N1',55.35,58.35,-18),a3=('D1',0,1.75,-18),f2=('D1',5.0,6.1,-17),f4=('D1',6.3,7.45,-17),f3=('P1',5.45,8.4,-18))
+R=dict(a1=('N2b',0,6.35,-18),a2=('N2b',6.5,11.95,-18),b1=('N1',13.5,20.9,-18),b2=('N1',21.2,26.3,-18),c1=('N1',26.4,34.4,-18),d1=('N1',34.6,38.5,-18),e1=('N1',38.8,45.7,-18),e2=('N1',46.0,50.6,-18),e3=('N1',50.9,55.2,-18),f1=('N1',55.35,58.35,-18),a3=('D1',0,1.75,-18),f2=('D1',5.0,6.1,-17),f4=('D1',6.3,7.45,-17),f3=('P1',5.45,8.4,-18))
 A={}
 for k,(t,a,b,db) in R.items():
     A.setdefault(t,rd(H+f'el/{t}.mp3')); y=trim(A[t][int(a*S):int(b*S)]); y=lv(y,db); p=np.abs(y).max(); y=y*min(1,.89/p); wr(H+f'vo_long/{k}.wav',y); json.dump(dict(text=T[k],src='el',h='el'+hashlib.md5(y.tobytes()).hexdigest()[:10]),open(H+f'vo_long/{k}.wav.json','w')); print(k,'%.2f'%(len(y)/S),end=' | ')
