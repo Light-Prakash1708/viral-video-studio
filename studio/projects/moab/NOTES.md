@@ -12,3 +12,5 @@ Claims in the article, each needs a second source before use (the article is cop
 - Farsi: IRGC base, radar, small boats in the 1980s; 2016 US sailors seized near it; Kharg, 150 km north, over 90 % of Iran's oil exports before the war that began in February
 - heaviest used over Iran until now: GBU-57, June 2025
 Keep: people killed are not a joke; each side's claims labelled; dated; no operational detail beyond public facts.
+Sent 2 Jan 2027 (v1): 59.5 s, 103 MB, -13.8 LUFS, peak -3.3 dB (AAC made with the twoloop coder after a limiter; the fast coder overshot to +0.4), 0 render or decode errors, at most 5 opposing brightness changes in a second (limit 6), 156 of 163 words heard (misses are numbers written as digits). Location confirmed by the US defence secretary on 2 Jan (CNN, NBC), so the article's "not confirmed" is out of date. No casualty figure for the island found that day.
+Lesson: a sky dome larger than the camera's far plane (reset to 400 by show.js) is invisible; isle.js now draws it without the camera position.

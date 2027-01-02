@@ -3,11 +3,11 @@ h1 | .10 | nar || This bomb is so big, | it doesn't drop from a bomber.
 h2 | .45 | nar || It slides out of a cargo plane.
 a1 | .30 | nar || Nine metres. Almost ten tonnes. | M. O. A. B. | They call it... the Mother Of All Bombs.
 b1 | .24 | nar || A parachute pulls it out. The sled falls away. | Fins open, and satellites steer it down.
-b2 | .50 | nar || But it never digs into the ground. | It bursts just above it.
-b3 | .40 | nar || Its metal skin is thin on purpose. | The real weapon... is the air.
+b2 | .62 | nar || But it never digs into the ground. | It bursts just above it.
+b3 | .74 | nar || Its metal skin is thin on purpose. | The real weapon... is the air.
 c1 | .24 | nar || It was built in nine weeks for the Iraq war. | And never used there.
 c2 | .30 | nar || In twenty seventeen, it fell once, in Afghanistan.
-c3 | .55 | nar || On January second... it fell again.
+c3 | 1.45 | nar || On January second... it fell again.
 d1 | .30 | nar || On Farsi Island. | So small, you could walk across it in ten minutes.
 d2 | .26 | nar || America says Iran's Revolutionary Guards used it to threaten ships.
 d3 | .50 | nar || How many people were hit? | Nobody has said.
